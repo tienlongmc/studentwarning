@@ -48,6 +48,9 @@ def fit_preprocessing(df, id_col, sem_col, label_col, seq_cols, static_cols):
         # the warning of past semesters is known history, so it is fed back as a sequence feature
         'seq_features': seq_cols + [label_col],
         'categories': {c: sorted(df[c].astype(str).unique().tolist()) for c in cat_cols},
+        # integer-valued numeric columns (used by the UI to show whole-number inputs)
+        'int_cols': [c for c in seq_cols + static_cols if c not in cat_cols
+                     and pd.api.types.is_numeric_dtype(df[c]) and (df[c].dropna() % 1 == 0).all()],
     }
     enc = _encode(df, meta)
     meta['seq_scaler'] = StandardScaler().fit(enc[meta['seq_features']].astype(float).fillna(0).to_numpy())

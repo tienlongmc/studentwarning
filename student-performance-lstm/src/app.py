@@ -11,7 +11,7 @@ from tensorflow.keras.models import load_model
 from data_loader import load_csv, prepare_sequences_for_prediction
 from utils import evaluate_binary, plot_roc, plot_precision_recall, plot_confusion, plot_training_history
 
-st.set_page_config(page_title='Student Performance Predictor', layout='wide')
+st.set_page_config(page_title='Cảnh báo học tập', page_icon='🎓', layout='wide')
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 models_dir = os.path.join(BASE_DIR, "models")
