@@ -24,7 +24,6 @@
 - [Dự báo](#-dự-báo)
 - [Giao diện web (Streamlit)](#-giao-diện-web-streamlit)
 - [Đánh giá mô hình](#-đánh-giá-mô-hình)
-- [Chế độ cũ: cảnh báo cùng học kỳ](#-chế-độ-cũ-cảnh-báo-cùng-học-kỳ)
 - [Lưu ý khi sử dụng](#%EF%B8%8F-lưu-ý-khi-sử-dụng)
 
 ---
@@ -214,26 +213,6 @@ Kết quả chạy thử trên **dữ liệu giả lập** (1.500 sinh viên, 1�
 | Random Forest | 0.833 | 0.758 | 0.589 | 0.663 | 0.863 |
 
 > Hiệu năng thực tế phụ thuộc vào dữ liệu thật của trường. Cần đánh giá lại sau khi train trên dữ liệu thật.
-
----
-
-## 🕰 Chế độ cũ: cảnh báo cùng học kỳ
-
-Chế độ ban đầu dùng dữ liệu **dạng wide, 1 học kỳ** (`dataset_sinhvien_1HK.csv`) để phân loại cảnh báo **của chính học kỳ đó**.
-
-```powershell
-python -m src.train --data "data\dataset_sinhvien - dataset_sinhvien_1HK.csv" --out models --outputs outputs
-python src\predict_cli.py --model models\lstm_model.keras --scaler models\scaler.joblib `
-    --encoders models\encoders.joblib --input data\your_new.csv --out predictions.csv --model-type lstm
-```
-
-| Mô hình | Accuracy | F1 | ROC-AUC |
-|---|---|---|---|
-| LSTM | 0.982 | 0.987 | 0.999 |
-| Logistic Regression | 0.922 | 0.946 | 0.980 |
-| Random Forest | 0.986 | 0.990 | 0.998 |
-
-> ⚠️ Các con số cao này **không phản ánh khả năng cảnh báo sớm**. Nhãn và các đặc trưng chính (điểm TB, số môn rớt, xếp loại) đều thuộc **cùng một học kỳ**. Chỉ một quy tắc đơn giản như "rớt ≥ 4 môn hoặc rớt > 10 tín chỉ" đã đạt ~97.8%. Nên dùng chế độ **dự báo kỳ tới** cho mục đích cảnh báo.
 
 ---
 
