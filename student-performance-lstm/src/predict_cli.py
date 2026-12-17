@@ -7,8 +7,12 @@ try:
     from tensorflow.keras.models import load_model
 except Exception:
     load_model = None
-from src.data_loader import prepare_sequences_for_prediction, load_csv
-from src.utils import plot_roc, plot_precision_recall, plot_confusion, evaluate_binary
+try:
+    from src.data_loader import prepare_sequences_for_prediction, load_csv
+    from src.utils import plot_roc, plot_precision_recall, plot_confusion, evaluate_binary
+except ImportError:  # run as `python src/predict_cli.py`
+    from data_loader import prepare_sequences_for_prediction, load_csv
+    from utils import plot_roc, plot_precision_recall, plot_confusion, evaluate_binary
 
 
 def predict(model_path, scaler_path, encoders_path, input_csv, out_csv=None, model_type='lstm', label_col='Cảnh báo học tập (0/1)'):
@@ -18,25 +22,30 @@ def predict(model_path, scaler_path, encoders_path, input_csv, out_csv=None, mod
     except Exception as e:
         raise RuntimeError(f"Failed to load {input_csv}: {e}")
 
-    scaler = None
-    encoders = None
-    metadata = None
-    if scaler_path and encoders_path:
-        try:
-            scaler = joblib.load(scaler_path)
-        except Exception:
-            scaler = None
-        try:
-            encoders = joblib.load(encoders_path)
-        except Exception:
-            encoders = None
-        # Try to load metadata if present
-        try:
-            metadata = joblib.load(encoders_path.replace('encoders', 'metadata'))
-        except Exception:
-            metadata = None
+    # Default to the artifacts saved next to the model (train.py writes them to the same dir).
+    # Each one is loaded independently: previously the scaler/metadata were skipped unless
+    # BOTH --scaler and --encoders were passed, so a new scaler was fitted on the input CSV.
+    model_dir = os.path.dirname(os.path.abspath(model_path)) if model_path else '.'
 
-    X, scaler, encoders = prepare_sequences_for_prediction(df, scaler=scaler, encoders=encoders, metadata=metadata)
+    def _resolve(path, *names):
+        if path:
+            return path
+        for n in names:
+            cand = os.path.join(model_dir, n)
+            if os.path.exists(cand):
+                return cand
+        return None
+
+    scaler_path = _resolve(scaler_path, 'scaler.joblib', 'scaler.pkl')
+    encoders_path = _resolve(encoders_path, 'encoders.joblib')
+    metadata_path = _resolve(None, 'metadata.joblib')
+    scaler = joblib.load(scaler_path) if scaler_path else None
+    encoders = joblib.load(encoders_path) if encoders_path else None
+    metadata = joblib.load(metadata_path) if metadata_path else None
+    if scaler is None:
+        print('WARNING: no scaler found; fitting a new scaler on the input data (predictions may be off).')
+
+    X, scaler, encoders = prepare_sequences_for_prediction(df.copy(), scaler=scaler, encoders=encoders, metadata=metadata)
 
     print('Loading model...')
     y_scores = None
@@ -49,7 +58,7 @@ def predict(model_path, scaler_path, encoders_path, input_csv, out_csv=None, mod
             if model_path.endswith(('.keras', '.h5', '.hdf5')):
                 model_type = 'lstm'
             elif model_path.endswith('.joblib'):
-                model_type = 'rf' if 'rf' in os.path.basename(model_path).lower() else 'logistic'
+                model_type = 'rf' if ('rf' in os.path.basename(model_path).lower() or 'forest' in os.path.basename(model_path).lower()) else 'logistic'
         if model_type == 'lstm':
             model = load_model(model_path)
             y_scores = model.predict(X).ravel()

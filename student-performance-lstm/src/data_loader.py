@@ -131,11 +131,15 @@ def prepare_sequences_for_prediction(df, scaler=None, encoders=None, metadata=No
         for c in cat_cols:
             le = encoders.get(c)
             if le is not None:
-                df[c] = df[c].fillna('missing')
-                df[c] = le.transform(df[c].astype(str))
+                vals = df[c].fillna('missing').astype(str)
+                unknown = sorted(set(vals) - set(le.classes_))
+                if unknown:
+                    raise ValueError(f"Column '{c}' has values not seen in training: {unknown}. Allowed: {list(le.classes_)}")
+                df[c] = le.transform(vals)
             else:
-                # if encoder missing, fallback to string hash
-                df[c] = df[c].fillna('missing').astype(str).apply(lambda x: hash(x) % 1000)
+                # if encoder missing, fallback to a stable string hash (built-in hash() is salted per process)
+                import zlib
+                df[c] = df[c].fillna('missing').astype(str).apply(lambda x: zlib.crc32(x.encode('utf-8')) % 1000)
 
     base_features = df[base_cols + cat_cols].fillna(0).values.astype(float)
 
@@ -164,6 +168,8 @@ def prepare_sequences_for_prediction(df, scaler=None, encoders=None, metadata=No
                         base_features = base_features[:, :expected]
                 elif cur < expected:
                     # pad zeros
+                    import warnings
+                    warnings.warn(f'Input has {cur} base features but scaler expects {expected}; padding with zeros.')
                     pad = np.zeros((base_features.shape[0], expected - cur))
                     base_features = np.hstack([base_features, pad])
         except Exception:

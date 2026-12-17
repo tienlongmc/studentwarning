@@ -5,6 +5,7 @@ import pandas as pd
 import joblib
 import numpy as np
 import os
+import tempfile
 import matplotlib.pyplot as plt
 from tensorflow.keras.models import load_model
 from data_loader import load_csv, prepare_sequences_for_prediction
@@ -27,9 +28,50 @@ if os.path.exists(models_dir):
 if not available_models:
     st.warning('No models found in models/. Please train or add model files.')
 model_choice = st.selectbox('Choose model', available_models) if available_models else None
-model_path = os.path.join(models_dir, "lstm_model.h5")
-scaler_path = os.path.join(models_dir, "scaler.pkl")
+# Load exactly the model file the user selected
+model_path = os.path.join(models_dir, model_choice) if model_choice else None
+
+
+def _first_existing(*paths):
+    for p in paths:
+        if os.path.exists(p):
+            return p
+    return None
+
+
+# train.py saves scaler.joblib; keep scaler.pkl for backward compatibility
+scaler_path = _first_existing(os.path.join(models_dir, 'scaler.joblib'), os.path.join(models_dir, 'scaler.pkl'))
 encoders_path = os.path.join(models_dir, 'encoders.joblib')
+if scaler_path is None:
+    st.warning('Scaler (models/scaler.joblib) not found: a scaler fitted on the uploaded data will be used, predictions may be inaccurate.')
+
+
+def load_scaler():
+    return joblib.load(scaler_path) if scaler_path else None
+
+
+def load_encoders():
+    return joblib.load(encoders_path) if os.path.exists(encoders_path) else None
+
+
+def detect_model_type(filename):
+    name = os.path.basename(filename).lower()
+    if name.endswith(('.keras', '.h5', '.hdf5')):
+        return 'lstm'
+    if 'rf' in name or 'forest' in name:
+        return 'rf'
+    return 'logistic'
+
+
+def predict_scores(path, model_type, X):
+    if model_type == 'lstm':
+        return load_model(path).predict(X).ravel()
+    model = joblib.load(path)
+    Xf = X.reshape(X.shape[0], -1)
+    if hasattr(model, 'predict_proba'):
+        return model.predict_proba(Xf)[:, 1]
+    return model.predict(Xf).astype(float)
+
 
 # --- Metadata loading ---
 metadata = None
@@ -82,11 +124,8 @@ if uploaded_file is not None:
 
     if st.button('Predict'):
         try:
-            if student_id and semester_col and feature_cols:
-                fcols = [c.strip() for c in feature_cols.split(',')]
-                X, scaler, encoders = prepare_sequences_for_prediction(df, scaler=joblib.load(scaler_path) if os.path.exists(scaler_path) else None, encoders=joblib.load(encoders_path) if os.path.exists(encoders_path) else None, metadata=metadata)
-            else:
-                X, scaler, encoders = prepare_sequences_for_prediction(df, scaler=joblib.load(scaler_path) if os.path.exists(scaler_path) else None, encoders=joblib.load(encoders_path) if os.path.exists(encoders_path) else None, metadata=metadata)
+            # copy: prepare_sequences_for_prediction label-encodes categorical columns in place
+            X, scaler, encoders = prepare_sequences_for_prediction(df.copy(), scaler=load_scaler(), encoders=load_encoders(), metadata=metadata)
         except Exception as e:
             st.error(f'Failed to prepare input: {e}')
             st.stop()
@@ -94,34 +133,11 @@ if uploaded_file is not None:
         if not model_choice:
             st.warning('No model selected. Please train or move a model file into the models directory.')
             st.stop()
-        if model_choice.endswith(('.keras', '.h5', '.hdf5')):
-            model_type_local = 'lstm'
-        elif model_choice.endswith('.joblib'):
-            if 'rf' in model_choice.lower():
-                model_type_local = 'rf'
-            elif 'log' in model_choice.lower():
-                model_type_local = 'logistic'
-            else:
-                model_type_local = 'logistic'
-        else:
-            model_type_local = 'auto'
-
-        y_scores = None
-        model = None
         if not os.path.exists(model_path):
             st.error(f'Model {model_path} not found. Please ensure models are trained and saved in the models directory.')
             st.stop()
         try:
-            if model_type_local == 'lstm':
-                model = load_model(model_path)
-                y_scores = model.predict(X).ravel()
-            else:
-                model = joblib.load(model_path)
-                Xf = X.reshape(X.shape[0], -1)
-                if hasattr(model, 'predict_proba'):
-                    y_scores = model.predict_proba(Xf)[:, 1]
-                else:
-                    y_scores = model.predict(Xf).astype(float)
+            y_scores = predict_scores(model_path, detect_model_type(model_choice), X)
         except Exception as e:
             st.error(f'Failed to load or predict with the selected model: {e}')
             st.stop()
@@ -140,24 +156,26 @@ if uploaded_file is not None:
             st.write('Metrics:')
             st.json(metrics)
             st.write('ROC curve:')
-            plot_roc(y_true, y_scores, title='ROC', out_path='tmp_roc.png')
-            roc_img = plt.imread('tmp_roc.png')
-            st.image(roc_img)
-            plot_precision_recall(y_true, y_scores, title='PR', out_path='tmp_pr.png')
-            pr_img = plt.imread('tmp_pr.png')
-            st.image(pr_img)
-            plot_confusion(y_true, preds, out_path='tmp_cm.png')
-            cm_img = plt.imread('tmp_cm.png')
-            st.image(cm_img)
+            # Plots go to a temp dir instead of tmp_*.png in the working directory
+            with tempfile.TemporaryDirectory() as tmpdir:
+                roc_p = os.path.join(tmpdir, 'roc.png')
+                pr_p = os.path.join(tmpdir, 'pr.png')
+                cm_p = os.path.join(tmpdir, 'cm.png')
+                plot_roc(y_true, y_scores, title='ROC', out_path=roc_p)
+                st.image(plt.imread(roc_p))
+                plot_precision_recall(y_true, y_scores, title='PR', out_path=pr_p)
+                st.image(plt.imread(pr_p))
+                plot_confusion(y_true, preds, out_path=cm_p)
+                st.image(plt.imread(cm_p))
 
         # Allow download
         csv_buf = res_df.to_csv(index=False).encode('utf-8')
         st.download_button('Download predictions CSV', csv_buf, file_name='predictions.csv')
         # Display training history if available
         try:
-            history_log = os.path.join('models', 'training.log')
+            history_log = os.path.join(BASE_DIR, 'outputs', 'training.log')
             if os.path.exists(history_log):
-                plots = plot_training_history(history_log, out_dir='outputs')
+                plots = plot_training_history(history_log, out_dir=os.path.join(BASE_DIR, 'outputs'))
                 for k, p in plots.items():
                     img = plt.imread(p)
                     st.image(img, caption=f'Training {k}')
@@ -267,38 +285,23 @@ with st.expander('Enter a single student (manual)'):
         st.dataframe(manual_df)
 
         # Predict
-        if not model_path:
-            st.error('No model selected. Choose a model from the models directory to run predictions.')
+        # A specific algorithm uses its default model file; 'auto' uses the model chosen at the top
+        default_files = {'lstm': ['lstm_model.keras', 'lstm_model.h5'], 'rf': ['rf_model.joblib'], 'logistic': ['logistic_model.joblib']}
+        if alg_choice == 'auto':
+            manual_model_path = model_path
+        else:
+            manual_model_path = _first_existing(*[os.path.join(models_dir, f) for f in default_files[alg_choice]])
+        if not manual_model_path or not os.path.exists(manual_model_path):
+            st.error('No model file found for this algorithm. Choose a model from the models directory to run predictions.')
         else:
             try:
-                X_manual, scaler_used, encoders_used = prepare_sequences_for_prediction(manual_df, scaler=joblib.load(scaler_path) if os.path.exists(scaler_path) else None, encoders=joblib.load(encoders_path) if os.path.exists(encoders_path) else None, metadata=metadata)
+                X_manual, scaler_used, encoders_used = prepare_sequences_for_prediction(manual_df, scaler=load_scaler(), encoders=load_encoders(), metadata=metadata)
             except Exception as e:
                 st.error(f'Failed to prepare input for prediction: {e}')
                 X_manual = None
             if X_manual is not None:
                 try:
-                    # Algorithm selection
-                    model_type_local = alg_choice
-                    if model_type_local == 'auto':
-                        if model_choice and model_choice.endswith(('.keras', '.h5', '.hdf5')):
-                            model_type_local = 'lstm'
-                        elif model_choice and model_choice.endswith('.joblib'):
-                            if 'rf' in model_choice.lower():
-                                model_type_local = 'rf'
-                            elif 'log' in model_choice.lower():
-                                model_type_local = 'logistic'
-                            else:
-                                model_type_local = 'logistic'
-                    if model_type_local == 'lstm':
-                        model_local = load_model(model_path)
-                        y_scores = model_local.predict(X_manual).ravel()
-                    else:
-                        model_local = joblib.load(model_path)
-                        Xf = X_manual.reshape(X_manual.shape[0], -1)
-                        if hasattr(model_local, 'predict_proba'):
-                            y_scores = model_local.predict_proba(Xf)[:, 1]
-                        else:
-                            y_scores = model_local.predict(Xf).astype(float)
+                    y_scores = predict_scores(manual_model_path, detect_model_type(manual_model_path), X_manual)
                     pred = int((y_scores[0] >= 0.5))
                     st.write('Prediction probability:', float(y_scores[0]))
                     st.write('Predicted class:', pred)

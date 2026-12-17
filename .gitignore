@@ -19,3 +19,9 @@ Thumbs.db
 
 # Data (nếu dữ liệu lớn / nhạy cảm)
 data/
+
+# Virtualenv
+.venv/
+
+# Plots tam do app tao
+tmp_*.png
