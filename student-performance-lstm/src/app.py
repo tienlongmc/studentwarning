@@ -12,18 +12,26 @@ from data_loader import load_csv, prepare_sequences_for_prediction
 from utils import evaluate_binary, plot_roc, plot_precision_recall, plot_confusion, plot_training_history
 
 st.set_page_config(page_title='Student Performance Predictor', layout='wide')
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+models_dir = os.path.join(BASE_DIR, "models")
+
+mode = st.sidebar.radio('Chế độ', ['Dự báo cảnh báo kỳ tới', 'Mô hình cũ (cùng học kỳ)'])
+if mode == 'Dự báo cảnh báo kỳ tới':
+    from app_next import render as render_next
+    render_next(models_dir)
+    st.stop()
+
 st.title('Student Performance Prediction - LSTM + Baselines')
 
 # --- Model selection ---
-BASE_DIR = os.path.dirname(os.path.dirname(__file__))
-models_dir = os.path.join(BASE_DIR, "models")
 available_models = []
 exclude_files = {'encoders.joblib', 'scaler.joblib', 'metadata.joblib', 'metadata.json'}
 if os.path.exists(models_dir):
     raw = [f for f in os.listdir(models_dir) if not f.startswith('.')]
     available_models = [
         f for f in raw
-        if f.endswith(('.keras', '.h5', '.hdf5', '.joblib')) and f not in exclude_files
+        if f.endswith(('.keras', '.h5', '.hdf5', '.joblib')) and f not in exclude_files and not f.startswith('next_')
     ]
 if not available_models:
     st.warning('No models found in models/. Please train or add model files.')
