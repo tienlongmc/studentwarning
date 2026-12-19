@@ -1,13 +1,17 @@
 <div align="center">
 
-# 🎓 Student Warning: Cảnh báo học tập sớm bằng LSTM
+# 🎓 Student Warning: Cảnh báo học tập sớm
 
-**Dự báo khả năng sinh viên bị cảnh báo học tập ở _học kỳ kế tiếp_ dựa trên kết quả các học kỳ đã học.**
+**Dự báo sinh viên có nguy cơ bị cảnh báo học tập ở _kỳ tới_, giải thích lý do bằng SHAP và gợi ý hành động cho cố vấn bằng LLM.**
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-LSTM-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7.2-F7931E?logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
+
+![Danh sách sinh viên có nguy cơ](docs/images/batch.png)
 
 </div>
 
@@ -15,58 +19,190 @@
 
 ## 📌 Mục lục
 
-- [Giới thiệu](#-giới-thiệu)
-- [Cách mô hình hoạt động](#-cách-mô-hình-hoạt-động)
-- [Cấu trúc thư mục](#-cấu-trúc-thư-mục)
-- [Cài đặt](#%EF%B8%8F-cài-đặt)
-- [Định dạng dữ liệu](#-định-dạng-dữ-liệu)
+- [Bài toán](#-bài-toán)
+- [Kết quả trên dữ liệu thật](#-kết-quả-trên-dữ-liệu-thật)
+- [Kiến trúc](#-kiến-trúc)
+- [Cài đặt & chạy nhanh](#-cài-đặt--chạy-nhanh)
 - [Huấn luyện](#-huấn-luyện)
-- [Dự báo](#-dự-báo)
-- [Giao diện web (Streamlit)](#-giao-diện-web-streamlit)
-- [Đánh giá mô hình](#-đánh-giá-mô-hình)
-- [Lưu ý khi sử dụng](#%EF%B8%8F-lưu-ý-khi-sử-dụng)
+- [Giao diện web](#-giao-diện-web)
+- [REST API](#-rest-api)
+- [Docker, test, CI, MLflow](#-docker-test-ci-mlflow)
+- [Cấu trúc thư mục](#-cấu-trúc-thư-mục)
+- [Hạn chế & hướng phát triển](#-hạn-chế--hướng-phát-triển)
+- [Tài liệu học](#-tài-liệu-học)
 
 ---
 
-## 💡 Giới thiệu
+## 💡 Bài toán
 
-Project xây dựng hệ thống **cảnh báo học tập sớm**. Từ điểm số, tín chỉ, số môn rớt... của các học kỳ sinh viên **đã học**, mô hình dự báo xác suất sinh viên bị cảnh báo ở **học kỳ tiếp theo**. Nhờ vậy cố vấn học tập có thể can thiệp **trước** khi sự việc xảy ra.
+Cố vấn học tập thường chỉ biết sinh viên gặp khó khăn **sau khi** họ đã bị cảnh báo. Project này dự báo **trước một kỳ**: từ dữ liệu các kỳ sinh viên **đã học**, mô hình ước lượng xác suất họ bị cảnh báo ở **kỳ tiếp theo**. Ngoài con số, hệ thống còn cho biết:
 
-Ba mô hình được huấn luyện và so sánh:
+1. **Vì sao** sinh viên có nguy cơ (SHAP: yếu tố nào làm tăng hoặc giảm nguy cơ).
+2. **Nên làm gì** (Claude viết gợi ý hành động cho cố vấn. Không có API key thì dùng luật có sẵn).
 
-| Mô hình | Vai trò | Đầu vào |
-|---|---|---|
-| **LSTM** (Keras) | Mô hình chính, học xu hướng theo thời gian | Chuỗi các học kỳ (độ dài thay đổi, có masking) |
-| **Logistic Regression** | Baseline tuyến tính | Kỳ gần nhất + trung bình các kỳ + thông tin cố định + số kỳ đã học |
-| **Random Forest** | Baseline phi tuyến | Như trên |
-
-✨ **Điểm nổi bật**
-
-- 🔮 **Dự báo thật sự**: dùng kỳ 1..t để đoán kỳ t+1, không dùng thông tin của kỳ cần dự báo.
-- 📚 **Một mô hình cho mọi khóa**: sinh viên năm 2, năm 3, năm 4... đều dùng chung một mô hình.
-- 🧑‍🎓 **Chia train/test theo sinh viên**: không sinh viên nào xuất hiện ở cả hai tập.
-- 📊 **Đánh giá theo số kỳ đã học**: biết mô hình tốt đến đâu với sinh viên mới (1 kỳ) so với sinh viên lâu năm.
-- 🖥️ **Giao diện web**: tải file CSV hoặc nhập tay từng sinh viên, chỉnh ngưỡng cảnh báo, tải kết quả.
+```
+Sinh viên A học 4 kỳ → 3 mẫu huấn luyện:
+  [K1]           ──►  cảnh báo K2 ?
+  [K1, K2]       ──►  cảnh báo K3 ?
+  [K1, K2, K3]   ──►  cảnh báo K4 ?
+Sinh viên mới học 1 kỳ vẫn được dự báo cho K2  →  một mô hình dùng cho mọi khóa.
+```
 
 ---
 
-## 🧠 Cách mô hình hoạt động
+## 📊 Kết quả trên dữ liệu thật
 
-Mỗi sinh viên học **T** kỳ tạo ra **T − 1** mẫu huấn luyện:
+**Dữ liệu:** [Open University Learning Analytics Dataset (OULAD)](https://archive.ics.uci.edu/dataset/349), giấy phép CC BY 4.0. Gồm khoảng 30 nghìn lượt ghi danh, 7 môn, giai đoạn 2013–2014, có lượt click trên hệ thống học trực tuyến, điểm bài tập và thời điểm rút môn.
+
+- **Mỗi "kỳ"** là một giai đoạn 4 tuần của môn học.
+- **Cảnh báo** = trong giai đoạn đó sinh viên rút môn, có điểm TB bài nộp < 40, hoặc bỏ nộp bài.
+- **Chia train/test theo thời gian:** train trên các đợt 2013B, 2013J, 2014B; test trên **2014J** là khóa sau, chưa từng thấy khi train. Có 138.754 mẫu train và 73.672 mẫu test, tỉ lệ cảnh báo khoảng 16–20%.
+
+| Mô hình | ROC-AUC | **PR-AUC** | Recall | Precision | F1 |
+|---|---|---|---|---|---|
+| Baseline "kỳ sau giống kỳ này" | 0.587 | 0.186 | 0.287 | 0.295 | 0.291 |
+| Logistic Regression | 0.826 | 0.434 | 0.714 | 0.348 | 0.468 |
+| Random Forest | **0.870** | 0.556 | 0.724 | 0.403 | 0.517 |
+| **LSTM** | 0.860 | **0.562** | **0.730** | **0.404** | **0.520** |
+
+**Nhận xét:**
+- Cả ba mô hình đều vượt xa baseline ngây thơ. LSTM và RF ngang nhau và tốt hơn Logistic.
+- Dữ liệu lệch lớp (ít ca cảnh báo), nên **PR-AUC** phản ánh đúng hơn accuracy. Ngẫu nhiên chỉ đạt PR-AUC khoảng 0.16.
+- Dự báo ngay sau giai đoạn 1 đã đạt ROC-AUC khoảng 0.80, và tăng dần khi có thêm lịch sử. Xem `outputs/metrics_oulad.json`, mục `by_history_length`.
+- Mô hình train với class weight cân bằng, nên **xác suất bị đẩy cao hơn tỉ lệ thật**. Hãy dùng thanh "ngưỡng" để chọn đánh đổi giữa recall và precision.
+
+<p align="center"><img src="docs/images/explain.png" width="85%" alt="Giải thích SHAP và gợi ý cho cố vấn"></p>
+
+Project vẫn giữ bộ **dữ liệu giả lập dạng học kỳ** (`make_demo_data.py`) để minh họa đúng bối cảnh trường đại học Việt Nam (điểm hệ 10/hệ 4, tín chỉ rớt...).
+
+---
+
+## 🏗 Kiến trúc
 
 ```
-Sinh viên A học 4 kỳ:
-  [HK1]               ──►  cảnh báo HK2 ?
-  [HK1, HK2]          ──►  cảnh báo HK3 ?
-  [HK1, HK2, HK3]     ──►  cảnh báo HK4 ?
-
-Sinh viên B học 1 kỳ:  không có mẫu huấn luyện (chưa biết kết quả kỳ sau),
-                       nhưng vẫn được DỰ BÁO cho HK2.
+ CSV dạng long (1 dòng = 1 sinh viên × 1 kỳ)
+        │
+        ▼
+ next_semester.py ── encode, scale, cắt chuỗi lịch sử → (X: chuỗi cho LSTM, X_flat: đặc trưng phẳng cho LR/RF)
+        │
+        ▼
+ train.py ── LSTM (Masking, độ dài thay đổi) + Logistic + Random Forest + baseline
+        │      → models/<tên>_*.keras|joblib, outputs/metrics_<tên>.json, MLflow
+        ▼
+ predict_next.py ──► explain.py (SHAP) ──► advisor.py (Claude / luật)
+        │                    │                     │
+        └──────── app_next.py (Streamlit) ─────────┘── api.py (FastAPI)
 ```
 
-- **Đặc trưng theo kỳ** (điểm TB, tín chỉ rớt, số môn rớt...) cùng **tình trạng cảnh báo các kỳ trước** tạo thành chuỗi thời gian.
-- **Đặc trưng cố định** (giới tính, điểm đầu vào, hoàn cảnh gia đình...) được gắn vào mọi bước thời gian.
-- Chuỗi ngắn được **pad bên trái** và LSTM bỏ qua phần pad nhờ lớp `Masking`. Nếu sinh viên học nhiều hơn `max_timesteps` kỳ, mô hình giữ lại các kỳ gần nhất.
+| Thành phần | Công nghệ |
+|---|---|
+| Mô hình chính | LSTM (Keras) với `Masking` cho chuỗi dài ngắn khác nhau |
+| Baseline | Logistic Regression, Random Forest, "giữ nguyên trạng thái" |
+| Giải thích | SHAP `TreeExplainer` trên Random Forest |
+| Gợi ý tư vấn | Claude API (`anthropic` SDK), tự chuyển sang luật khi không có key |
+| Phục vụ | Streamlit (UI), FastAPI (REST), Docker Compose |
+| Chất lượng | pytest (15 test), GitHub Actions CI, MLflow theo dõi thí nghiệm |
+
+---
+
+## ⚙️ Cài đặt & chạy nhanh
+
+Yêu cầu **Python 3.12**.
+
+```powershell
+git clone https://github.com/tienlongmc/studentwarning.git
+cd studentwarning
+python -m venv .venv
+.\.venv\Scripts\Activate
+pip install -r requirements.txt
+cd student-performance-lstm
+streamlit run src\app.py          # mô hình đã train sẵn trong models/
+```
+
+Trong app, tải lên file mẫu `samples/oulad_dang_hoc.csv` (200 sinh viên vừa học xong 4 giai đoạn).
+
+> Gợi ý bằng LLM là tuỳ chọn: đặt biến `ANTHROPIC_API_KEY` trước khi chạy. Có thể đổi model bằng `ADVISOR_MODEL`, tắt hẳn bằng `ADVISOR_LLM=off`.
+
+---
+
+## 🏋️ Huấn luyện
+
+**Dữ liệu thật (OULAD):**
+
+```powershell
+# 1. Tải OULAD tại https://archive.ics.uci.edu/dataset/349, giải nén vào data\raw\oulad\
+python -m src.prepare_oulad                    # -> data\oulad_train.csv, data\oulad_test.csv
+python -m src.train --next-semester --data data\oulad_train.csv --test-data data\oulad_test.csv `
+    --student-id "Mã ghi danh" --semester-col "Giai đoạn" --label "Cảnh báo (0/1)" `
+    --model-name oulad --batch_size 256 --hidden-units 64
+python -m src.explain --model-name oulad --data data\oulad_test.csv   # biểu đồ SHAP toàn cục
+```
+
+**Dữ liệu dạng học kỳ (giả lập hoặc dữ liệu của trường):**
+
+```powershell
+python -m src.make_demo_data
+python -m src.train --next-semester --data data\demo_long.csv --student-id MSSV --semester-col "Học kỳ"
+```
+
+| Tham số | Ý nghĩa |
+|---|---|
+| `--next-semester` | Bật chế độ dự báo kỳ tới (dữ liệu dạng long) |
+| `--student-id`, `--semester-col`, `--label` | Tên cột mã sinh viên, cột kỳ, cột cảnh báo |
+| `--test-data` | File test riêng (khóa sau), để chia theo thời gian. Không có thì chia ngẫu nhiên theo sinh viên |
+| `--feature-cols`, `--static-cols` | Cột theo kỳ và cột cố định. Mặc định tự nhận diện |
+| `--model-name` | Tiền tố file mô hình (`oulad`, `next`...) |
+| `--epochs`, `--batch_size`, `--hidden-units` | Siêu tham số LSTM |
+| `--no-lstm` / `--no-lr` / `--no-rf` / `--no-mlflow` | Bỏ qua thành phần tương ứng |
+
+**Định dạng dữ liệu:** mỗi dòng là 1 sinh viên × 1 kỳ đã hoàn thành, các sinh viên có số kỳ khác nhau. Cột cảnh báo là cảnh báo **của chính kỳ đó**. Khi dự báo, nếu thiếu cột này thì hệ thống coi như sinh viên chưa từng bị cảnh báo.
+
+Dự báo bằng dòng lệnh: `python -m src.predict_next --model-name oulad --input samples\oulad_dang_hoc.csv --out outputs\du_bao.csv`
+
+---
+
+## 🖥 Giao diện web
+
+```powershell
+streamlit run src\app.py
+```
+
+| Tính năng | Mô tả |
+|---|---|
+| Chọn bộ mô hình | OULAD (dữ liệu thật) hoặc Demo học kỳ. Chọn LSTM / LR / RF / trung bình, chỉnh ngưỡng |
+| Dự báo theo CSV | Số sinh viên theo 3 mức nguy cơ, bảng xếp hạng, tải kết quả, thống kê theo số kỳ đã học |
+| Vì sao? | Biểu đồ SHAP cho từng sinh viên và nút **"Gợi ý hành động cho cố vấn"** |
+| Backtest | Nếu file có nhãn: đo chất lượng trên các kỳ đã biết kết quả |
+| Nhập 1 sinh viên | Nhập tay thông tin và bảng điểm từng kỳ (hệ 4 tự tính từ hệ 10) |
+
+---
+
+## 🔌 REST API
+
+```powershell
+uvicorn src.api:app --reload      # mở http://127.0.0.1:8000/docs để thử trực tiếp
+```
+
+| Endpoint | Mô tả |
+|---|---|
+| `GET /health` | Trạng thái và danh sách bộ mô hình |
+| `GET /models` | Các cột bắt buộc và metric trên tập test của từng bộ |
+| `POST /predict` | `{model_name, threshold, records}` → xác suất và mức độ của từng sinh viên |
+| `POST /explain` | Thêm `student_id` → các yếu tố SHAP |
+| `POST /advise` | Như `/explain`, kèm gợi ý hành động (`source`: `claude` hoặc `rules`) |
+
+---
+
+## 🐳 Docker, test, CI, MLflow
+
+```powershell
+docker compose up --build         # API: http://localhost:8000/docs · UI: http://localhost:8501
+cd student-performance-lstm
+pytest -q                         # 15 test: không leakage, đúng số mẫu, API, fallback khi không có LLM
+mlflow ui                         # xem lại mọi lần train (tham số, metric, biểu đồ)
+```
+
+GitHub Actions (`.github/workflows/ci.yml`) chạy toàn bộ test mỗi khi push hoặc mở PR. CI không bao giờ gọi API trả phí.
 
 ---
 
@@ -74,151 +210,42 @@ Sinh viên B học 1 kỳ:  không có mẫu huấn luyện (chưa biết kết 
 
 ```
 studentwarning/
-├── README.md
-├── requirements.txt
+├── Dockerfile · docker-compose.yml · requirements.txt
+├── .github/workflows/ci.yml
+├── docs/HUONG_DAN_HOC.md          # tài liệu học lại project từ đầu
 └── student-performance-lstm/
-    ├── run_demo.ps1
-    ├── data/                   # dữ liệu CSV (bị .gitignore)
-    ├── models/                 # mô hình đã huấn luyện
-    ├── outputs/                # metrics, biểu đồ ROC / PR / confusion matrix
+    ├── samples/                    # file mẫu để thử app
+    ├── models/  outputs/           # mô hình đã train, metric, biểu đồ
+    ├── tests/                      # pytest
     └── src/
-        ├── train.py            # huấn luyện (chế độ cũ + --next-semester)
-        ├── next_semester.py    # tạo chuỗi độ dài thay đổi, encode & scale
-        ├── predict_next.py     # dự báo kỳ tới (CLI + hàm dùng chung)
-        ├── predict_cli.py      # dự báo chế độ cũ
-        ├── app.py              # giao diện Streamlit
-        ├── app_next.py         # màn hình "Dự báo cảnh báo kỳ tới"
-        ├── data_loader.py      # đọc CSV, xử lý dữ liệu chế độ cũ
-        ├── evaluate.py         # lưu metrics & biểu đồ
-        └── utils.py            # hàm đánh giá, vẽ biểu đồ
+        ├── prepare_oulad.py        # OULAD → dữ liệu dạng long theo giai đoạn 4 tuần
+        ├── make_demo_data.py       # dữ liệu giả lập dạng học kỳ
+        ├── next_semester.py        # tạo mẫu (lịch sử → kỳ sau), encode, scale, padding
+        ├── train.py                # train + đánh giá + MLflow
+        ├── predict_next.py         # dự báo, mức nguy cơ
+        ├── explain.py              # SHAP
+        ├── advisor.py              # gợi ý tư vấn (Claude / luật)
+        ├── api.py                  # FastAPI
+        ├── app.py · app_next.py    # Streamlit
+        └── (data_loader, utils, evaluate, predict_cli: chế độ cũ)
 ```
 
 ---
 
-## ⚙️ Cài đặt
+## 🚧 Hạn chế & hướng phát triển
 
-Yêu cầu **Python 3.12**.
+- **Khác bối cảnh:** OULAD là đại học mở của Anh, nhịp 4 tuần, khác với học kỳ ở Việt Nam. Cần train lại trên dữ liệu của trường trước khi dùng thật.
+- **Lịch nộp bài ảnh hưởng mạnh:** "Số giai đoạn đã học" đứng thứ 2 trong SHAP, vì nhãn phụ thuộc vào việc giai đoạn kế tiếp có hạn nộp bài hay không. Hướng cải thiện là thêm đặc trưng "số bài đến hạn ở giai đoạn tới".
+- **Xác suất chưa được hiệu chỉnh** (do class weight). Có thể dùng `CalibratedClassifierCV` hoặc Platt scaling.
+- **Công bằng:** chưa đo chênh lệch recall giữa các nhóm giới tính, khuyết tật, vùng miền. Bước này nên làm trước khi triển khai.
+- Biến phân loại hiện mã hoá thành số thứ tự. Thử one-hot hoặc embedding có thể cải thiện LR và LSTM.
 
-```powershell
-git clone <repo-url> studentwarning
-cd studentwarning
-python -m venv .venv
-.\.venv\Scripts\Activate
-pip install -r requirements.txt
-```
+## ⚠️ Sử dụng có trách nhiệm
 
-> Các lệnh bên dưới đều chạy trong thư mục `student-performance-lstm/`:
-> ```powershell
-> cd student-performance-lstm
-> ```
+Kết quả chỉ để cố vấn **ưu tiên hỗ trợ** sinh viên, không dùng để gắn nhãn hay xử lý kỷ luật. Không commit dữ liệu sinh viên thật: thư mục `data/` nằm trong `.gitignore`.
 
 ---
 
-## 🗂 Định dạng dữ liệu
+## 📚 Tài liệu học
 
-Dữ liệu ở dạng **long**: **mỗi dòng = 1 sinh viên × 1 học kỳ đã hoàn thành**. Số kỳ của mỗi sinh viên có thể khác nhau.
-
-| MSSV | Học kỳ | Điểm TB (hệ 10) | Điểm TB (hệ 4) | Tín chỉ đăng ký | Tín chỉ rớt | Số môn rớt | Giới tính | Điểm đầu vào | Cảnh báo học tập (0/1) |
-|---|---|---|---|---|---|---|---|---|---|
-| SV001 | 1 | 6.2 | 2.48 | 20 | 3 | 1 | Nam | 22.5 | 0 |
-| SV001 | 2 | 4.8 | 1.92 | 18 | 9 | 3 | Nam | 22.5 | 1 |
-| SV002 | 1 | 7.9 | 3.16 | 22 | 0 | 0 | Nữ | 25.0 | 0 |
-
-| Cột | Bắt buộc | Ghi chú |
-|---|:---:|---|
-| Mã sinh viên | ✅ | Tên cột tùy ý, truyền qua `--student-id` |
-| Học kỳ | ✅ | Số thứ tự kỳ (1, 2, 3...), truyền qua `--semester-col` |
-| `Cảnh báo học tập (0/1)` | ✅ khi train | Cảnh báo **của chính kỳ đó**. Đổi tên bằng `--label` |
-| Cột theo kỳ | ✅ | Tự nhận diện (giá trị thay đổi giữa các kỳ), hoặc chỉ định bằng `--feature-cols` |
-| Cột cố định | ⬜ | Tự nhận diện (không đổi trong 1 sinh viên), hoặc chỉ định bằng `--static-cols` |
-
-> 💡 Số thập phân dùng dấu phẩy (`7,46`) được tự động chuyển thành dấu chấm.
-
----
-
-## 🏋️ Huấn luyện
-
-```powershell
-python -m src.train --data data\long.csv --next-semester `
-    --student-id MSSV --semester-col "Học kỳ" `
-    --out models --outputs outputs --epochs 30
-```
-
-| Tham số | Mặc định | Ý nghĩa |
-|---|---|---|
-| `--next-semester` | | Bật chế độ dự báo kỳ tới |
-| `--student-id`, `--semester-col` | | Cột mã sinh viên và cột học kỳ |
-| `--feature-cols` | tự nhận diện | Các cột theo kỳ, cách nhau dấu phẩy |
-| `--static-cols` | tự nhận diện | Các cột cố định, cách nhau dấu phẩy |
-| `--max-timesteps` | số kỳ dài nhất | Số kỳ gần nhất tối đa đưa vào LSTM |
-| `--epochs`, `--batch_size`, `--hidden-units` | 30, 32, 32 | Siêu tham số LSTM |
-| `--model-name` | `next` | Tiền tố tên file mô hình |
-| `--no-lstm`, `--no-lr`, `--no-rf` | | Bỏ qua mô hình tương ứng |
-
-**Kết quả sinh ra**
-
-```
-models/next_lstm.keras  models/next_logistic.joblib  models/next_rf.joblib  models/next_meta.joblib
-outputs/metrics_next.json  outputs/*_next_*.png
-```
-
----
-
-## 🔮 Dự báo
-
-File đầu vào là các kỳ **đã hoàn thành** của sinh viên đang học, cùng định dạng như lúc train. Cột cảnh báo các kỳ trước nên có; nếu không có, mô hình coi như sinh viên chưa từng bị cảnh báo.
-
-```powershell
-python -m src.predict_next --models models --input data\current_students.csv `
-    --out outputs\next_predictions.csv --threshold 0.4
-```
-
-Kết quả: mỗi sinh viên một dòng, sắp theo nguy cơ giảm dần.
-
-| MSSV | Số kỳ đã học | Kỳ gần nhất | proba_lstm | proba_logistic | proba_rf | proba_mean | Cảnh báo kỳ tới (dự đoán) |
-|---|---|---|---|---|---|---|---|
-| SV020 | 4 | 4 | 0.99 | 0.99 | 1.00 | 0.99 | 1 |
-
-> 🎯 **Chọn ngưỡng**: hạ `--threshold` (ví dụ 0.3–0.4) để **bỏ sót ít sinh viên có nguy cơ hơn** (recall cao hơn), đổi lại có nhiều báo nhầm hơn. Với bài toán cảnh báo sớm, bỏ sót thường tốn kém hơn báo nhầm.
-
----
-
-## 🖥 Giao diện web (Streamlit)
-
-```powershell
-streamlit run src\app.py
-```
-
-Chọn chế độ ở sidebar. **Dự báo cảnh báo kỳ tới** là mặc định.
-
-| Tính năng | Mô tả |
-|---|---|
-| ⚙️ Sidebar | Chọn mô hình (LSTM / Logistic / RF / trung bình cả 3), chỉnh ngưỡng cảnh báo |
-| 📄 Dự báo theo CSV | Tải file long, xem số sinh viên có nguy cơ (tổng và theo số kỳ đã học), tải kết quả CSV |
-| 🧪 Backtest | Nếu file có nhãn các kỳ cũ: đo độ chính xác trên các kỳ đã biết kết quả, kèm ROC và confusion matrix |
-| ✍️ Nhập 1 sinh viên | Nhập thông tin cố định và bảng điểm từng kỳ, nhận xác suất bị cảnh báo kỳ tới |
-
----
-
-## 📊 Đánh giá mô hình
-
-`outputs/metrics_next.json` gồm **accuracy, precision, recall, F1, ROC-AUC** cho từng mô hình, cả **tổng thể** lẫn **theo số kỳ đã học** (`1_semesters` = dự báo HK2, `2_semesters` = dự báo HK3, ...).
-
-Kết quả chạy thử trên **dữ liệu giả lập** (1.500 sinh viên, 1–8 kỳ), chỉ để minh họa pipeline:
-
-| Mô hình | Accuracy | Precision | Recall | F1 | ROC-AUC |
-|---|---|---|---|---|---|
-| LSTM | 0.781 | 0.582 | 0.750 | 0.656 | 0.868 |
-| Logistic Regression | 0.786 | 0.588 | 0.771 | 0.667 | 0.870 |
-| Random Forest | 0.833 | 0.758 | 0.589 | 0.663 | 0.863 |
-
-> Hiệu năng thực tế phụ thuộc vào dữ liệu thật của trường. Cần đánh giá lại sau khi train trên dữ liệu thật.
-
----
-
-## ⚠️ Lưu ý khi sử dụng
-
-- 🤝 **Hỗ trợ, không phán xét**: kết quả dùng để cố vấn học tập **ưu tiên liên hệ và hỗ trợ** sinh viên, không dùng để tự động gắn nhãn hay xử lý kỷ luật.
-- 🔒 **Dữ liệu nhạy cảm**: các cột như trầm cảm, tăng giảm chú ý, hoàn cảnh gia đình cần được bảo mật. Nên kiểm tra mô hình có thiên lệch với các nhóm này không trước khi đưa vào sử dụng.
-- 🔁 **Huấn luyện lại định kỳ**: cập nhật mô hình sau mỗi học kỳ khi có thêm dữ liệu.
-- 📁 Thư mục `data/` nằm trong `.gitignore`, **không commit dữ liệu sinh viên thật** lên git.
+[`docs/HUONG_DAN_HOC.md`](docs/HUONG_DAN_HOC.md) giải thích từng khái niệm và từng file theo thứ tự nên đọc, kèm bài tập và câu hỏi phỏng vấn. Có bản Word để in hoặc đọc offline: [`docs/HUONG_DAN_HOC.docx`](docs/HUONG_DAN_HOC.docx).
