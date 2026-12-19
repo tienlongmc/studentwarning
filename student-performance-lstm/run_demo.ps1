@@ -1,12 +1,13 @@
-# Run demo: setup virtualenv, install deps, train models, and predict using LSTM.
-# Run in PowerShell
+# Chạy nhanh toàn bộ project (PowerShell, từ thư mục student-performance-lstm)
+# 1) Cài đặt
+python -m venv ..\.venv; ..\.venv\Scripts\Activate; pip install -r ..\requirements.txt
 
-python -m venv .venv; .\.venv\Scripts\Activate; pip install -r requirements.txt
+# 2) (Tuỳ chọn) Train lại trên dữ liệu thật OULAD - cần tải OULAD vào data\raw\oulad\ trước
+# python -m src.prepare_oulad
+# python -m src.train --next-semester --data data\oulad_train.csv --test-data data\oulad_test.csv --student-id "Mã ghi danh" --semester-col "Giai đoạn" --label "Cảnh báo (0/1)" --model-name oulad --batch_size 256 --hidden-units 64
 
-# Train models (edit path if needed to your dataset)
-python src\train.py --data "..\data\dataset_sinhvien - dataset_sinhvien_1HK.csv" --out models --outputs outputs --epochs 5 --batch_size 32
+# 3) Kiểm thử
+pytest -q
 
-# Predict on some rows (the training dataset for demo purposes)
-python src\predict_cli.py --model models\lstm_model.keras --scaler models\scaler.joblib --encoders models\encoders.joblib --input "..\data\dataset_sinhvien - dataset_sinhvien_1HK.csv" --out outputs\predictions.csv --model-type lstm
-
-Write-Host "Demo complete. Models in models/ outputs in outputs/"
+# 4) Mở giao diện (tải lên samples\oulad_dang_hoc.csv để thử)
+streamlit run src\app.py

@@ -80,7 +80,7 @@ def build_samples(df, meta, for_training=True, max_timesteps=None):
     ids = enc[id_col].to_numpy()
     sems = enc[sem_col].to_numpy()
 
-    hists, statics, ys, out_ids, last_sems = [], [], [], [], []
+    hists, statics, ys, out_ids, last_sems, last_labels = [], [], [], [], [], []
     starts = np.flatnonzero(np.r_[True, ids[1:] != ids[:-1]])
     ends = np.r_[starts[1:], len(ids)]
     for s, e in zip(starts, ends):
@@ -91,9 +91,11 @@ def build_samples(df, meta, for_training=True, max_timesteps=None):
                     continue
                 hists.append(seq[:t]); statics.append(st); ys.append(int(labels[s + t]))
                 out_ids.append(ids[s]); last_sems.append(sems[s + t - 1])
+                last_labels.append(labels[s + t - 1])
         else:
             hists.append(seq); statics.append(st)
             out_ids.append(ids[s]); last_sems.append(sems[e - 1])
+            last_labels.append(labels[e - 1] if labels is not None else np.nan)
 
     if max_timesteps is None:
         max_timesteps = max(len(h) for h in hists)
@@ -113,5 +115,14 @@ def build_samples(df, meta, for_training=True, max_timesteps=None):
     return {
         'X': X, 'X_flat': X_flat, 'y': np.array(ys, dtype=int) if for_training else None,
         'ids': np.array(out_ids), 'lengths': lengths, 'last_sem': np.array(last_sems),
+        # warning observed in the most recent period (used by the naive "persistence" baseline)
+        'last_label': np.nan_to_num(np.array(last_labels, dtype=float)),
         'max_timesteps': max_timesteps,
     }
+
+
+def flat_feature_names(meta):
+    """Names of the X_flat columns (same order as build_samples), used for SHAP explanations."""
+    seq = meta['seq_features']
+    return ([f'{c} (gần nhất)' for c in seq] + [f'{c} (trung bình)' for c in seq]
+            + list(meta['static_cols']) + [f"Số {meta['sem_col'].lower()} đã học"])

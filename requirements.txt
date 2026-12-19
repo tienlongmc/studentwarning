@@ -1,8 +1,19 @@
-streamlit
+# --- core ML ---
 numpy
 pandas
 scikit-learn==1.7.2  # models in models/ were pickled with 1.7.2
+tensorflow
+joblib
+shap
 matplotlib
 seaborn
-joblib
-tensorflow
+# --- app / API ---
+streamlit
+fastapi
+uvicorn[standard]
+# --- MLOps / LLM ---
+mlflow-skinny
+anthropic
+# --- tests ---
+pytest
+httpx

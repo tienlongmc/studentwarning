@@ -25,3 +25,5 @@ data/
 
 # Plots tam do app tao
 tmp_*.png
+mlruns/
+mlflow.db

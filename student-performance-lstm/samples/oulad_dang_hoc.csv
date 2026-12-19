@@ -1,0 +1,801 @@
+﻿Mã ghi danh,Giai đoạn,Mã môn,Giới tính,Khu vực,Trình độ học vấn,Chỉ số thiếu thốn khu vực (IMD),Nhóm tuổi,Số lần học lại,Số tín chỉ đăng ký,Khuyết tật,Số lượt click,Số ngày hoạt động,Số bài nộp,Điểm TB bài nộp,Số bài nộp trễ,Số bài bỏ nộp,Điểm TB tích lũy,Số bài đã nộp (tích lũy),Cảnh báo (0/1)
+129955_AAA_2014J,1,AAA,M,West Midlands Region,A Level or Equivalent,50-60%,0-35,1,60,N,127,17,1,85.0,0,0,85.0,1,0
+129955_AAA_2014J,2,AAA,M,West Midlands Region,A Level or Equivalent,50-60%,0-35,1,60,N,114,15,1,82.0,0,0,83.5,2,0
+129955_AAA_2014J,3,AAA,M,West Midlands Region,A Level or Equivalent,50-60%,0-35,1,60,N,136,14,0,0.0,0,0,83.5,2,0
+129955_AAA_2014J,4,AAA,M,West Midlands Region,A Level or Equivalent,50-60%,0-35,1,60,N,251,15,0,0.0,0,0,83.5,2,0
+135471_AAA_2014J,1,AAA,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,60,N,703,29,1,86.0,0,0,86.0,1,0
+135471_AAA_2014J,2,AAA,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,60,N,261,17,1,78.0,0,0,82.0,2,0
+135471_AAA_2014J,3,AAA,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,60,N,254,13,0,0.0,0,0,82.0,2,0
+135471_AAA_2014J,4,AAA,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,60,N,100,7,0,0.0,0,0,82.0,2,0
+159954_AAA_2014J,1,AAA,M,East Midlands Region,A Level or Equivalent,40-50%,35-55,1,60,N,153,12,1,65.0,0,0,65.0,1,0
+159954_AAA_2014J,2,AAA,M,East Midlands Region,A Level or Equivalent,40-50%,35-55,1,60,N,50,5,1,68.0,0,0,66.5,2,0
+159954_AAA_2014J,3,AAA,M,East Midlands Region,A Level or Equivalent,40-50%,35-55,1,60,N,6,1,0,0.0,0,0,66.5,2,0
+159954_AAA_2014J,4,AAA,M,East Midlands Region,A Level or Equivalent,40-50%,35-55,1,60,N,198,15,0,0.0,0,0,66.5,2,0
+228383_AAA_2014J,1,AAA,M,Yorkshire Region,HE Qualification,50-60%,0-35,0,60,N,763,16,1,76.0,0,0,76.0,1,0
+228383_AAA_2014J,2,AAA,M,Yorkshire Region,HE Qualification,50-60%,0-35,0,60,N,98,8,1,70.0,1,0,73.0,2,0
+228383_AAA_2014J,3,AAA,M,Yorkshire Region,HE Qualification,50-60%,0-35,0,60,N,161,8,0,0.0,0,0,73.0,2,0
+228383_AAA_2014J,4,AAA,M,Yorkshire Region,HE Qualification,50-60%,0-35,0,60,N,282,9,0,0.0,0,0,73.0,2,0
+345440_AAA_2014J,1,AAA,M,South Region,HE Qualification,90-100%,0-35,0,60,N,60,6,1,78.0,0,0,78.0,1,0
+345440_AAA_2014J,2,AAA,M,South Region,HE Qualification,90-100%,0-35,0,60,N,35,4,1,72.0,0,0,75.0,2,0
+345440_AAA_2014J,3,AAA,M,South Region,HE Qualification,90-100%,0-35,0,60,N,1,1,0,0.0,0,0,75.0,2,0
+345440_AAA_2014J,4,AAA,M,South Region,HE Qualification,90-100%,0-35,0,60,N,4,1,0,0.0,0,0,75.0,2,0
+548120_AAA_2014J,1,AAA,M,London Region,HE Qualification,80-90%,0-35,0,60,N,184,13,1,77.0,0,0,77.0,1,0
+548120_AAA_2014J,2,AAA,M,London Region,HE Qualification,80-90%,0-35,0,60,N,120,12,1,76.0,0,0,76.5,2,0
+548120_AAA_2014J,3,AAA,M,London Region,HE Qualification,80-90%,0-35,0,60,N,3,3,0,0.0,0,0,76.5,2,0
+548120_AAA_2014J,4,AAA,M,London Region,HE Qualification,80-90%,0-35,0,60,N,61,9,0,0.0,0,0,76.5,2,0
+696073_AAA_2014J,1,AAA,F,Ireland,Lower Than A Level,Unknown,0-35,0,60,N,817,27,1,63.0,0,0,63.0,1,0
+696073_AAA_2014J,2,AAA,F,Ireland,Lower Than A Level,Unknown,0-35,0,60,N,168,14,1,72.0,0,0,67.5,2,0
+696073_AAA_2014J,3,AAA,F,Ireland,Lower Than A Level,Unknown,0-35,0,60,N,190,8,0,0.0,0,0,67.5,2,0
+696073_AAA_2014J,4,AAA,F,Ireland,Lower Than A Level,Unknown,0-35,0,60,N,294,13,0,0.0,0,0,67.5,2,0
+998493_AAA_2014J,1,AAA,F,South Region,A Level or Equivalent,90-100%,55<=,0,60,N,3353,50,1,75.0,0,0,75.0,1,0
+998493_AAA_2014J,2,AAA,F,South Region,A Level or Equivalent,90-100%,55<=,0,60,N,1635,28,1,68.0,0,0,71.5,2,0
+998493_AAA_2014J,3,AAA,F,South Region,A Level or Equivalent,90-100%,55<=,0,60,N,525,23,0,0.0,0,0,71.5,2,0
+998493_AAA_2014J,4,AAA,F,South Region,A Level or Equivalent,90-100%,55<=,0,60,N,785,23,0,0.0,0,0,71.5,2,0
+1112555_AAA_2014J,1,AAA,F,South Region,A Level or Equivalent,30-40%,35-55,0,60,N,588,33,1,64.0,0,0,64.0,1,0
+1112555_AAA_2014J,2,AAA,F,South Region,A Level or Equivalent,30-40%,35-55,0,60,N,287,14,1,72.0,1,0,68.0,2,0
+1112555_AAA_2014J,3,AAA,F,South Region,A Level or Equivalent,30-40%,35-55,0,60,N,129,8,0,0.0,0,0,68.0,2,0
+1112555_AAA_2014J,4,AAA,F,South Region,A Level or Equivalent,30-40%,35-55,0,60,N,182,10,0,0.0,0,0,68.0,2,0
+152973_BBB_2014J,1,BBB,F,Scotland,Lower Than A Level,60-70%,35-55,0,120,N,98,8,1,1.0,0,0,1.0,1,1
+152973_BBB_2014J,2,BBB,F,Scotland,Lower Than A Level,60-70%,35-55,0,120,N,275,10,1,76.0,0,0,38.5,2,0
+152973_BBB_2014J,3,BBB,F,Scotland,Lower Than A Level,60-70%,35-55,0,120,N,13,3,0,0.0,0,0,38.5,2,0
+152973_BBB_2014J,4,BBB,F,Scotland,Lower Than A Level,60-70%,35-55,0,120,N,67,6,1,75.0,0,0,50.7,3,0
+157752_BBB_2014J,1,BBB,F,Wales,A Level or Equivalent,0-10%,0-35,0,120,N,174,10,1,1.0,0,0,1.0,1,1
+157752_BBB_2014J,2,BBB,F,Wales,A Level or Equivalent,0-10%,0-35,0,120,N,133,7,1,74.0,0,0,37.5,2,0
+157752_BBB_2014J,3,BBB,F,Wales,A Level or Equivalent,0-10%,0-35,0,120,N,18,3,0,0.0,0,0,37.5,2,0
+157752_BBB_2014J,4,BBB,F,Wales,A Level or Equivalent,0-10%,0-35,0,120,N,23,4,1,65.0,0,0,46.7,3,0
+285470_BBB_2014J,1,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,180,N,28,3,0,0.0,0,1,0.0,0,1
+285470_BBB_2014J,2,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,180,N,17,3,1,86.0,0,0,86.0,1,0
+285470_BBB_2014J,3,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,180,N,0,0,0,0.0,0,0,86.0,1,0
+285470_BBB_2014J,4,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,180,N,8,1,1,90.0,1,0,88.0,2,0
+321450_BBB_2014J,1,BBB,F,Wales,Lower Than A Level,40-50%,0-35,1,120,N,88,4,1,100.0,0,0,100.0,1,0
+321450_BBB_2014J,2,BBB,F,Wales,Lower Than A Level,40-50%,0-35,1,120,N,34,2,1,58.0,0,0,79.0,2,0
+321450_BBB_2014J,3,BBB,F,Wales,Lower Than A Level,40-50%,0-35,1,120,N,0,0,0,0.0,0,0,79.0,2,0
+321450_BBB_2014J,4,BBB,F,Wales,Lower Than A Level,40-50%,0-35,1,120,N,15,3,1,48.0,0,0,68.7,3,0
+365097_BBB_2014J,1,BBB,F,North Region,A Level or Equivalent,30-40%,0-35,0,120,N,96,12,1,1.0,0,0,1.0,1,1
+365097_BBB_2014J,2,BBB,F,North Region,A Level or Equivalent,30-40%,0-35,0,120,N,117,9,1,76.0,0,0,38.5,2,0
+365097_BBB_2014J,3,BBB,F,North Region,A Level or Equivalent,30-40%,0-35,0,120,N,13,5,0,0.0,0,0,38.5,2,0
+365097_BBB_2014J,4,BBB,F,North Region,A Level or Equivalent,30-40%,0-35,0,120,N,81,5,1,77.0,0,0,51.3,3,0
+433939_BBB_2014J,1,BBB,F,Yorkshire Region,Lower Than A Level,50-60%,35-55,1,60,N,80,12,1,1.0,0,0,1.0,1,1
+433939_BBB_2014J,2,BBB,F,Yorkshire Region,Lower Than A Level,50-60%,35-55,1,60,N,17,4,1,58.0,0,0,29.5,2,0
+433939_BBB_2014J,3,BBB,F,Yorkshire Region,Lower Than A Level,50-60%,35-55,1,60,N,0,0,0,0.0,0,0,29.5,2,0
+433939_BBB_2014J,4,BBB,F,Yorkshire Region,Lower Than A Level,50-60%,35-55,1,60,N,79,5,1,63.0,0,0,40.7,3,0
+561206_BBB_2014J,1,BBB,F,East Anglian Region,HE Qualification,70-80%,35-55,0,60,N,48,4,1,1.0,0,0,1.0,1,1
+561206_BBB_2014J,2,BBB,F,East Anglian Region,HE Qualification,70-80%,35-55,0,60,N,67,5,1,56.0,0,0,28.5,2,0
+561206_BBB_2014J,3,BBB,F,East Anglian Region,HE Qualification,70-80%,35-55,0,60,N,56,2,0,0.0,0,0,28.5,2,0
+561206_BBB_2014J,4,BBB,F,East Anglian Region,HE Qualification,70-80%,35-55,0,60,N,69,4,1,63.0,0,0,40.0,3,0
+578710_BBB_2014J,1,BBB,F,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,150,9,1,100.0,0,0,100.0,1,0
+578710_BBB_2014J,2,BBB,F,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,136,10,1,79.0,0,0,89.5,2,0
+578710_BBB_2014J,3,BBB,F,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,43,4,0,0.0,0,0,89.5,2,0
+578710_BBB_2014J,4,BBB,F,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,50,4,1,60.0,0,0,79.7,3,0
+594872_BBB_2014J,1,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,70,9,1,1.0,0,0,1.0,1,1
+594872_BBB_2014J,2,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,23,3,1,79.0,0,0,40.0,2,0
+594872_BBB_2014J,3,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,1,1,0,0.0,0,0,40.0,2,0
+594872_BBB_2014J,4,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,136,4,1,82.0,0,0,54.0,3,0
+623689_BBB_2014J,1,BBB,F,North Region,Lower Than A Level,60-70%,0-35,0,60,N,35,2,1,100.0,0,0,100.0,1,0
+623689_BBB_2014J,2,BBB,F,North Region,Lower Than A Level,60-70%,0-35,0,60,N,2,2,1,85.0,1,0,92.5,2,0
+623689_BBB_2014J,3,BBB,F,North Region,Lower Than A Level,60-70%,0-35,0,60,N,0,0,0,0.0,0,0,92.5,2,0
+623689_BBB_2014J,4,BBB,F,North Region,Lower Than A Level,60-70%,0-35,0,60,N,21,4,1,84.0,0,0,89.7,3,0
+629127_BBB_2014J,1,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,35-55,0,60,N,1535,35,1,100.0,0,0,100.0,1,0
+629127_BBB_2014J,2,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,35-55,0,60,N,416,28,1,78.0,0,0,89.0,2,0
+629127_BBB_2014J,3,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,35-55,0,60,N,362,26,0,0.0,0,0,89.0,2,0
+629127_BBB_2014J,4,BBB,F,East Anglian Region,A Level or Equivalent,50-60%,35-55,0,60,N,495,28,1,85.0,0,0,87.7,3,0
+639724_BBB_2014J,1,BBB,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,90,N,268,14,1,100.0,0,0,100.0,1,0
+639724_BBB_2014J,2,BBB,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,90,N,185,12,1,90.0,0,0,95.0,2,0
+639724_BBB_2014J,3,BBB,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,90,N,16,3,0,0.0,0,0,95.0,2,0
+639724_BBB_2014J,4,BBB,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,90,N,304,13,1,85.0,0,0,91.7,3,0
+642122_BBB_2014J,1,BBB,F,Scotland,HE Qualification,20-30%,35-55,0,60,N,117,7,1,100.0,0,0,100.0,1,0
+642122_BBB_2014J,2,BBB,F,Scotland,HE Qualification,20-30%,35-55,0,60,N,1254,3,1,65.0,0,0,82.5,2,0
+642122_BBB_2014J,3,BBB,F,Scotland,HE Qualification,20-30%,35-55,0,60,N,4,1,0,0.0,0,0,82.5,2,0
+642122_BBB_2014J,4,BBB,F,Scotland,HE Qualification,20-30%,35-55,0,60,N,77,4,1,65.0,0,0,76.7,3,0
+642595_BBB_2014J,1,BBB,F,South Region,A Level or Equivalent,70-80%,35-55,0,60,N,288,11,1,100.0,1,0,100.0,1,0
+642595_BBB_2014J,2,BBB,F,South Region,A Level or Equivalent,70-80%,35-55,0,60,N,324,14,1,75.0,0,0,87.5,2,0
+642595_BBB_2014J,3,BBB,F,South Region,A Level or Equivalent,70-80%,35-55,0,60,N,75,5,0,0.0,0,0,87.5,2,0
+642595_BBB_2014J,4,BBB,F,South Region,A Level or Equivalent,70-80%,35-55,0,60,N,610,20,1,80.0,0,0,85.0,3,0
+644101_BBB_2014J,1,BBB,F,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,20,2,1,1.0,0,0,1.0,1,1
+644101_BBB_2014J,2,BBB,F,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,92,2,1,64.0,1,0,32.5,2,0
+644101_BBB_2014J,3,BBB,F,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,39,3,0,0.0,0,0,32.5,2,0
+644101_BBB_2014J,4,BBB,F,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,34,3,1,58.0,0,0,41.0,3,0
+648751_BBB_2014J,1,BBB,M,Scotland,HE Qualification,50-60%,35-55,0,60,N,86,4,1,100.0,1,0,100.0,1,0
+648751_BBB_2014J,2,BBB,M,Scotland,HE Qualification,50-60%,35-55,0,60,N,13,1,1,60.0,0,0,80.0,2,0
+648751_BBB_2014J,3,BBB,M,Scotland,HE Qualification,50-60%,35-55,0,60,N,1,1,0,0.0,0,0,80.0,2,0
+648751_BBB_2014J,4,BBB,M,Scotland,HE Qualification,50-60%,35-55,0,60,N,264,9,1,53.0,0,0,71.0,3,0
+652556_BBB_2014J,1,BBB,F,East Midlands Region,A Level or Equivalent,10-20,35-55,0,60,N,166,6,1,1.0,0,0,1.0,1,1
+652556_BBB_2014J,2,BBB,F,East Midlands Region,A Level or Equivalent,10-20,35-55,0,60,N,144,5,1,78.0,0,0,39.5,2,0
+652556_BBB_2014J,3,BBB,F,East Midlands Region,A Level or Equivalent,10-20,35-55,0,60,N,0,0,0,0.0,0,0,39.5,2,0
+652556_BBB_2014J,4,BBB,F,East Midlands Region,A Level or Equivalent,10-20,35-55,0,60,N,94,4,1,80.0,1,0,53.0,3,0
+653188_BBB_2014J,1,BBB,F,South East Region,Lower Than A Level,0-10%,0-35,0,60,N,101,9,1,100.0,0,0,100.0,1,0
+653188_BBB_2014J,2,BBB,F,South East Region,Lower Than A Level,0-10%,0-35,0,60,N,81,4,1,30.0,1,0,65.0,2,1
+653188_BBB_2014J,3,BBB,F,South East Region,Lower Than A Level,0-10%,0-35,0,60,N,51,5,0,0.0,0,0,65.0,2,0
+653188_BBB_2014J,4,BBB,F,South East Region,Lower Than A Level,0-10%,0-35,0,60,N,48,3,1,39.0,1,0,56.3,3,1
+653465_BBB_2014J,1,BBB,F,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,60,N,227,9,1,1.0,0,0,1.0,1,1
+653465_BBB_2014J,2,BBB,F,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,60,N,168,8,1,44.0,0,0,22.5,2,0
+653465_BBB_2014J,3,BBB,F,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,60,N,0,0,0,0.0,0,0,22.5,2,0
+653465_BBB_2014J,4,BBB,F,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,60,N,44,5,0,0.0,0,1,22.5,2,1
+656187_BBB_2014J,1,BBB,M,Ireland,A Level or Equivalent,20-30%,0-35,0,60,N,129,3,1,100.0,0,0,100.0,1,0
+656187_BBB_2014J,2,BBB,M,Ireland,A Level or Equivalent,20-30%,0-35,0,60,N,6,2,1,75.0,0,0,87.5,2,0
+656187_BBB_2014J,3,BBB,M,Ireland,A Level or Equivalent,20-30%,0-35,0,60,N,1,1,0,0.0,0,0,87.5,2,0
+656187_BBB_2014J,4,BBB,M,Ireland,A Level or Equivalent,20-30%,0-35,0,60,N,26,2,1,64.0,0,0,79.7,3,0
+675526_BBB_2014J,1,BBB,F,Scotland,Lower Than A Level,0-10%,35-55,0,120,N,590,25,1,100.0,0,0,100.0,1,0
+675526_BBB_2014J,2,BBB,F,Scotland,Lower Than A Level,0-10%,35-55,0,120,N,230,20,1,70.0,0,0,85.0,2,0
+675526_BBB_2014J,3,BBB,F,Scotland,Lower Than A Level,0-10%,35-55,0,120,N,113,8,0,0.0,0,0,85.0,2,0
+675526_BBB_2014J,4,BBB,F,Scotland,Lower Than A Level,0-10%,35-55,0,120,N,273,12,1,70.0,0,0,80.0,3,0
+682056_BBB_2014J,1,BBB,F,Scotland,Lower Than A Level,20-30%,0-35,0,60,N,113,7,1,100.0,0,0,100.0,1,0
+682056_BBB_2014J,2,BBB,F,Scotland,Lower Than A Level,20-30%,0-35,0,60,N,195,6,1,53.0,0,0,76.5,2,0
+682056_BBB_2014J,3,BBB,F,Scotland,Lower Than A Level,20-30%,0-35,0,60,N,0,0,0,0.0,0,0,76.5,2,0
+682056_BBB_2014J,4,BBB,F,Scotland,Lower Than A Level,20-30%,0-35,0,60,N,2,2,0,0.0,0,1,76.5,2,1
+688130_BBB_2014J,1,BBB,F,Scotland,Lower Than A Level,0-10%,0-35,0,60,Y,19,1,1,1.0,0,0,1.0,1,1
+688130_BBB_2014J,2,BBB,F,Scotland,Lower Than A Level,0-10%,0-35,0,60,Y,11,2,1,65.0,1,0,33.0,2,0
+688130_BBB_2014J,3,BBB,F,Scotland,Lower Than A Level,0-10%,0-35,0,60,Y,1,1,0,0.0,0,0,33.0,2,0
+688130_BBB_2014J,4,BBB,F,Scotland,Lower Than A Level,0-10%,0-35,0,60,Y,0,0,1,58.0,0,0,41.3,3,0
+688519_BBB_2014J,1,BBB,M,East Anglian Region,Lower Than A Level,60-70%,35-55,0,60,N,234,12,1,100.0,0,0,100.0,1,0
+688519_BBB_2014J,2,BBB,M,East Anglian Region,Lower Than A Level,60-70%,35-55,0,60,N,184,14,1,78.0,0,0,89.0,2,0
+688519_BBB_2014J,3,BBB,M,East Anglian Region,Lower Than A Level,60-70%,35-55,0,60,N,103,6,0,0.0,0,0,89.0,2,0
+688519_BBB_2014J,4,BBB,M,East Anglian Region,Lower Than A Level,60-70%,35-55,0,60,N,319,13,1,75.0,0,0,84.3,3,0
+689298_BBB_2014J,1,BBB,M,North Western Region,Lower Than A Level,30-40%,0-35,0,120,Y,19,1,0,0.0,0,1,0.0,0,1
+689298_BBB_2014J,2,BBB,M,North Western Region,Lower Than A Level,30-40%,0-35,0,120,Y,0,0,0,0.0,0,1,0.0,0,1
+689298_BBB_2014J,3,BBB,M,North Western Region,Lower Than A Level,30-40%,0-35,0,120,Y,0,0,0,0.0,0,0,0.0,0,0
+689298_BBB_2014J,4,BBB,M,North Western Region,Lower Than A Level,30-40%,0-35,0,120,Y,0,0,0,0.0,0,1,0.0,0,1
+691094_BBB_2014J,1,BBB,F,West Midlands Region,Lower Than A Level,0-10%,0-35,0,120,N,80,4,1,100.0,0,0,100.0,1,0
+691094_BBB_2014J,2,BBB,F,West Midlands Region,Lower Than A Level,0-10%,0-35,0,120,N,115,9,1,79.0,0,0,89.5,2,0
+691094_BBB_2014J,3,BBB,F,West Midlands Region,Lower Than A Level,0-10%,0-35,0,120,N,6,2,0,0.0,0,0,89.5,2,0
+691094_BBB_2014J,4,BBB,F,West Midlands Region,Lower Than A Level,0-10%,0-35,0,120,N,40,3,1,65.0,0,0,81.3,3,0
+692207_BBB_2014J,1,BBB,F,Ireland,Lower Than A Level,50-60%,0-35,0,60,N,15,1,1,0.0,0,0,0.0,1,1
+692207_BBB_2014J,2,BBB,F,Ireland,Lower Than A Level,50-60%,0-35,0,60,N,22,1,1,70.0,0,0,35.0,2,0
+692207_BBB_2014J,3,BBB,F,Ireland,Lower Than A Level,50-60%,0-35,0,60,N,0,0,0,0.0,0,0,35.0,2,0
+692207_BBB_2014J,4,BBB,F,Ireland,Lower Than A Level,50-60%,0-35,0,60,N,8,1,1,68.0,0,0,46.0,3,0
+692484_BBB_2014J,1,BBB,F,Wales,HE Qualification,20-30%,35-55,0,60,N,237,9,1,1.0,0,0,1.0,1,1
+692484_BBB_2014J,2,BBB,F,Wales,HE Qualification,20-30%,35-55,0,60,N,119,4,1,86.0,0,0,43.5,2,0
+692484_BBB_2014J,3,BBB,F,Wales,HE Qualification,20-30%,35-55,0,60,N,43,2,0,0.0,0,0,43.5,2,0
+692484_BBB_2014J,4,BBB,F,Wales,HE Qualification,20-30%,35-55,0,60,N,155,4,1,72.0,0,0,53.0,3,0
+697428_BBB_2014J,1,BBB,M,East Midlands Region,Lower Than A Level,70-80%,35-55,0,60,N,7,3,1,100.0,0,0,100.0,1,0
+697428_BBB_2014J,2,BBB,M,East Midlands Region,Lower Than A Level,70-80%,35-55,0,60,N,1,1,1,75.0,1,0,87.5,2,0
+697428_BBB_2014J,3,BBB,M,East Midlands Region,Lower Than A Level,70-80%,35-55,0,60,N,0,0,0,0.0,0,0,87.5,2,0
+697428_BBB_2014J,4,BBB,M,East Midlands Region,Lower Than A Level,70-80%,35-55,0,60,N,0,0,1,70.0,1,0,81.7,3,0
+2394741_BBB_2014J,1,BBB,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,115,6,1,1.0,0,0,1.0,1,1
+2394741_BBB_2014J,2,BBB,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,129,4,1,50.0,0,0,25.5,2,0
+2394741_BBB_2014J,3,BBB,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,65,2,0,0.0,0,0,25.5,2,0
+2394741_BBB_2014J,4,BBB,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,3,1,0,0.0,0,1,25.5,2,1
+138997_CCC_2014J,1,CCC,M,Scotland,A Level or Equivalent,60-70%,0-35,0,45,N,59,11,1,56.0,1,0,56.0,1,0
+138997_CCC_2014J,2,CCC,M,Scotland,A Level or Equivalent,60-70%,0-35,0,45,N,31,8,0,0.0,0,1,56.0,1,1
+138997_CCC_2014J,3,CCC,M,Scotland,A Level or Equivalent,60-70%,0-35,0,45,N,85,8,1,40.0,1,0,48.0,2,0
+138997_CCC_2014J,4,CCC,M,Scotland,A Level or Equivalent,60-70%,0-35,0,45,N,8,5,0,0.0,0,1,48.0,2,1
+145490_CCC_2014J,1,CCC,M,London Region,Lower Than A Level,40-50%,35-55,0,180,N,395,27,1,56.0,1,0,56.0,1,0
+145490_CCC_2014J,2,CCC,M,London Region,Lower Than A Level,40-50%,35-55,0,180,N,36,5,0,0.0,0,1,56.0,1,1
+145490_CCC_2014J,3,CCC,M,London Region,Lower Than A Level,40-50%,35-55,0,180,N,374,9,1,68.0,1,0,62.0,2,0
+145490_CCC_2014J,4,CCC,M,London Region,Lower Than A Level,40-50%,35-55,0,180,N,15,3,0,0.0,0,1,62.0,2,1
+297166_CCC_2014J,1,CCC,F,London Region,Lower Than A Level,10-20,35-55,0,60,N,172,10,1,78.0,1,0,78.0,1,0
+297166_CCC_2014J,2,CCC,F,London Region,Lower Than A Level,10-20,35-55,0,60,N,99,2,1,34.0,0,0,56.0,2,1
+297166_CCC_2014J,3,CCC,F,London Region,Lower Than A Level,10-20,35-55,0,60,N,211,1,1,81.0,1,0,64.3,3,0
+297166_CCC_2014J,4,CCC,F,London Region,Lower Than A Level,10-20,35-55,0,60,N,34,4,1,45.0,1,0,59.5,4,0
+328674_CCC_2014J,1,CCC,F,East Anglian Region,Lower Than A Level,60-70%,0-35,0,90,N,26,2,0,0.0,0,1,0.0,0,1
+328674_CCC_2014J,2,CCC,F,East Anglian Region,Lower Than A Level,60-70%,0-35,0,90,N,0,0,0,0.0,0,1,0.0,0,1
+328674_CCC_2014J,3,CCC,F,East Anglian Region,Lower Than A Level,60-70%,0-35,0,90,N,0,0,0,0.0,0,1,0.0,0,1
+328674_CCC_2014J,4,CCC,F,East Anglian Region,Lower Than A Level,60-70%,0-35,0,90,N,0,0,0,0.0,0,1,0.0,0,1
+335914_CCC_2014J,1,CCC,F,Ireland,A Level or Equivalent,20-30%,0-35,0,30,N,80,7,1,78.0,1,0,78.0,1,0
+335914_CCC_2014J,2,CCC,F,Ireland,A Level or Equivalent,20-30%,0-35,0,30,N,18,5,0,0.0,0,1,78.0,1,1
+335914_CCC_2014J,3,CCC,F,Ireland,A Level or Equivalent,20-30%,0-35,0,30,N,0,0,0,0.0,0,1,78.0,1,1
+335914_CCC_2014J,4,CCC,F,Ireland,A Level or Equivalent,20-30%,0-35,0,30,N,0,0,0,0.0,0,1,78.0,1,1
+402883_CCC_2014J,1,CCC,F,Wales,Lower Than A Level,0-10%,0-35,0,30,N,117,10,0,0.0,0,1,0.0,0,1
+402883_CCC_2014J,2,CCC,F,Wales,Lower Than A Level,0-10%,0-35,0,30,N,135,10,0,0.0,0,1,0.0,0,1
+402883_CCC_2014J,3,CCC,F,Wales,Lower Than A Level,0-10%,0-35,0,30,N,22,1,1,18.0,1,0,18.0,1,1
+402883_CCC_2014J,4,CCC,F,Wales,Lower Than A Level,0-10%,0-35,0,30,N,0,0,0,0.0,0,1,18.0,1,1
+466360_CCC_2014J,1,CCC,M,South West Region,HE Qualification,30-40%,35-55,0,30,N,179,12,1,100.0,1,0,100.0,1,0
+466360_CCC_2014J,2,CCC,M,South West Region,HE Qualification,30-40%,35-55,0,30,N,86,11,1,92.0,0,0,96.0,2,0
+466360_CCC_2014J,3,CCC,M,South West Region,HE Qualification,30-40%,35-55,0,30,N,130,8,1,100.0,1,0,97.3,3,0
+466360_CCC_2014J,4,CCC,M,South West Region,HE Qualification,30-40%,35-55,0,30,N,101,9,1,90.0,0,0,95.5,4,0
+505108_CCC_2014J,1,CCC,M,North Western Region,HE Qualification,70-80%,0-35,0,60,N,583,25,1,33.0,1,0,33.0,1,1
+505108_CCC_2014J,2,CCC,M,North Western Region,HE Qualification,70-80%,0-35,0,60,N,252,17,0,0.0,0,1,33.0,1,1
+505108_CCC_2014J,3,CCC,M,North Western Region,HE Qualification,70-80%,0-35,0,60,N,316,12,1,53.0,1,0,43.0,2,0
+505108_CCC_2014J,4,CCC,M,North Western Region,HE Qualification,70-80%,0-35,0,60,N,133,9,0,0.0,0,1,43.0,2,1
+507031_CCC_2014J,1,CCC,M,Scotland,A Level or Equivalent,90-100%,35-55,0,120,N,27,5,0,0.0,0,1,0.0,0,1
+507031_CCC_2014J,2,CCC,M,Scotland,A Level or Equivalent,90-100%,35-55,0,120,N,31,2,0,0.0,0,1,0.0,0,1
+507031_CCC_2014J,3,CCC,M,Scotland,A Level or Equivalent,90-100%,35-55,0,120,N,5,3,0,0.0,0,1,0.0,0,1
+507031_CCC_2014J,4,CCC,M,Scotland,A Level or Equivalent,90-100%,35-55,0,120,N,2,1,0,0.0,0,1,0.0,0,1
+519684_CCC_2014J,1,CCC,M,Scotland,HE Qualification,70-80%,0-35,0,30,N,344,16,1,89.0,1,0,89.0,1,0
+519684_CCC_2014J,2,CCC,M,Scotland,HE Qualification,70-80%,0-35,0,30,N,96,5,1,82.0,0,0,85.5,2,0
+519684_CCC_2014J,3,CCC,M,Scotland,HE Qualification,70-80%,0-35,0,30,N,0,0,0,0.0,0,1,85.5,2,1
+519684_CCC_2014J,4,CCC,M,Scotland,HE Qualification,70-80%,0-35,0,30,N,21,2,0,0.0,0,1,85.5,2,1
+522257_CCC_2014J,1,CCC,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,541,34,1,89.0,1,0,89.0,1,0
+522257_CCC_2014J,2,CCC,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,206,14,1,92.0,0,0,90.5,2,0
+522257_CCC_2014J,3,CCC,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,227,14,1,92.0,1,0,91.0,3,0
+522257_CCC_2014J,4,CCC,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,200,20,1,93.0,1,0,91.5,4,0
+523872_CCC_2014J,1,CCC,M,South Region,Lower Than A Level,50-60%,0-35,0,60,N,671,17,1,67.0,1,0,67.0,1,0
+523872_CCC_2014J,2,CCC,M,South Region,Lower Than A Level,50-60%,0-35,0,60,N,308,15,1,70.0,1,0,68.5,2,0
+523872_CCC_2014J,3,CCC,M,South Region,Lower Than A Level,50-60%,0-35,0,60,N,165,10,1,91.0,1,0,76.0,3,0
+523872_CCC_2014J,4,CCC,M,South Region,Lower Than A Level,50-60%,0-35,0,60,N,171,8,1,89.0,0,0,79.2,4,0
+551214_CCC_2014J,1,CCC,M,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,29,6,0,0.0,0,1,0.0,0,1
+551214_CCC_2014J,2,CCC,M,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,25,8,1,80.0,1,0,80.0,1,0
+551214_CCC_2014J,3,CCC,M,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,71,6,1,93.0,1,0,86.5,2,0
+551214_CCC_2014J,4,CCC,M,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,11,5,1,77.0,1,0,83.3,3,0
+557608_CCC_2014J,1,CCC,F,South East Region,A Level or Equivalent,40-50%,0-35,0,90,N,192,8,1,56.0,1,0,56.0,1,0
+557608_CCC_2014J,2,CCC,F,South East Region,A Level or Equivalent,40-50%,0-35,0,90,N,3,1,1,74.0,1,0,65.0,2,0
+557608_CCC_2014J,3,CCC,F,South East Region,A Level or Equivalent,40-50%,0-35,0,90,N,65,1,1,54.0,1,0,61.3,3,0
+557608_CCC_2014J,4,CCC,F,South East Region,A Level or Equivalent,40-50%,0-35,0,90,N,4,2,0,0.0,0,1,61.3,3,1
+561009_CCC_2014J,1,CCC,F,Scotland,A Level or Equivalent,0-10%,0-35,0,120,Y,308,19,1,100.0,1,0,100.0,1,0
+561009_CCC_2014J,2,CCC,F,Scotland,A Level or Equivalent,0-10%,0-35,0,120,Y,54,9,1,90.0,0,0,95.0,2,0
+561009_CCC_2014J,3,CCC,F,Scotland,A Level or Equivalent,0-10%,0-35,0,120,Y,170,8,1,90.0,1,0,93.3,3,0
+561009_CCC_2014J,4,CCC,F,Scotland,A Level or Equivalent,0-10%,0-35,0,120,Y,52,7,1,90.0,0,0,92.5,4,0
+565840_CCC_2014J,1,CCC,M,Wales,A Level or Equivalent,70-80%,0-35,0,210,N,160,13,1,22.0,1,0,22.0,1,1
+565840_CCC_2014J,2,CCC,M,Wales,A Level or Equivalent,70-80%,0-35,0,210,N,3,2,1,40.0,0,0,31.0,2,0
+565840_CCC_2014J,3,CCC,M,Wales,A Level or Equivalent,70-80%,0-35,0,210,N,116,4,1,31.0,1,0,31.0,3,1
+565840_CCC_2014J,4,CCC,M,Wales,A Level or Equivalent,70-80%,0-35,0,210,N,21,3,0,0.0,0,1,31.0,3,1
+569277_CCC_2014J,1,CCC,M,East Midlands Region,Lower Than A Level,90-100%,0-35,0,60,N,308,17,1,78.0,1,0,78.0,1,0
+569277_CCC_2014J,2,CCC,M,East Midlands Region,Lower Than A Level,90-100%,0-35,0,60,N,23,5,1,82.0,0,0,80.0,2,0
+569277_CCC_2014J,3,CCC,M,East Midlands Region,Lower Than A Level,90-100%,0-35,0,60,N,81,4,1,86.0,1,0,82.0,3,0
+569277_CCC_2014J,4,CCC,M,East Midlands Region,Lower Than A Level,90-100%,0-35,0,60,N,50,11,1,95.0,0,0,85.2,4,0
+570453_CCC_2014J,1,CCC,M,North Western Region,A Level or Equivalent,0-10%,0-35,0,60,N,136,9,1,78.0,1,0,78.0,1,0
+570453_CCC_2014J,2,CCC,M,North Western Region,A Level or Equivalent,0-10%,0-35,0,60,N,17,3,1,70.0,0,0,74.0,2,0
+570453_CCC_2014J,3,CCC,M,North Western Region,A Level or Equivalent,0-10%,0-35,0,60,N,1,1,0,0.0,0,1,74.0,2,1
+570453_CCC_2014J,4,CCC,M,North Western Region,A Level or Equivalent,0-10%,0-35,0,60,N,15,1,1,72.0,1,0,73.3,3,0
+581288_CCC_2014J,1,CCC,M,North Western Region,HE Qualification,90-100%,35-55,0,90,N,130,14,1,67.0,1,0,67.0,1,0
+581288_CCC_2014J,2,CCC,M,North Western Region,HE Qualification,90-100%,35-55,0,90,N,37,8,1,86.0,0,0,76.5,2,0
+581288_CCC_2014J,3,CCC,M,North Western Region,HE Qualification,90-100%,35-55,0,90,N,83,6,1,92.0,1,0,81.7,3,0
+581288_CCC_2014J,4,CCC,M,North Western Region,HE Qualification,90-100%,35-55,0,90,N,70,10,1,81.0,0,0,81.5,4,0
+585134_CCC_2014J,1,CCC,M,Wales,HE Qualification,30-40%,35-55,0,60,N,174,7,1,100.0,1,0,100.0,1,0
+585134_CCC_2014J,2,CCC,M,Wales,HE Qualification,30-40%,35-55,0,60,N,73,6,1,96.0,0,0,98.0,2,0
+585134_CCC_2014J,3,CCC,M,Wales,HE Qualification,30-40%,35-55,0,60,N,97,4,1,98.0,1,0,98.0,3,0
+585134_CCC_2014J,4,CCC,M,Wales,HE Qualification,30-40%,35-55,0,60,N,27,5,1,90.0,0,0,96.0,4,0
+595938_CCC_2014J,1,CCC,M,East Midlands Region,HE Qualification,30-40%,35-55,0,30,N,374,14,1,33.0,1,0,33.0,1,1
+595938_CCC_2014J,2,CCC,M,East Midlands Region,HE Qualification,30-40%,35-55,0,30,N,133,7,1,58.0,0,0,45.5,2,0
+595938_CCC_2014J,3,CCC,M,East Midlands Region,HE Qualification,30-40%,35-55,0,30,N,16,2,0,0.0,0,1,45.5,2,1
+595938_CCC_2014J,4,CCC,M,East Midlands Region,HE Qualification,30-40%,35-55,0,30,N,19,1,0,0.0,0,1,45.5,2,1
+599663_CCC_2014J,1,CCC,M,North Region,HE Qualification,30-40%,0-35,0,60,N,271,15,1,67.0,1,0,67.0,1,0
+599663_CCC_2014J,2,CCC,M,North Region,HE Qualification,30-40%,0-35,0,60,N,44,5,0,0.0,0,1,67.0,1,1
+599663_CCC_2014J,3,CCC,M,North Region,HE Qualification,30-40%,0-35,0,60,N,45,5,1,69.0,1,0,68.0,2,0
+599663_CCC_2014J,4,CCC,M,North Region,HE Qualification,30-40%,0-35,0,60,N,31,8,1,86.0,0,0,74.0,3,0
+628300_CCC_2014J,1,CCC,M,East Anglian Region,A Level or Equivalent,40-50%,0-35,0,60,N,153,7,1,100.0,1,0,100.0,1,0
+628300_CCC_2014J,2,CCC,M,East Anglian Region,A Level or Equivalent,40-50%,0-35,0,60,N,29,9,1,94.0,0,0,97.0,2,0
+628300_CCC_2014J,3,CCC,M,East Anglian Region,A Level or Equivalent,40-50%,0-35,0,60,N,0,0,0,0.0,0,1,97.0,2,1
+628300_CCC_2014J,4,CCC,M,East Anglian Region,A Level or Equivalent,40-50%,0-35,0,60,N,5,2,1,93.0,0,0,95.7,3,0
+631117_CCC_2014J,1,CCC,M,North Region,HE Qualification,Unknown,35-55,0,30,N,987,29,1,100.0,1,0,100.0,1,0
+631117_CCC_2014J,2,CCC,M,North Region,HE Qualification,Unknown,35-55,0,30,N,180,14,1,96.0,0,0,98.0,2,0
+631117_CCC_2014J,3,CCC,M,North Region,HE Qualification,Unknown,35-55,0,30,N,244,11,1,93.0,1,0,96.3,3,0
+631117_CCC_2014J,4,CCC,M,North Region,HE Qualification,Unknown,35-55,0,30,N,331,14,1,94.0,0,0,95.8,4,0
+631491_CCC_2014J,1,CCC,M,London Region,Post Graduate Qualification,20-30%,35-55,0,90,N,874,26,1,100.0,1,0,100.0,1,0
+631491_CCC_2014J,2,CCC,M,London Region,Post Graduate Qualification,20-30%,35-55,0,90,N,574,21,1,100.0,0,0,100.0,2,0
+631491_CCC_2014J,3,CCC,M,London Region,Post Graduate Qualification,20-30%,35-55,0,90,N,209,9,1,100.0,1,0,100.0,3,0
+631491_CCC_2014J,4,CCC,M,London Region,Post Graduate Qualification,20-30%,35-55,0,90,N,109,12,1,100.0,1,0,100.0,4,0
+632700_CCC_2014J,1,CCC,M,London Region,A Level or Equivalent,0-10%,0-35,0,60,N,182,7,1,100.0,1,0,100.0,1,0
+632700_CCC_2014J,2,CCC,M,London Region,A Level or Equivalent,0-10%,0-35,0,60,N,16,5,1,86.0,0,0,93.0,2,0
+632700_CCC_2014J,3,CCC,M,London Region,A Level or Equivalent,0-10%,0-35,0,60,N,0,0,0,0.0,0,1,93.0,2,1
+632700_CCC_2014J,4,CCC,M,London Region,A Level or Equivalent,0-10%,0-35,0,60,N,0,0,0,0.0,0,1,93.0,2,1
+633960_CCC_2014J,1,CCC,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,563,20,1,100.0,1,0,100.0,1,0
+633960_CCC_2014J,2,CCC,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,352,18,1,94.0,0,0,97.0,2,0
+633960_CCC_2014J,3,CCC,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,195,13,1,100.0,1,0,98.0,3,0
+633960_CCC_2014J,4,CCC,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,45,12,1,100.0,0,0,98.5,4,0
+647865_CCC_2014J,1,CCC,M,East Anglian Region,A Level or Equivalent,30-40%,0-35,0,60,N,73,13,1,78.0,1,0,78.0,1,0
+647865_CCC_2014J,2,CCC,M,East Anglian Region,A Level or Equivalent,30-40%,0-35,0,60,N,28,5,1,80.0,0,0,79.0,2,0
+647865_CCC_2014J,3,CCC,M,East Anglian Region,A Level or Equivalent,30-40%,0-35,0,60,N,56,3,1,69.0,1,0,75.7,3,0
+647865_CCC_2014J,4,CCC,M,East Anglian Region,A Level or Equivalent,30-40%,0-35,0,60,N,31,3,1,31.0,1,0,64.5,4,1
+677006_CCC_2014J,1,CCC,M,Wales,HE Qualification,90-100%,0-35,0,90,N,318,20,1,100.0,1,0,100.0,1,0
+677006_CCC_2014J,2,CCC,M,Wales,HE Qualification,90-100%,0-35,0,90,N,238,13,1,92.0,0,0,96.0,2,0
+677006_CCC_2014J,3,CCC,M,Wales,HE Qualification,90-100%,0-35,0,90,N,184,10,1,89.0,1,0,93.7,3,0
+677006_CCC_2014J,4,CCC,M,Wales,HE Qualification,90-100%,0-35,0,90,N,129,9,1,94.0,0,0,93.8,4,0
+679386_CCC_2014J,1,CCC,M,South West Region,Lower Than A Level,70-80%,0-35,0,120,N,182,5,1,78.0,1,0,78.0,1,0
+679386_CCC_2014J,2,CCC,M,South West Region,Lower Than A Level,70-80%,0-35,0,120,N,36,3,1,88.0,0,0,83.0,2,0
+679386_CCC_2014J,3,CCC,M,South West Region,Lower Than A Level,70-80%,0-35,0,120,N,67,2,1,69.0,1,0,78.3,3,0
+679386_CCC_2014J,4,CCC,M,South West Region,Lower Than A Level,70-80%,0-35,0,120,N,82,5,1,58.0,1,0,73.2,4,0
+687772_CCC_2014J,1,CCC,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,507,24,1,100.0,1,0,100.0,1,0
+687772_CCC_2014J,2,CCC,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,93,8,0,0.0,0,1,100.0,1,1
+687772_CCC_2014J,3,CCC,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,148,7,1,100.0,1,0,100.0,2,0
+687772_CCC_2014J,4,CCC,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,34,4,0,0.0,0,1,100.0,2,1
+687844_CCC_2014J,1,CCC,F,South West Region,HE Qualification,30-40%,0-35,0,90,N,261,20,1,89.0,1,0,89.0,1,0
+687844_CCC_2014J,2,CCC,F,South West Region,HE Qualification,30-40%,0-35,0,90,N,53,18,1,86.0,0,0,87.5,2,0
+687844_CCC_2014J,3,CCC,F,South West Region,HE Qualification,30-40%,0-35,0,90,N,70,9,1,64.0,1,0,79.7,3,0
+687844_CCC_2014J,4,CCC,F,South West Region,HE Qualification,30-40%,0-35,0,90,N,29,9,1,75.0,0,0,78.5,4,0
+688533_CCC_2014J,1,CCC,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,30,Y,129,9,1,100.0,1,0,100.0,1,0
+688533_CCC_2014J,2,CCC,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,30,Y,24,5,1,96.0,0,0,98.0,2,0
+688533_CCC_2014J,3,CCC,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,30,Y,73,4,1,98.0,1,0,98.0,3,0
+688533_CCC_2014J,4,CCC,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,30,Y,53,7,1,67.0,0,0,90.2,4,0
+690695_CCC_2014J,1,CCC,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,253,13,1,100.0,1,0,100.0,1,0
+690695_CCC_2014J,2,CCC,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,90,9,1,100.0,0,0,100.0,2,0
+690695_CCC_2014J,3,CCC,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,174,3,1,98.0,1,0,99.3,3,0
+690695_CCC_2014J,4,CCC,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,27,2,1,98.0,1,0,99.0,4,0
+694510_CCC_2014J,1,CCC,M,Yorkshire Region,A Level or Equivalent,10-20,0-35,0,120,N,403,22,1,100.0,1,0,100.0,1,0
+694510_CCC_2014J,2,CCC,M,Yorkshire Region,A Level or Equivalent,10-20,0-35,0,120,N,218,12,1,90.0,0,0,95.0,2,0
+694510_CCC_2014J,3,CCC,M,Yorkshire Region,A Level or Equivalent,10-20,0-35,0,120,N,504,7,1,100.0,1,0,96.7,3,0
+694510_CCC_2014J,4,CCC,M,Yorkshire Region,A Level or Equivalent,10-20,0-35,0,120,N,50,4,1,64.0,0,0,88.5,4,0
+696515_CCC_2014J,1,CCC,F,London Region,Lower Than A Level,50-60%,0-35,0,120,N,191,5,1,78.0,1,0,78.0,1,0
+696515_CCC_2014J,2,CCC,F,London Region,Lower Than A Level,50-60%,0-35,0,120,N,25,3,0,0.0,0,1,78.0,1,1
+696515_CCC_2014J,3,CCC,F,London Region,Lower Than A Level,50-60%,0-35,0,120,N,56,3,1,93.0,1,0,85.5,2,0
+696515_CCC_2014J,4,CCC,F,London Region,Lower Than A Level,50-60%,0-35,0,120,N,8,2,1,50.0,1,0,73.7,3,0
+2013403_CCC_2014J,1,CCC,F,South East Region,A Level or Equivalent,50-60%,35-55,0,60,N,264,14,1,89.0,1,0,89.0,1,0
+2013403_CCC_2014J,2,CCC,F,South East Region,A Level or Equivalent,50-60%,35-55,0,60,N,173,13,1,98.0,0,0,93.5,2,0
+2013403_CCC_2014J,3,CCC,F,South East Region,A Level or Equivalent,50-60%,35-55,0,60,N,278,11,1,87.0,1,0,91.3,3,0
+2013403_CCC_2014J,4,CCC,F,South East Region,A Level or Equivalent,50-60%,35-55,0,60,N,219,18,1,98.0,0,0,93.0,4,0
+2559144_CCC_2014J,1,CCC,F,London Region,A Level or Equivalent,10-20,0-35,0,120,N,232,14,1,89.0,1,0,89.0,1,0
+2559144_CCC_2014J,2,CCC,F,London Region,A Level or Equivalent,10-20,0-35,0,120,N,18,5,1,90.0,0,0,89.5,2,0
+2559144_CCC_2014J,3,CCC,F,London Region,A Level or Equivalent,10-20,0-35,0,120,N,44,3,1,94.0,1,0,91.0,3,0
+2559144_CCC_2014J,4,CCC,F,London Region,A Level or Equivalent,10-20,0-35,0,120,N,13,4,1,80.0,0,0,88.2,4,0
+2595204_CCC_2014J,1,CCC,M,South West Region,Lower Than A Level,30-40%,0-35,0,90,N,165,7,1,56.0,1,0,56.0,1,0
+2595204_CCC_2014J,2,CCC,M,South West Region,Lower Than A Level,30-40%,0-35,0,90,N,20,1,0,0.0,0,1,56.0,1,1
+2595204_CCC_2014J,3,CCC,M,South West Region,Lower Than A Level,30-40%,0-35,0,90,N,385,6,1,57.0,1,0,56.5,2,0
+2595204_CCC_2014J,4,CCC,M,South West Region,Lower Than A Level,30-40%,0-35,0,90,N,159,5,1,35.0,1,0,49.3,3,1
+80329_DDD_2014J,1,DDD,M,South Region,Lower Than A Level,80-90%,0-35,2,90,N,188,19,1,85.0,0,0,85.0,1,0
+80329_DDD_2014J,2,DDD,M,South Region,Lower Than A Level,80-90%,0-35,2,90,N,167,18,1,85.0,0,0,85.0,2,0
+80329_DDD_2014J,3,DDD,M,South Region,Lower Than A Level,80-90%,0-35,2,90,N,55,5,1,88.0,0,0,86.0,3,0
+80329_DDD_2014J,4,DDD,M,South Region,Lower Than A Level,80-90%,0-35,2,90,N,12,2,1,82.0,1,0,85.0,4,0
+110524_DDD_2014J,1,DDD,M,Ireland,Lower Than A Level,50-60%,35-55,0,60,N,232,22,1,80.0,0,0,80.0,1,0
+110524_DDD_2014J,2,DDD,M,Ireland,Lower Than A Level,50-60%,35-55,0,60,N,49,8,1,95.0,0,0,87.5,2,0
+110524_DDD_2014J,3,DDD,M,Ireland,Lower Than A Level,50-60%,35-55,0,60,N,88,7,1,75.0,0,0,83.3,3,0
+110524_DDD_2014J,4,DDD,M,Ireland,Lower Than A Level,50-60%,35-55,0,60,N,65,5,1,86.0,0,0,84.0,4,0
+398816_DDD_2014J,1,DDD,F,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,60,N,217,18,1,70.0,0,0,70.0,1,0
+398816_DDD_2014J,2,DDD,F,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,60,N,137,11,1,65.0,0,0,67.5,2,0
+398816_DDD_2014J,3,DDD,F,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,60,N,130,9,1,68.0,0,0,67.7,3,0
+398816_DDD_2014J,4,DDD,F,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,60,N,248,11,1,62.0,0,0,66.2,4,0
+493876_DDD_2014J,1,DDD,M,London Region,A Level or Equivalent,20-30%,0-35,1,60,N,222,22,1,35.0,0,0,35.0,1,1
+493876_DDD_2014J,2,DDD,M,London Region,A Level or Equivalent,20-30%,0-35,1,60,N,96,9,1,75.0,0,0,55.0,2,0
+493876_DDD_2014J,3,DDD,M,London Region,A Level or Equivalent,20-30%,0-35,1,60,N,24,4,1,45.0,1,0,51.7,3,0
+493876_DDD_2014J,4,DDD,M,London Region,A Level or Equivalent,20-30%,0-35,1,60,N,25,4,1,34.0,1,0,47.2,4,1
+507478_DDD_2014J,1,DDD,M,West Midlands Region,Lower Than A Level,Unknown,0-35,2,60,N,28,5,1,75.0,0,0,75.0,1,0
+507478_DDD_2014J,2,DDD,M,West Midlands Region,Lower Than A Level,Unknown,0-35,2,60,N,16,3,1,55.0,0,0,65.0,2,0
+507478_DDD_2014J,3,DDD,M,West Midlands Region,Lower Than A Level,Unknown,0-35,2,60,N,30,3,1,58.0,0,0,62.7,3,0
+507478_DDD_2014J,4,DDD,M,West Midlands Region,Lower Than A Level,Unknown,0-35,2,60,N,5,1,1,67.0,1,0,63.8,4,0
+514277_DDD_2014J,1,DDD,F,Scotland,HE Qualification,70-80%,0-35,1,60,N,104,12,1,85.0,0,0,85.0,1,0
+514277_DDD_2014J,2,DDD,F,Scotland,HE Qualification,70-80%,0-35,1,60,N,53,2,1,95.0,0,0,90.0,2,0
+514277_DDD_2014J,3,DDD,F,Scotland,HE Qualification,70-80%,0-35,1,60,N,23,4,1,98.0,0,0,92.7,3,0
+514277_DDD_2014J,4,DDD,F,Scotland,HE Qualification,70-80%,0-35,1,60,N,29,7,1,97.0,0,0,93.8,4,0
+515052_DDD_2014J,1,DDD,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,41,10,1,65.0,0,0,65.0,1,0
+515052_DDD_2014J,2,DDD,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,51,8,1,80.0,0,0,72.5,2,0
+515052_DDD_2014J,3,DDD,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,21,4,1,78.0,0,0,74.3,3,0
+515052_DDD_2014J,4,DDD,M,North Region,A Level or Equivalent,70-80%,0-35,0,60,N,19,6,1,58.0,0,0,70.2,4,0
+573646_DDD_2014J,1,DDD,M,North Western Region,A Level or Equivalent,20-30%,35-55,1,60,N,4,1,1,84.0,0,0,84.0,1,0
+573646_DDD_2014J,2,DDD,M,North Western Region,A Level or Equivalent,20-30%,35-55,1,60,N,0,0,1,64.0,0,0,74.0,2,0
+573646_DDD_2014J,3,DDD,M,North Western Region,A Level or Equivalent,20-30%,35-55,1,60,N,10,1,1,64.0,0,0,70.7,3,0
+573646_DDD_2014J,4,DDD,M,North Western Region,A Level or Equivalent,20-30%,35-55,1,60,N,0,0,1,87.0,0,0,74.8,4,0
+574347_DDD_2014J,1,DDD,F,Wales,A Level or Equivalent,20-30%,0-35,0,60,N,66,12,1,80.0,0,0,80.0,1,0
+574347_DDD_2014J,2,DDD,F,Wales,A Level or Equivalent,20-30%,0-35,0,60,N,60,6,1,70.0,0,0,75.0,2,0
+574347_DDD_2014J,3,DDD,F,Wales,A Level or Equivalent,20-30%,0-35,0,60,N,25,3,1,63.0,1,0,71.0,3,0
+574347_DDD_2014J,4,DDD,F,Wales,A Level or Equivalent,20-30%,0-35,0,60,N,0,0,1,69.0,1,0,70.5,4,0
+587375_DDD_2014J,1,DDD,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,295,33,1,80.0,0,0,80.0,1,0
+587375_DDD_2014J,2,DDD,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,164,21,1,75.0,0,0,77.5,2,0
+587375_DDD_2014J,3,DDD,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,131,14,1,85.0,0,0,80.0,3,0
+587375_DDD_2014J,4,DDD,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,85,10,1,82.0,0,0,80.5,4,0
+588179_DDD_2014J,1,DDD,M,South East Region,Lower Than A Level,40-50%,0-35,0,120,N,66,9,1,90.0,0,0,90.0,1,0
+588179_DDD_2014J,2,DDD,M,South East Region,Lower Than A Level,40-50%,0-35,0,120,N,63,8,1,60.0,0,0,75.0,2,0
+588179_DDD_2014J,3,DDD,M,South East Region,Lower Than A Level,40-50%,0-35,0,120,N,43,3,1,90.0,0,0,80.0,3,0
+588179_DDD_2014J,4,DDD,M,South East Region,Lower Than A Level,40-50%,0-35,0,120,N,23,3,1,80.0,1,0,80.0,4,0
+593903_DDD_2014J,1,DDD,M,South Region,A Level or Equivalent,70-80%,0-35,1,210,N,95,9,1,75.0,0,0,75.0,1,0
+593903_DDD_2014J,2,DDD,M,South Region,A Level or Equivalent,70-80%,0-35,1,210,N,57,9,1,75.0,0,0,75.0,2,0
+593903_DDD_2014J,3,DDD,M,South Region,A Level or Equivalent,70-80%,0-35,1,210,N,66,10,1,53.0,0,0,67.7,3,0
+593903_DDD_2014J,4,DDD,M,South Region,A Level or Equivalent,70-80%,0-35,1,210,N,39,9,1,66.0,0,0,67.2,4,0
+603224_DDD_2014J,1,DDD,F,South Region,A Level or Equivalent,90-100%,35-55,0,60,N,1265,42,1,100.0,0,0,100.0,1,0
+603224_DDD_2014J,2,DDD,F,South Region,A Level or Equivalent,90-100%,35-55,0,60,N,733,23,1,85.0,0,0,92.5,2,0
+603224_DDD_2014J,3,DDD,F,South Region,A Level or Equivalent,90-100%,35-55,0,60,N,307,16,1,95.0,0,0,93.3,3,0
+603224_DDD_2014J,4,DDD,F,South Region,A Level or Equivalent,90-100%,35-55,0,60,N,89,9,1,100.0,0,0,95.0,4,0
+619055_DDD_2014J,1,DDD,M,South East Region,HE Qualification,20-30%,0-35,0,120,N,65,5,1,40.0,0,0,40.0,1,0
+619055_DDD_2014J,2,DDD,M,South East Region,HE Qualification,20-30%,0-35,0,120,N,41,4,1,55.0,0,0,47.5,2,0
+619055_DDD_2014J,3,DDD,M,South East Region,HE Qualification,20-30%,0-35,0,120,N,2,2,0,0.0,0,1,47.5,2,1
+619055_DDD_2014J,4,DDD,M,South East Region,HE Qualification,20-30%,0-35,0,120,N,18,2,0,0.0,0,1,47.5,2,1
+623276_DDD_2014J,1,DDD,F,London Region,Lower Than A Level,40-50%,0-35,0,60,N,233,14,1,80.0,0,0,80.0,1,0
+623276_DDD_2014J,2,DDD,F,London Region,Lower Than A Level,40-50%,0-35,0,60,N,64,7,1,75.0,0,0,77.5,2,0
+623276_DDD_2014J,3,DDD,F,London Region,Lower Than A Level,40-50%,0-35,0,60,N,40,4,1,75.0,0,0,76.7,3,0
+623276_DDD_2014J,4,DDD,F,London Region,Lower Than A Level,40-50%,0-35,0,60,N,146,9,1,64.0,0,0,73.5,4,0
+625765_DDD_2014J,1,DDD,F,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,177,11,1,85.0,0,0,85.0,1,0
+625765_DDD_2014J,2,DDD,F,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,49,9,1,70.0,0,0,77.5,2,0
+625765_DDD_2014J,3,DDD,F,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,15,7,1,65.0,0,0,73.3,3,0
+625765_DDD_2014J,4,DDD,F,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,17,4,1,34.0,0,0,63.5,4,1
+626132_DDD_2014J,1,DDD,M,South Region,Lower Than A Level,60-70%,0-35,0,60,N,716,43,1,80.0,0,0,80.0,1,0
+626132_DDD_2014J,2,DDD,M,South Region,Lower Than A Level,60-70%,0-35,0,60,N,454,26,1,90.0,0,0,85.0,2,0
+626132_DDD_2014J,3,DDD,M,South Region,Lower Than A Level,60-70%,0-35,0,60,N,357,20,1,95.0,0,0,88.3,3,0
+626132_DDD_2014J,4,DDD,M,South Region,Lower Than A Level,60-70%,0-35,0,60,N,362,15,1,98.0,0,0,90.8,4,0
+628519_DDD_2014J,1,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,123,4,1,90.0,0,0,90.0,1,0
+628519_DDD_2014J,2,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,100,4,1,75.0,0,0,82.5,2,0
+628519_DDD_2014J,3,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,113,4,1,93.0,0,0,86.0,3,0
+628519_DDD_2014J,4,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,48,5,1,97.0,0,0,88.8,4,0
+629309_DDD_2014J,1,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,Y,1291,34,1,75.0,0,0,75.0,1,0
+629309_DDD_2014J,2,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,Y,561,22,1,85.0,0,0,80.0,2,0
+629309_DDD_2014J,3,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,Y,271,15,1,83.0,0,0,81.0,3,0
+629309_DDD_2014J,4,DDD,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,Y,575,27,1,90.0,0,0,83.2,4,0
+641744_DDD_2014J,1,DDD,F,South East Region,Lower Than A Level,90-100%,0-35,0,60,Y,392,32,1,90.0,0,0,90.0,1,0
+641744_DDD_2014J,2,DDD,F,South East Region,Lower Than A Level,90-100%,0-35,0,60,Y,199,17,1,95.0,1,0,92.5,2,0
+641744_DDD_2014J,3,DDD,F,South East Region,Lower Than A Level,90-100%,0-35,0,60,Y,63,10,1,93.0,0,0,92.7,3,0
+641744_DDD_2014J,4,DDD,F,South East Region,Lower Than A Level,90-100%,0-35,0,60,Y,75,14,1,95.0,1,0,93.2,4,0
+655806_DDD_2014J,1,DDD,F,Scotland,HE Qualification,40-50%,0-35,0,60,N,183,12,1,70.0,0,0,70.0,1,0
+655806_DDD_2014J,2,DDD,F,Scotland,HE Qualification,40-50%,0-35,0,60,N,129,9,1,90.0,0,0,80.0,2,0
+655806_DDD_2014J,3,DDD,F,Scotland,HE Qualification,40-50%,0-35,0,60,N,56,5,1,73.0,1,0,77.7,3,0
+655806_DDD_2014J,4,DDD,F,Scotland,HE Qualification,40-50%,0-35,0,60,N,46,5,1,30.0,1,0,65.8,4,1
+676155_DDD_2014J,1,DDD,F,South Region,A Level or Equivalent,10-20,35-55,0,60,N,289,20,1,80.0,1,0,80.0,1,0
+676155_DDD_2014J,2,DDD,F,South Region,A Level or Equivalent,10-20,35-55,0,60,N,160,16,1,70.0,0,0,75.0,2,0
+676155_DDD_2014J,3,DDD,F,South Region,A Level or Equivalent,10-20,35-55,0,60,N,137,7,1,78.0,1,0,76.0,3,0
+676155_DDD_2014J,4,DDD,F,South Region,A Level or Equivalent,10-20,35-55,0,60,N,111,9,1,23.0,1,0,62.8,4,1
+676766_DDD_2014J,1,DDD,M,South Region,Lower Than A Level,40-50%,0-35,0,70,N,125,15,1,60.0,1,0,60.0,1,0
+676766_DDD_2014J,2,DDD,M,South Region,Lower Than A Level,40-50%,0-35,0,70,N,27,5,1,60.0,0,0,60.0,2,0
+676766_DDD_2014J,3,DDD,M,South Region,Lower Than A Level,40-50%,0-35,0,70,N,31,4,1,33.0,1,0,51.0,3,1
+676766_DDD_2014J,4,DDD,M,South Region,Lower Than A Level,40-50%,0-35,0,70,N,29,5,1,49.0,0,0,50.5,4,0
+677579_DDD_2014J,1,DDD,F,North Western Region,A Level or Equivalent,30-40%,0-35,0,90,N,181,19,1,65.0,0,0,65.0,1,0
+677579_DDD_2014J,2,DDD,F,North Western Region,A Level or Equivalent,30-40%,0-35,0,90,N,38,7,1,50.0,1,0,57.5,2,0
+677579_DDD_2014J,3,DDD,F,North Western Region,A Level or Equivalent,30-40%,0-35,0,90,N,36,5,1,43.0,0,0,52.7,3,0
+677579_DDD_2014J,4,DDD,F,North Western Region,A Level or Equivalent,30-40%,0-35,0,90,N,71,11,1,57.0,1,0,53.8,4,0
+679854_DDD_2014J,1,DDD,F,North Region,HE Qualification,Unknown,0-35,0,90,N,1411,37,1,100.0,0,0,100.0,1,0
+679854_DDD_2014J,2,DDD,F,North Region,HE Qualification,Unknown,0-35,0,90,N,572,24,1,95.0,0,0,97.5,2,0
+679854_DDD_2014J,3,DDD,F,North Region,HE Qualification,Unknown,0-35,0,90,N,221,12,1,85.0,0,0,93.3,3,0
+679854_DDD_2014J,4,DDD,F,North Region,HE Qualification,Unknown,0-35,0,90,N,455,24,1,92.0,0,0,93.0,4,0
+680414_DDD_2014J,1,DDD,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,80,N,961,26,1,60.0,0,0,60.0,1,0
+680414_DDD_2014J,2,DDD,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,80,N,120,3,0,0.0,0,1,60.0,1,1
+680414_DDD_2014J,3,DDD,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,80,N,0,0,0,0.0,0,1,60.0,1,1
+680414_DDD_2014J,4,DDD,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,80,N,0,0,0,0.0,0,1,60.0,1,1
+684854_DDD_2014J,1,DDD,M,Wales,A Level or Equivalent,60-70%,0-35,0,60,N,346,16,1,95.0,0,0,95.0,1,0
+684854_DDD_2014J,2,DDD,M,Wales,A Level or Equivalent,60-70%,0-35,0,60,N,247,18,1,90.0,0,0,92.5,2,0
+684854_DDD_2014J,3,DDD,M,Wales,A Level or Equivalent,60-70%,0-35,0,60,N,146,13,1,90.0,0,0,91.7,3,0
+684854_DDD_2014J,4,DDD,M,Wales,A Level or Equivalent,60-70%,0-35,0,60,N,131,16,1,91.0,0,0,91.5,4,0
+691202_DDD_2014J,1,DDD,F,East Anglian Region,Lower Than A Level,70-80%,35-55,0,60,N,156,14,1,70.0,0,0,70.0,1,0
+691202_DDD_2014J,2,DDD,F,East Anglian Region,Lower Than A Level,70-80%,35-55,0,60,N,117,8,1,75.0,0,0,72.5,2,0
+691202_DDD_2014J,3,DDD,F,East Anglian Region,Lower Than A Level,70-80%,35-55,0,60,N,29,3,1,53.0,0,0,66.0,3,0
+691202_DDD_2014J,4,DDD,F,East Anglian Region,Lower Than A Level,70-80%,35-55,0,60,N,38,2,1,83.0,1,0,70.2,4,0
+691748_DDD_2014J,1,DDD,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,39,4,0,0.0,0,1,0.0,0,1
+691748_DDD_2014J,2,DDD,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+691748_DDD_2014J,3,DDD,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+691748_DDD_2014J,4,DDD,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+693145_DDD_2014J,1,DDD,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,120,N,254,16,1,70.0,0,0,70.0,1,0
+693145_DDD_2014J,2,DDD,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,120,N,52,5,1,90.0,0,0,80.0,2,0
+693145_DDD_2014J,3,DDD,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,120,N,53,4,1,80.0,1,0,80.0,3,0
+693145_DDD_2014J,4,DDD,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,120,N,41,9,1,82.0,0,0,80.5,4,0
+693569_DDD_2014J,1,DDD,M,North Region,HE Qualification,40-50%,0-35,0,60,N,198,17,1,70.0,0,0,70.0,1,0
+693569_DDD_2014J,2,DDD,M,North Region,HE Qualification,40-50%,0-35,0,60,N,86,12,1,90.0,0,0,80.0,2,0
+693569_DDD_2014J,3,DDD,M,North Region,HE Qualification,40-50%,0-35,0,60,N,33,7,1,55.0,0,0,71.7,3,0
+693569_DDD_2014J,4,DDD,M,North Region,HE Qualification,40-50%,0-35,0,60,N,0,0,1,46.0,0,0,65.2,4,0
+694634_DDD_2014J,1,DDD,M,East Anglian Region,A Level or Equivalent,60-70%,0-35,0,60,Y,37,9,1,85.0,0,0,85.0,1,0
+694634_DDD_2014J,2,DDD,M,East Anglian Region,A Level or Equivalent,60-70%,0-35,0,60,Y,55,8,1,60.0,0,0,72.5,2,0
+694634_DDD_2014J,3,DDD,M,East Anglian Region,A Level or Equivalent,60-70%,0-35,0,60,Y,30,4,1,73.0,0,0,72.7,3,0
+694634_DDD_2014J,4,DDD,M,East Anglian Region,A Level or Equivalent,60-70%,0-35,0,60,Y,67,6,1,71.0,0,0,72.2,4,0
+1782581_DDD_2014J,1,DDD,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,160,20,1,92.0,0,0,92.0,1,0
+1782581_DDD_2014J,2,DDD,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,66,12,1,95.0,0,0,93.5,2,0
+1782581_DDD_2014J,3,DDD,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,13,1,0,0.0,0,1,93.5,2,1
+1782581_DDD_2014J,4,DDD,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,0,0,0,0.0,0,1,93.5,2,1
+2285527_DDD_2014J,1,DDD,M,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,149,15,1,65.0,0,0,65.0,1,0
+2285527_DDD_2014J,2,DDD,M,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,118,11,1,85.0,0,0,75.0,2,0
+2285527_DDD_2014J,3,DDD,M,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,46,11,1,93.0,0,0,81.0,3,0
+2285527_DDD_2014J,4,DDD,M,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,11,5,1,100.0,0,0,85.8,4,0
+2396471_DDD_2014J,1,DDD,F,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,239,12,1,80.0,0,0,80.0,1,0
+2396471_DDD_2014J,2,DDD,F,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,129,15,1,95.0,0,0,87.5,2,0
+2396471_DDD_2014J,3,DDD,F,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,42,7,1,95.0,0,0,90.0,3,0
+2396471_DDD_2014J,4,DDD,F,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,166,12,1,91.0,0,0,90.2,4,0
+108281_EEE_2014J,1,EEE,M,Scotland,HE Qualification,10-20,35-55,0,30,N,624,25,0,0.0,0,0,0.0,0,0
+108281_EEE_2014J,2,EEE,M,Scotland,HE Qualification,10-20,35-55,0,30,N,552,24,1,97.0,0,0,97.0,1,0
+108281_EEE_2014J,3,EEE,M,Scotland,HE Qualification,10-20,35-55,0,30,N,365,14,1,91.0,0,0,94.0,2,0
+108281_EEE_2014J,4,EEE,M,Scotland,HE Qualification,10-20,35-55,0,30,N,251,12,0,0.0,0,0,94.0,2,0
+310968_EEE_2014J,1,EEE,M,South West Region,Lower Than A Level,20-30%,0-35,0,60,N,281,18,0,0.0,0,0,0.0,0,0
+310968_EEE_2014J,2,EEE,M,South West Region,Lower Than A Level,20-30%,0-35,0,60,N,168,10,1,89.0,0,0,89.0,1,0
+310968_EEE_2014J,3,EEE,M,South West Region,Lower Than A Level,20-30%,0-35,0,60,N,127,8,1,76.0,0,0,82.5,2,0
+310968_EEE_2014J,4,EEE,M,South West Region,Lower Than A Level,20-30%,0-35,0,60,N,54,7,0,0.0,0,0,82.5,2,0
+355617_EEE_2014J,1,EEE,F,Scotland,HE Qualification,70-80%,0-35,0,30,N,289,9,0,0.0,0,0,0.0,0,0
+355617_EEE_2014J,2,EEE,F,Scotland,HE Qualification,70-80%,0-35,0,30,N,263,13,1,81.0,0,0,81.0,1,0
+355617_EEE_2014J,3,EEE,F,Scotland,HE Qualification,70-80%,0-35,0,30,N,64,4,1,95.0,0,0,88.0,2,0
+355617_EEE_2014J,4,EEE,F,Scotland,HE Qualification,70-80%,0-35,0,30,N,13,2,0,0.0,0,0,88.0,2,0
+418035_EEE_2014J,1,EEE,M,London Region,Lower Than A Level,10-20,35-55,0,30,Y,403,18,0,0.0,0,0,0.0,0,0
+418035_EEE_2014J,2,EEE,M,London Region,Lower Than A Level,10-20,35-55,0,30,Y,57,4,1,88.0,0,0,88.0,1,0
+418035_EEE_2014J,3,EEE,M,London Region,Lower Than A Level,10-20,35-55,0,30,Y,104,10,1,70.0,0,0,79.0,2,0
+418035_EEE_2014J,4,EEE,M,London Region,Lower Than A Level,10-20,35-55,0,30,Y,51,2,0,0.0,0,0,79.0,2,0
+443498_EEE_2014J,1,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,30,N,329,15,0,0.0,0,0,0.0,0,0
+443498_EEE_2014J,2,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,30,N,86,8,1,98.0,0,0,98.0,1,0
+443498_EEE_2014J,3,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,30,N,311,16,1,90.0,0,0,94.0,2,0
+443498_EEE_2014J,4,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,30,N,13,2,0,0.0,0,0,94.0,2,0
+542279_EEE_2014J,1,EEE,F,London Region,HE Qualification,20-30%,0-35,0,60,N,494,16,0,0.0,0,0,0.0,0,0
+542279_EEE_2014J,2,EEE,F,London Region,HE Qualification,20-30%,0-35,0,60,N,152,8,1,96.0,0,0,96.0,1,0
+542279_EEE_2014J,3,EEE,F,London Region,HE Qualification,20-30%,0-35,0,60,N,193,9,1,86.0,0,0,91.0,2,0
+542279_EEE_2014J,4,EEE,F,London Region,HE Qualification,20-30%,0-35,0,60,N,36,5,0,0.0,0,0,91.0,2,0
+558509_EEE_2014J,1,EEE,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,60,N,150,8,0,0.0,0,0,0.0,0,0
+558509_EEE_2014J,2,EEE,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,60,N,23,6,1,71.0,0,0,71.0,1,0
+558509_EEE_2014J,3,EEE,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,60,N,239,11,1,71.0,0,0,71.0,2,0
+558509_EEE_2014J,4,EEE,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,60,N,59,8,0,0.0,0,0,71.0,2,0
+560707_EEE_2014J,1,EEE,M,Yorkshire Region,HE Qualification,90-100%,0-35,1,30,N,237,9,0,0.0,0,0,0.0,0,0
+560707_EEE_2014J,2,EEE,M,Yorkshire Region,HE Qualification,90-100%,0-35,1,30,N,141,13,1,84.0,0,0,84.0,1,0
+560707_EEE_2014J,3,EEE,M,Yorkshire Region,HE Qualification,90-100%,0-35,1,30,N,87,7,1,78.0,0,0,81.0,2,0
+560707_EEE_2014J,4,EEE,M,Yorkshire Region,HE Qualification,90-100%,0-35,1,30,N,72,2,0,0.0,0,0,81.0,2,0
+566428_EEE_2014J,1,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,90,N,16,6,0,0.0,0,0,0.0,0,0
+566428_EEE_2014J,2,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,90,N,49,3,1,70.0,0,0,70.0,1,0
+566428_EEE_2014J,3,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,90,N,62,4,1,78.0,0,0,74.0,2,0
+566428_EEE_2014J,4,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,90,N,4,1,0,0.0,0,0,74.0,2,0
+572168_EEE_2014J,1,EEE,M,South Region,HE Qualification,50-60%,0-35,1,30,N,7,1,0,0.0,0,0,0.0,0,0
+572168_EEE_2014J,2,EEE,M,South Region,HE Qualification,50-60%,0-35,1,30,N,6,1,1,97.0,0,0,97.0,1,0
+572168_EEE_2014J,3,EEE,M,South Region,HE Qualification,50-60%,0-35,1,30,N,0,0,1,89.0,0,0,93.0,2,0
+572168_EEE_2014J,4,EEE,M,South Region,HE Qualification,50-60%,0-35,1,30,N,0,0,0,0.0,0,0,93.0,2,0
+581851_EEE_2014J,1,EEE,M,Scotland,HE Qualification,90-100%,35-55,1,30,N,912,17,0,0.0,0,0,0.0,0,0
+581851_EEE_2014J,2,EEE,M,Scotland,HE Qualification,90-100%,35-55,1,30,N,662,10,1,77.0,0,0,77.0,1,0
+581851_EEE_2014J,3,EEE,M,Scotland,HE Qualification,90-100%,35-55,1,30,N,1432,13,1,74.0,0,0,75.5,2,0
+581851_EEE_2014J,4,EEE,M,Scotland,HE Qualification,90-100%,35-55,1,30,N,489,16,0,0.0,0,0,75.5,2,0
+587793_EEE_2014J,1,EEE,F,North Western Region,Lower Than A Level,50-60%,0-35,0,90,N,685,28,0,0.0,0,0,0.0,0,0
+587793_EEE_2014J,2,EEE,F,North Western Region,Lower Than A Level,50-60%,0-35,0,90,N,173,17,1,97.0,0,0,97.0,1,0
+587793_EEE_2014J,3,EEE,F,North Western Region,Lower Than A Level,50-60%,0-35,0,90,N,98,13,1,95.0,0,0,96.0,2,0
+587793_EEE_2014J,4,EEE,F,North Western Region,Lower Than A Level,50-60%,0-35,0,90,N,102,11,0,0.0,0,0,96.0,2,0
+622315_EEE_2014J,1,EEE,M,North Region,Lower Than A Level,20-30%,0-35,1,30,N,144,3,0,0.0,0,0,0.0,0,0
+622315_EEE_2014J,2,EEE,M,North Region,Lower Than A Level,20-30%,0-35,1,30,N,58,2,1,50.0,0,0,50.0,1,0
+622315_EEE_2014J,3,EEE,M,North Region,Lower Than A Level,20-30%,0-35,1,30,N,236,6,1,58.0,1,0,54.0,2,0
+622315_EEE_2014J,4,EEE,M,North Region,Lower Than A Level,20-30%,0-35,1,30,N,0,0,0,0.0,0,0,54.0,2,0
+627500_EEE_2014J,1,EEE,M,South Region,Lower Than A Level,80-90%,0-35,1,60,N,0,0,0,0.0,0,0,0.0,0,0
+627500_EEE_2014J,2,EEE,M,South Region,Lower Than A Level,80-90%,0-35,1,60,N,0,0,0,0.0,0,1,0.0,0,1
+627500_EEE_2014J,3,EEE,M,South Region,Lower Than A Level,80-90%,0-35,1,60,N,0,0,0,0.0,0,1,0.0,0,1
+627500_EEE_2014J,4,EEE,M,South Region,Lower Than A Level,80-90%,0-35,1,60,N,0,0,0,0.0,0,0,0.0,0,0
+646520_EEE_2014J,1,EEE,M,Scotland,A Level or Equivalent,60-70%,0-35,0,60,Y,257,11,0,0.0,0,0,0.0,0,0
+646520_EEE_2014J,2,EEE,M,Scotland,A Level or Equivalent,60-70%,0-35,0,60,Y,148,8,1,63.0,1,0,63.0,1,0
+646520_EEE_2014J,3,EEE,M,Scotland,A Level or Equivalent,60-70%,0-35,0,60,Y,96,6,1,92.0,0,0,77.5,2,0
+646520_EEE_2014J,4,EEE,M,Scotland,A Level or Equivalent,60-70%,0-35,0,60,Y,61,3,0,0.0,0,0,77.5,2,0
+648091_EEE_2014J,1,EEE,M,North Region,A Level or Equivalent,30-40%,0-35,0,60,N,176,8,0,0.0,0,0,0.0,0,0
+648091_EEE_2014J,2,EEE,M,North Region,A Level or Equivalent,30-40%,0-35,0,60,N,94,11,1,94.0,0,0,94.0,1,0
+648091_EEE_2014J,3,EEE,M,North Region,A Level or Equivalent,30-40%,0-35,0,60,N,84,2,1,79.0,1,0,86.5,2,0
+648091_EEE_2014J,4,EEE,M,North Region,A Level or Equivalent,30-40%,0-35,0,60,N,22,3,0,0.0,0,0,86.5,2,0
+648518_EEE_2014J,1,EEE,F,Scotland,A Level or Equivalent,60-70%,0-35,0,180,N,473,16,0,0.0,0,0,0.0,0,0
+648518_EEE_2014J,2,EEE,F,Scotland,A Level or Equivalent,60-70%,0-35,0,180,N,299,15,1,77.0,0,0,77.0,1,0
+648518_EEE_2014J,3,EEE,F,Scotland,A Level or Equivalent,60-70%,0-35,0,180,N,235,10,1,92.0,0,0,84.5,2,0
+648518_EEE_2014J,4,EEE,F,Scotland,A Level or Equivalent,60-70%,0-35,0,180,N,48,4,0,0.0,0,0,84.5,2,0
+649069_EEE_2014J,1,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,60,N,358,26,0,0.0,0,0,0.0,0,0
+649069_EEE_2014J,2,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,60,N,106,15,1,93.0,0,0,93.0,1,0
+649069_EEE_2014J,3,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,60,N,115,14,1,94.0,0,0,93.5,2,0
+649069_EEE_2014J,4,EEE,M,South West Region,A Level or Equivalent,50-60%,0-35,0,60,N,18,2,0,0.0,0,0,93.5,2,0
+650950_EEE_2014J,1,EEE,M,Scotland,HE Qualification,40-50%,35-55,0,30,N,576,12,0,0.0,0,0,0.0,0,0
+650950_EEE_2014J,2,EEE,M,Scotland,HE Qualification,40-50%,35-55,0,30,N,75,3,1,82.0,0,0,82.0,1,0
+650950_EEE_2014J,3,EEE,M,Scotland,HE Qualification,40-50%,35-55,0,30,N,85,4,1,83.0,1,0,82.5,2,0
+650950_EEE_2014J,4,EEE,M,Scotland,HE Qualification,40-50%,35-55,0,30,N,218,7,0,0.0,0,0,82.5,2,0
+652287_EEE_2014J,1,EEE,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,1017,28,0,0.0,0,0,0.0,0,0
+652287_EEE_2014J,2,EEE,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,138,14,1,85.0,0,0,85.0,1,0
+652287_EEE_2014J,3,EEE,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,134,13,1,86.0,1,0,85.5,2,0
+652287_EEE_2014J,4,EEE,M,North Region,Post Graduate Qualification,Unknown,35-55,0,60,N,37,4,0,0.0,0,0,85.5,2,0
+652442_EEE_2014J,1,EEE,M,East Midlands Region,A Level or Equivalent,30-40%,35-55,0,60,N,452,16,0,0.0,0,0,0.0,0,0
+652442_EEE_2014J,2,EEE,M,East Midlands Region,A Level or Equivalent,30-40%,35-55,0,60,N,150,10,1,64.0,0,0,64.0,1,0
+652442_EEE_2014J,3,EEE,M,East Midlands Region,A Level or Equivalent,30-40%,35-55,0,60,N,38,3,1,66.0,0,0,65.0,2,0
+652442_EEE_2014J,4,EEE,M,East Midlands Region,A Level or Equivalent,30-40%,35-55,0,60,N,100,9,0,0.0,0,0,65.0,2,0
+653090_EEE_2014J,1,EEE,M,Scotland,Lower Than A Level,40-50%,35-55,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+653090_EEE_2014J,2,EEE,M,Scotland,Lower Than A Level,40-50%,35-55,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+653090_EEE_2014J,3,EEE,M,Scotland,Lower Than A Level,40-50%,35-55,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+653090_EEE_2014J,4,EEE,M,Scotland,Lower Than A Level,40-50%,35-55,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+653506_EEE_2014J,1,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,90,N,20,3,0,0.0,0,0,0.0,0,0
+653506_EEE_2014J,2,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,90,N,76,5,1,55.0,0,0,55.0,1,0
+653506_EEE_2014J,3,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,90,N,142,2,1,83.0,0,0,69.0,2,0
+653506_EEE_2014J,4,EEE,M,South East Region,Lower Than A Level,10-20,0-35,0,90,N,7,2,0,0.0,0,0,69.0,2,0
+653661_EEE_2014J,1,EEE,M,South East Region,Lower Than A Level,70-80%,0-35,0,30,N,0,0,0,0.0,0,0,0.0,0,0
+653661_EEE_2014J,2,EEE,M,South East Region,Lower Than A Level,70-80%,0-35,0,30,N,31,1,0,0.0,0,1,0.0,0,1
+653661_EEE_2014J,3,EEE,M,South East Region,Lower Than A Level,70-80%,0-35,0,30,N,0,0,0,0.0,0,1,0.0,0,1
+653661_EEE_2014J,4,EEE,M,South East Region,Lower Than A Level,70-80%,0-35,0,30,N,0,0,0,0.0,0,0,0.0,0,0
+656446_EEE_2014J,1,EEE,M,North Western Region,Lower Than A Level,60-70%,35-55,0,60,N,403,14,0,0.0,0,0,0.0,0,0
+656446_EEE_2014J,2,EEE,M,North Western Region,Lower Than A Level,60-70%,35-55,0,60,N,125,8,1,93.0,0,0,93.0,1,0
+656446_EEE_2014J,3,EEE,M,North Western Region,Lower Than A Level,60-70%,35-55,0,60,N,47,6,1,91.0,0,0,92.0,2,0
+656446_EEE_2014J,4,EEE,M,North Western Region,Lower Than A Level,60-70%,35-55,0,60,N,8,1,0,0.0,0,0,92.0,2,0
+674853_EEE_2014J,1,EEE,M,Scotland,Lower Than A Level,70-80%,0-35,0,60,N,177,6,0,0.0,0,0,0.0,0,0
+674853_EEE_2014J,2,EEE,M,Scotland,Lower Than A Level,70-80%,0-35,0,60,N,91,7,1,88.0,1,0,88.0,1,0
+674853_EEE_2014J,3,EEE,M,Scotland,Lower Than A Level,70-80%,0-35,0,60,N,138,3,1,84.0,0,0,86.0,2,0
+674853_EEE_2014J,4,EEE,M,Scotland,Lower Than A Level,70-80%,0-35,0,60,N,34,4,0,0.0,0,0,86.0,2,0
+677250_EEE_2014J,1,EEE,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,159,4,0,0.0,0,0,0.0,0,0
+677250_EEE_2014J,2,EEE,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+677250_EEE_2014J,3,EEE,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+677250_EEE_2014J,4,EEE,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+678508_EEE_2014J,1,EEE,F,South Region,Lower Than A Level,30-40%,0-35,0,60,N,389,16,0,0.0,0,0,0.0,0,0
+678508_EEE_2014J,2,EEE,F,South Region,Lower Than A Level,30-40%,0-35,0,60,N,250,19,1,96.0,0,0,96.0,1,0
+678508_EEE_2014J,3,EEE,F,South Region,Lower Than A Level,30-40%,0-35,0,60,N,144,11,1,89.0,0,0,92.5,2,0
+678508_EEE_2014J,4,EEE,F,South Region,Lower Than A Level,30-40%,0-35,0,60,N,137,8,0,0.0,0,0,92.5,2,0
+678613_EEE_2014J,1,EEE,M,Scotland,Lower Than A Level,50-60%,55<=,0,60,N,282,10,0,0.0,0,0,0.0,0,0
+678613_EEE_2014J,2,EEE,M,Scotland,Lower Than A Level,50-60%,55<=,0,60,N,26,1,0,0.0,0,1,0.0,0,1
+678613_EEE_2014J,3,EEE,M,Scotland,Lower Than A Level,50-60%,55<=,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+678613_EEE_2014J,4,EEE,M,Scotland,Lower Than A Level,50-60%,55<=,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+680644_EEE_2014J,1,EEE,M,South East Region,HE Qualification,50-60%,0-35,0,60,N,698,25,0,0.0,0,0,0.0,0,0
+680644_EEE_2014J,2,EEE,M,South East Region,HE Qualification,50-60%,0-35,0,60,N,495,24,1,97.0,0,0,97.0,1,0
+680644_EEE_2014J,3,EEE,M,South East Region,HE Qualification,50-60%,0-35,0,60,N,460,24,1,94.0,0,0,95.5,2,0
+680644_EEE_2014J,4,EEE,M,South East Region,HE Qualification,50-60%,0-35,0,60,N,599,21,0,0.0,0,0,95.5,2,0
+684225_EEE_2014J,1,EEE,M,South Region,A Level or Equivalent,80-90%,0-35,0,60,N,243,14,0,0.0,0,0,0.0,0,0
+684225_EEE_2014J,2,EEE,M,South Region,A Level or Equivalent,80-90%,0-35,0,60,N,42,12,1,97.0,0,0,97.0,1,0
+684225_EEE_2014J,3,EEE,M,South Region,A Level or Equivalent,80-90%,0-35,0,60,N,77,6,1,88.0,1,0,92.5,2,0
+684225_EEE_2014J,4,EEE,M,South Region,A Level or Equivalent,80-90%,0-35,0,60,N,8,4,0,0.0,0,0,92.5,2,0
+684907_EEE_2014J,1,EEE,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,313,15,0,0.0,0,0,0.0,0,0
+684907_EEE_2014J,2,EEE,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,127,10,1,88.0,0,0,88.0,1,0
+684907_EEE_2014J,3,EEE,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,90,7,1,94.0,0,0,91.0,2,0
+684907_EEE_2014J,4,EEE,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,194,8,0,0.0,0,0,91.0,2,0
+689250_EEE_2014J,1,EEE,F,Scotland,A Level or Equivalent,90-100%,0-35,0,30,N,312,15,0,0.0,0,0,0.0,0,0
+689250_EEE_2014J,2,EEE,F,Scotland,A Level or Equivalent,90-100%,0-35,0,30,N,445,21,1,99.0,0,0,99.0,1,0
+689250_EEE_2014J,3,EEE,F,Scotland,A Level or Equivalent,90-100%,0-35,0,30,N,407,19,1,94.0,1,0,96.5,2,0
+689250_EEE_2014J,4,EEE,F,Scotland,A Level or Equivalent,90-100%,0-35,0,30,N,51,4,0,0.0,0,0,96.5,2,0
+690525_EEE_2014J,1,EEE,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,1277,40,0,0.0,0,0,0.0,0,0
+690525_EEE_2014J,2,EEE,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,378,23,1,89.0,0,0,89.0,1,0
+690525_EEE_2014J,3,EEE,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,295,15,1,87.0,0,0,88.0,2,0
+690525_EEE_2014J,4,EEE,M,North Region,Lower Than A Level,Unknown,35-55,0,60,N,4,1,0,0.0,0,0,88.0,2,0
+2258124_EEE_2014J,1,EEE,M,South Region,A Level or Equivalent,60-70%,0-35,0,30,N,186,7,0,0.0,0,0,0.0,0,0
+2258124_EEE_2014J,2,EEE,M,South Region,A Level or Equivalent,60-70%,0-35,0,30,N,110,6,1,93.0,0,0,93.0,1,0
+2258124_EEE_2014J,3,EEE,M,South Region,A Level or Equivalent,60-70%,0-35,0,30,N,98,4,1,92.0,1,0,92.5,2,0
+2258124_EEE_2014J,4,EEE,M,South Region,A Level or Equivalent,60-70%,0-35,0,30,N,30,3,0,0.0,0,0,92.5,2,0
+152917_FFF_2014J,1,FFF,M,North Western Region,A Level or Equivalent,20-30%,35-55,0,150,Y,895,34,1,82.0,0,0,82.0,1,0
+152917_FFF_2014J,2,FFF,M,North Western Region,A Level or Equivalent,20-30%,35-55,0,150,Y,897,16,1,96.0,0,0,89.0,2,0
+152917_FFF_2014J,3,FFF,M,North Western Region,A Level or Equivalent,20-30%,35-55,0,150,Y,344,8,0,0.0,0,0,89.0,2,0
+152917_FFF_2014J,4,FFF,M,North Western Region,A Level or Equivalent,20-30%,35-55,0,150,Y,607,14,1,90.0,1,0,89.3,3,0
+320612_FFF_2014J,1,FFF,M,East Midlands Region,HE Qualification,80-90%,35-55,0,60,N,844,21,1,84.0,0,0,84.0,1,0
+320612_FFF_2014J,2,FFF,M,East Midlands Region,HE Qualification,80-90%,35-55,0,60,N,815,23,1,86.0,0,0,85.0,2,0
+320612_FFF_2014J,3,FFF,M,East Midlands Region,HE Qualification,80-90%,35-55,0,60,N,463,14,0,0.0,0,0,85.0,2,0
+320612_FFF_2014J,4,FFF,M,East Midlands Region,HE Qualification,80-90%,35-55,0,60,N,562,21,1,79.0,0,0,83.0,3,0
+389853_FFF_2014J,1,FFF,M,North Western Region,A Level or Equivalent,70-80%,0-35,1,60,N,456,23,1,96.0,0,0,96.0,1,0
+389853_FFF_2014J,2,FFF,M,North Western Region,A Level or Equivalent,70-80%,0-35,1,60,N,63,10,1,48.0,0,0,72.0,2,0
+389853_FFF_2014J,3,FFF,M,North Western Region,A Level or Equivalent,70-80%,0-35,1,60,N,3,3,0,0.0,0,0,72.0,2,0
+389853_FFF_2014J,4,FFF,M,North Western Region,A Level or Equivalent,70-80%,0-35,1,60,N,17,4,0,0.0,0,1,72.0,2,1
+413709_FFF_2014J,1,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,2,120,N,272,17,1,92.0,0,0,92.0,1,0
+413709_FFF_2014J,2,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,2,120,N,199,15,1,96.0,0,0,94.0,2,0
+413709_FFF_2014J,3,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,2,120,N,458,11,0,0.0,0,0,94.0,2,0
+413709_FFF_2014J,4,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,2,120,N,317,14,1,85.0,0,0,91.0,3,0
+573481_FFF_2014J,1,FFF,M,South West Region,A Level or Equivalent,10-20,0-35,1,120,N,41,2,0,0.0,0,1,0.0,0,1
+573481_FFF_2014J,2,FFF,M,South West Region,A Level or Equivalent,10-20,0-35,1,120,N,0,0,0,0.0,0,1,0.0,0,1
+573481_FFF_2014J,3,FFF,M,South West Region,A Level or Equivalent,10-20,0-35,1,120,N,0,0,0,0.0,0,0,0.0,0,0
+573481_FFF_2014J,4,FFF,M,South West Region,A Level or Equivalent,10-20,0-35,1,120,N,0,0,0,0.0,0,1,0.0,0,1
+580845_FFF_2014J,1,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,120,N,366,23,1,82.0,0,0,82.0,1,0
+580845_FFF_2014J,2,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,120,N,147,14,1,80.0,0,0,81.0,2,0
+580845_FFF_2014J,3,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,120,N,20,4,0,0.0,0,0,81.0,2,0
+580845_FFF_2014J,4,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,120,N,123,6,1,72.0,0,0,78.0,3,0
+600773_FFF_2014J,1,FFF,M,London Region,Lower Than A Level,30-40%,0-35,0,60,N,330,13,1,72.0,0,0,72.0,1,0
+600773_FFF_2014J,2,FFF,M,London Region,Lower Than A Level,30-40%,0-35,0,60,N,747,19,1,84.0,0,0,78.0,2,0
+600773_FFF_2014J,3,FFF,M,London Region,Lower Than A Level,30-40%,0-35,0,60,N,331,8,0,0.0,0,0,78.0,2,0
+600773_FFF_2014J,4,FFF,M,London Region,Lower Than A Level,30-40%,0-35,0,60,N,82,6,1,75.0,0,0,77.0,3,0
+601235_FFF_2014J,1,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,448,18,1,64.0,0,0,64.0,1,0
+601235_FFF_2014J,2,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,416,16,1,78.0,0,0,71.0,2,0
+601235_FFF_2014J,3,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,436,14,0,0.0,0,0,71.0,2,0
+601235_FFF_2014J,4,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,652,17,1,73.0,0,0,71.7,3,0
+604567_FFF_2014J,1,FFF,M,Scotland,HE Qualification,60-70%,35-55,0,60,N,568,13,1,94.0,0,0,94.0,1,0
+604567_FFF_2014J,2,FFF,M,Scotland,HE Qualification,60-70%,35-55,0,60,N,165,14,1,82.0,0,0,88.0,2,0
+604567_FFF_2014J,3,FFF,M,Scotland,HE Qualification,60-70%,35-55,0,60,N,286,9,0,0.0,0,0,88.0,2,0
+604567_FFF_2014J,4,FFF,M,Scotland,HE Qualification,60-70%,35-55,0,60,N,64,4,1,68.0,0,0,81.3,3,0
+627365_FFF_2014J,1,FFF,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,1011,26,1,80.0,0,0,80.0,1,0
+627365_FFF_2014J,2,FFF,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,722,17,1,90.0,0,0,85.0,2,0
+627365_FFF_2014J,3,FFF,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,177,12,0,0.0,0,0,85.0,2,0
+627365_FFF_2014J,4,FFF,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,354,12,1,89.0,0,0,86.3,3,0
+638034_FFF_2014J,1,FFF,M,Scotland,A Level or Equivalent,70-80%,0-35,0,120,N,878,24,1,76.0,0,0,76.0,1,0
+638034_FFF_2014J,2,FFF,M,Scotland,A Level or Equivalent,70-80%,0-35,0,120,N,441,17,1,88.0,0,0,82.0,2,0
+638034_FFF_2014J,3,FFF,M,Scotland,A Level or Equivalent,70-80%,0-35,0,120,N,17,6,0,0.0,0,0,82.0,2,0
+638034_FFF_2014J,4,FFF,M,Scotland,A Level or Equivalent,70-80%,0-35,0,120,N,420,14,1,67.0,1,0,77.0,3,0
+638831_FFF_2014J,1,FFF,M,Yorkshire Region,Lower Than A Level,70-80%,0-35,0,90,N,167,6,1,68.0,0,0,68.0,1,0
+638831_FFF_2014J,2,FFF,M,Yorkshire Region,Lower Than A Level,70-80%,0-35,0,90,N,79,2,1,58.0,0,0,63.0,2,0
+638831_FFF_2014J,3,FFF,M,Yorkshire Region,Lower Than A Level,70-80%,0-35,0,90,N,104,5,0,0.0,0,0,63.0,2,0
+638831_FFF_2014J,4,FFF,M,Yorkshire Region,Lower Than A Level,70-80%,0-35,0,90,N,189,4,1,65.0,0,0,63.7,3,0
+639028_FFF_2014J,1,FFF,F,London Region,Lower Than A Level,20-30%,0-35,0,90,N,533,25,1,74.0,0,0,74.0,1,0
+639028_FFF_2014J,2,FFF,F,London Region,Lower Than A Level,20-30%,0-35,0,90,N,382,16,1,86.0,0,0,80.0,2,0
+639028_FFF_2014J,3,FFF,F,London Region,Lower Than A Level,20-30%,0-35,0,90,N,244,12,0,0.0,0,0,80.0,2,0
+639028_FFF_2014J,4,FFF,F,London Region,Lower Than A Level,20-30%,0-35,0,90,N,365,19,1,46.0,1,0,68.7,3,0
+641401_FFF_2014J,1,FFF,M,North Western Region,A Level or Equivalent,90-100%,0-35,0,60,N,554,16,1,94.0,0,0,94.0,1,0
+641401_FFF_2014J,2,FFF,M,North Western Region,A Level or Equivalent,90-100%,0-35,0,60,N,348,13,1,94.0,0,0,94.0,2,0
+641401_FFF_2014J,3,FFF,M,North Western Region,A Level or Equivalent,90-100%,0-35,0,60,N,74,2,0,0.0,0,0,94.0,2,0
+641401_FFF_2014J,4,FFF,M,North Western Region,A Level or Equivalent,90-100%,0-35,0,60,N,737,13,1,90.0,0,0,92.7,3,0
+643502_FFF_2014J,1,FFF,M,South Region,A Level or Equivalent,90-100%,0-35,0,120,N,414,15,1,80.0,0,0,80.0,1,0
+643502_FFF_2014J,2,FFF,M,South Region,A Level or Equivalent,90-100%,0-35,0,120,N,301,9,1,78.0,0,0,79.0,2,0
+643502_FFF_2014J,3,FFF,M,South Region,A Level or Equivalent,90-100%,0-35,0,120,N,22,8,0,0.0,0,0,79.0,2,0
+643502_FFF_2014J,4,FFF,M,South Region,A Level or Equivalent,90-100%,0-35,0,120,N,49,8,1,80.0,0,0,79.3,3,0
+644369_FFF_2014J,1,FFF,M,Wales,Lower Than A Level,70-80%,0-35,0,150,N,176,11,1,70.0,0,0,70.0,1,0
+644369_FFF_2014J,2,FFF,M,Wales,Lower Than A Level,70-80%,0-35,0,150,N,66,6,1,74.0,1,0,72.0,2,0
+644369_FFF_2014J,3,FFF,M,Wales,Lower Than A Level,70-80%,0-35,0,150,N,26,3,0,0.0,0,0,72.0,2,0
+644369_FFF_2014J,4,FFF,M,Wales,Lower Than A Level,70-80%,0-35,0,150,N,38,3,1,67.0,0,0,70.3,3,0
+647496_FFF_2014J,1,FFF,M,South West Region,A Level or Equivalent,20-30%,0-35,0,60,N,574,23,1,72.0,0,0,72.0,1,0
+647496_FFF_2014J,2,FFF,M,South West Region,A Level or Equivalent,20-30%,0-35,0,60,N,122,12,1,86.0,0,0,79.0,2,0
+647496_FFF_2014J,3,FFF,M,South West Region,A Level or Equivalent,20-30%,0-35,0,60,N,156,8,0,0.0,0,0,79.0,2,0
+647496_FFF_2014J,4,FFF,M,South West Region,A Level or Equivalent,20-30%,0-35,0,60,N,167,10,1,83.0,1,0,80.3,3,0
+647598_FFF_2014J,1,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,0,60,N,22,2,0,0.0,0,1,0.0,0,1
+647598_FFF_2014J,2,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+647598_FFF_2014J,3,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+647598_FFF_2014J,4,FFF,M,Ireland,A Level or Equivalent,80-90%,0-35,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+649385_FFF_2014J,1,FFF,M,South East Region,A Level or Equivalent,60-70%,0-35,0,90,Y,160,14,1,74.0,0,0,74.0,1,0
+649385_FFF_2014J,2,FFF,M,South East Region,A Level or Equivalent,60-70%,0-35,0,90,Y,95,14,1,72.0,0,0,73.0,2,0
+649385_FFF_2014J,3,FFF,M,South East Region,A Level or Equivalent,60-70%,0-35,0,90,Y,17,3,0,0.0,0,0,73.0,2,0
+649385_FFF_2014J,4,FFF,M,South East Region,A Level or Equivalent,60-70%,0-35,0,90,Y,3,1,0,0.0,0,1,73.0,2,1
+651478_FFF_2014J,1,FFF,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,90,N,1282,29,1,86.0,0,0,86.0,1,0
+651478_FFF_2014J,2,FFF,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,90,N,1398,27,1,86.0,0,0,86.0,2,0
+651478_FFF_2014J,3,FFF,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,90,N,1775,23,0,0.0,0,0,86.0,2,0
+651478_FFF_2014J,4,FFF,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,90,N,1208,22,1,90.0,0,0,87.3,3,0
+652890_FFF_2014J,1,FFF,M,West Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,608,20,1,96.0,0,0,96.0,1,0
+652890_FFF_2014J,2,FFF,M,West Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,113,5,1,52.0,0,0,74.0,2,0
+652890_FFF_2014J,3,FFF,M,West Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,35,2,0,0.0,0,0,74.0,2,0
+652890_FFF_2014J,4,FFF,M,West Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,73,5,1,61.0,0,0,69.7,3,0
+654236_FFF_2014J,1,FFF,M,North Region,A Level or Equivalent,Unknown,0-35,0,90,N,334,16,1,84.0,1,0,84.0,1,0
+654236_FFF_2014J,2,FFF,M,North Region,A Level or Equivalent,Unknown,0-35,0,90,N,262,16,1,68.0,1,0,76.0,2,0
+654236_FFF_2014J,3,FFF,M,North Region,A Level or Equivalent,Unknown,0-35,0,90,N,52,9,0,0.0,0,0,76.0,2,0
+654236_FFF_2014J,4,FFF,M,North Region,A Level or Equivalent,Unknown,0-35,0,90,N,92,12,1,61.0,1,0,71.0,3,0
+654947_FFF_2014J,1,FFF,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,60,N,239,13,1,58.0,0,0,58.0,1,0
+654947_FFF_2014J,2,FFF,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,60,N,479,10,1,78.0,0,0,68.0,2,0
+654947_FFF_2014J,3,FFF,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,60,N,132,2,0,0.0,0,0,68.0,2,0
+654947_FFF_2014J,4,FFF,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,60,N,250,7,1,68.0,0,0,68.0,3,0
+656510_FFF_2014J,1,FFF,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,90,N,197,6,1,62.0,0,0,62.0,1,0
+656510_FFF_2014J,2,FFF,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,90,N,28,3,0,0.0,0,1,62.0,1,1
+656510_FFF_2014J,3,FFF,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,90,N,0,0,0,0.0,0,0,62.0,1,0
+656510_FFF_2014J,4,FFF,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,90,N,0,0,0,0.0,0,1,62.0,1,1
+656988_FFF_2014J,1,FFF,M,Wales,Lower Than A Level,50-60%,0-35,0,60,N,1002,28,1,88.0,0,0,88.0,1,0
+656988_FFF_2014J,2,FFF,M,Wales,Lower Than A Level,50-60%,0-35,0,60,N,322,17,1,86.0,1,0,87.0,2,0
+656988_FFF_2014J,3,FFF,M,Wales,Lower Than A Level,50-60%,0-35,0,60,N,55,8,0,0.0,0,0,87.0,2,0
+656988_FFF_2014J,4,FFF,M,Wales,Lower Than A Level,50-60%,0-35,0,60,N,103,8,1,93.0,0,0,89.0,3,0
+674387_FFF_2014J,1,FFF,M,North Western Region,Lower Than A Level,30-40%,35-55,0,60,N,1054,24,1,80.0,0,0,80.0,1,0
+674387_FFF_2014J,2,FFF,M,North Western Region,Lower Than A Level,30-40%,35-55,0,60,N,699,20,1,70.0,1,0,75.0,2,0
+674387_FFF_2014J,3,FFF,M,North Western Region,Lower Than A Level,30-40%,35-55,0,60,N,399,12,0,0.0,0,0,75.0,2,0
+674387_FFF_2014J,4,FFF,M,North Western Region,Lower Than A Level,30-40%,35-55,0,60,N,275,8,1,85.0,0,0,78.3,3,0
+675193_FFF_2014J,1,FFF,M,South West Region,Lower Than A Level,40-50%,0-35,0,60,N,336,21,1,70.0,0,0,70.0,1,0
+675193_FFF_2014J,2,FFF,M,South West Region,Lower Than A Level,40-50%,0-35,0,60,N,276,16,1,80.0,0,0,75.0,2,0
+675193_FFF_2014J,3,FFF,M,South West Region,Lower Than A Level,40-50%,0-35,0,60,N,339,13,0,0.0,0,0,75.0,2,0
+675193_FFF_2014J,4,FFF,M,South West Region,Lower Than A Level,40-50%,0-35,0,60,N,354,16,1,80.0,0,0,76.7,3,0
+675261_FFF_2014J,1,FFF,F,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,304,19,1,78.0,0,0,78.0,1,0
+675261_FFF_2014J,2,FFF,F,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,395,11,1,88.0,0,0,83.0,2,0
+675261_FFF_2014J,3,FFF,F,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,19,6,0,0.0,0,0,83.0,2,0
+675261_FFF_2014J,4,FFF,F,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,150,7,1,67.0,1,0,77.7,3,0
+682539_FFF_2014J,1,FFF,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,120,N,614,25,1,88.0,0,0,88.0,1,0
+682539_FFF_2014J,2,FFF,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,120,N,725,15,1,90.0,0,0,89.0,2,0
+682539_FFF_2014J,3,FFF,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,120,N,295,14,0,0.0,0,0,89.0,2,0
+682539_FFF_2014J,4,FFF,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,120,N,812,19,1,77.0,0,0,85.0,3,0
+687351_FFF_2014J,1,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,60,N,630,18,1,98.0,0,0,98.0,1,0
+687351_FFF_2014J,2,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,60,N,491,12,1,96.0,0,0,97.0,2,0
+687351_FFF_2014J,3,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,60,N,32,4,0,0.0,0,0,97.0,2,0
+687351_FFF_2014J,4,FFF,M,Scotland,HE Qualification,30-40%,0-35,0,60,N,302,8,1,92.0,0,0,95.3,3,0
+688470_FFF_2014J,1,FFF,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,303,15,1,78.0,0,0,78.0,1,0
+688470_FFF_2014J,2,FFF,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,104,5,1,62.0,0,0,70.0,2,0
+688470_FFF_2014J,3,FFF,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,8,1,0,0.0,0,0,70.0,2,0
+688470_FFF_2014J,4,FFF,M,East Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,127,6,1,57.0,1,0,65.7,3,0
+688727_FFF_2014J,1,FFF,M,East Midlands Region,Lower Than A Level,20-30%,35-55,0,120,N,1182,32,1,76.0,0,0,76.0,1,0
+688727_FFF_2014J,2,FFF,M,East Midlands Region,Lower Than A Level,20-30%,35-55,0,120,N,1103,22,1,100.0,0,0,88.0,2,0
+688727_FFF_2014J,3,FFF,M,East Midlands Region,Lower Than A Level,20-30%,35-55,0,120,N,755,18,0,0.0,0,0,88.0,2,0
+688727_FFF_2014J,4,FFF,M,East Midlands Region,Lower Than A Level,20-30%,35-55,0,120,N,877,23,1,100.0,0,0,92.0,3,0
+689280_FFF_2014J,1,FFF,M,North Western Region,A Level or Equivalent,70-80%,35-55,0,60,N,1189,37,1,100.0,0,0,100.0,1,0
+689280_FFF_2014J,2,FFF,M,North Western Region,A Level or Equivalent,70-80%,35-55,0,60,N,778,18,1,94.0,0,0,97.0,2,0
+689280_FFF_2014J,3,FFF,M,North Western Region,A Level or Equivalent,70-80%,35-55,0,60,N,618,13,0,0.0,0,0,97.0,2,0
+689280_FFF_2014J,4,FFF,M,North Western Region,A Level or Equivalent,70-80%,35-55,0,60,N,491,20,1,98.0,1,0,97.3,3,0
+697998_FFF_2014J,1,FFF,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,120,N,475,18,1,72.0,0,0,72.0,1,0
+697998_FFF_2014J,2,FFF,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,120,N,215,11,1,82.0,0,0,77.0,2,0
+697998_FFF_2014J,3,FFF,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,120,N,55,7,0,0.0,0,0,77.0,2,0
+697998_FFF_2014J,4,FFF,M,East Anglian Region,Lower Than A Level,90-100%,35-55,0,120,N,19,3,1,59.0,0,0,71.0,3,0
+1473878_FFF_2014J,1,FFF,M,Scotland,HE Qualification,30-40%,35-55,0,120,Y,1056,35,1,72.0,0,0,72.0,1,0
+1473878_FFF_2014J,2,FFF,M,Scotland,HE Qualification,30-40%,35-55,0,120,Y,273,21,1,86.0,0,0,79.0,2,0
+1473878_FFF_2014J,3,FFF,M,Scotland,HE Qualification,30-40%,35-55,0,120,Y,80,9,0,0.0,0,0,79.0,2,0
+1473878_FFF_2014J,4,FFF,M,Scotland,HE Qualification,30-40%,35-55,0,120,Y,143,11,1,65.0,0,0,74.3,3,0
+2427845_FFF_2014J,1,FFF,M,South East Region,HE Qualification,10-20,35-55,0,60,N,704,36,1,44.0,0,0,44.0,1,0
+2427845_FFF_2014J,2,FFF,M,South East Region,HE Qualification,10-20,35-55,0,60,N,540,28,1,84.0,0,0,64.0,2,0
+2427845_FFF_2014J,3,FFF,M,South East Region,HE Qualification,10-20,35-55,0,60,N,447,19,0,0.0,0,0,64.0,2,0
+2427845_FFF_2014J,4,FFF,M,South East Region,HE Qualification,10-20,35-55,0,60,N,464,21,1,73.0,0,0,67.0,3,0
+2697921_FFF_2014J,1,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,1,60,N,282,9,1,94.0,0,0,94.0,1,0
+2697921_FFF_2014J,2,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,1,60,N,108,8,1,72.0,0,0,83.0,2,0
+2697921_FFF_2014J,3,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,1,60,N,18,2,0,0.0,0,0,83.0,2,0
+2697921_FFF_2014J,4,FFF,M,East Anglian Region,Lower Than A Level,80-90%,0-35,1,60,N,132,8,1,85.0,0,0,83.7,3,0
+423093_GGG_2014J,1,GGG,F,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,320,11,0,0.0,0,0,0.0,0,0
+423093_GGG_2014J,2,GGG,F,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,21,2,0,0.0,0,0,0.0,0,0
+423093_GGG_2014J,3,GGG,F,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,73,4,1,75.0,0,0,75.0,1,0
+423093_GGG_2014J,4,GGG,F,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,87,5,0,0.0,0,0,75.0,1,0
+613027_GGG_2014J,1,GGG,F,North Region,Lower Than A Level,10-20,35-55,0,30,N,242,8,0,0.0,0,0,0.0,0,0
+613027_GGG_2014J,2,GGG,F,North Region,Lower Than A Level,10-20,35-55,0,30,N,40,7,0,0.0,0,0,0.0,0,0
+613027_GGG_2014J,3,GGG,F,North Region,Lower Than A Level,10-20,35-55,0,30,N,15,3,1,69.0,0,0,69.0,1,0
+613027_GGG_2014J,4,GGG,F,North Region,Lower Than A Level,10-20,35-55,0,30,N,34,6,0,0.0,0,0,69.0,1,0
+631446_GGG_2014J,1,GGG,F,East Anglian Region,HE Qualification,90-100%,35-55,1,30,N,0,0,0,0.0,0,0,0.0,0,0
+631446_GGG_2014J,2,GGG,F,East Anglian Region,HE Qualification,90-100%,35-55,1,30,N,0,0,0,0.0,0,0,0.0,0,0
+631446_GGG_2014J,3,GGG,F,East Anglian Region,HE Qualification,90-100%,35-55,1,30,N,0,0,1,72.0,0,0,72.0,1,0
+631446_GGG_2014J,4,GGG,F,East Anglian Region,HE Qualification,90-100%,35-55,1,30,N,0,0,0,0.0,0,0,72.0,1,0
+633060_GGG_2014J,1,GGG,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,30,Y,48,8,0,0.0,0,0,0.0,0,0
+633060_GGG_2014J,2,GGG,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,30,Y,3,2,0,0.0,0,0,0.0,0,0
+633060_GGG_2014J,3,GGG,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,30,Y,50,1,1,40.0,0,0,40.0,1,0
+633060_GGG_2014J,4,GGG,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,30,Y,2,1,0,0.0,0,0,40.0,1,0
+642821_GGG_2014J,1,GGG,M,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,53,2,0,0.0,0,0,0.0,0,0
+642821_GGG_2014J,2,GGG,M,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,55,5,0,0.0,0,0,0.0,0,0
+642821_GGG_2014J,3,GGG,M,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,0,0,0,0.0,0,1,0.0,0,1
+642821_GGG_2014J,4,GGG,M,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,33,4,0,0.0,0,0,0.0,0,0
+642905_GGG_2014J,1,GGG,F,North Western Region,Lower Than A Level,50-60%,0-35,0,30,N,264,18,0,0.0,0,0,0.0,0,0
+642905_GGG_2014J,2,GGG,F,North Western Region,Lower Than A Level,50-60%,0-35,0,30,N,116,16,0,0.0,0,0,0.0,0,0
+642905_GGG_2014J,3,GGG,F,North Western Region,Lower Than A Level,50-60%,0-35,0,30,N,55,7,1,70.0,0,0,70.0,1,0
+642905_GGG_2014J,4,GGG,F,North Western Region,Lower Than A Level,50-60%,0-35,0,30,N,128,9,0,0.0,0,0,70.0,1,0
+647102_GGG_2014J,1,GGG,F,London Region,A Level or Equivalent,50-60%,0-35,0,30,N,68,7,0,0.0,0,0,0.0,0,0
+647102_GGG_2014J,2,GGG,F,London Region,A Level or Equivalent,50-60%,0-35,0,30,N,11,4,0,0.0,0,0,0.0,0,0
+647102_GGG_2014J,3,GGG,F,London Region,A Level or Equivalent,50-60%,0-35,0,30,N,93,6,1,80.0,0,0,80.0,1,0
+647102_GGG_2014J,4,GGG,F,London Region,A Level or Equivalent,50-60%,0-35,0,30,N,42,5,0,0.0,0,0,80.0,1,0
+648115_GGG_2014J,1,GGG,M,East Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+648115_GGG_2014J,2,GGG,M,East Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,0,0,0,0.0,0,0,0.0,0,0
+648115_GGG_2014J,3,GGG,M,East Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,0,0,0,0.0,0,1,0.0,0,1
+648115_GGG_2014J,4,GGG,M,East Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,0,0,0,0.0,0,0,0.0,0,1
+648117_GGG_2014J,1,GGG,M,South East Region,Lower Than A Level,0-10%,0-35,0,30,N,50,4,0,0.0,0,0,0.0,0,0
+648117_GGG_2014J,2,GGG,M,South East Region,Lower Than A Level,0-10%,0-35,0,30,N,16,2,0,0.0,0,0,0.0,0,0
+648117_GGG_2014J,3,GGG,M,South East Region,Lower Than A Level,0-10%,0-35,0,30,N,20,1,1,78.0,0,0,78.0,1,0
+648117_GGG_2014J,4,GGG,M,South East Region,Lower Than A Level,0-10%,0-35,0,30,N,48,2,0,0.0,0,0,78.0,1,0
+650901_GGG_2014J,1,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,N,52,5,0,0.0,0,0,0.0,0,0
+650901_GGG_2014J,2,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,N,16,2,0,0.0,0,0,0.0,0,0
+650901_GGG_2014J,3,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,N,115,4,1,85.0,0,0,85.0,1,0
+650901_GGG_2014J,4,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,N,13,2,0,0.0,0,0,85.0,1,0
+651740_GGG_2014J,1,GGG,F,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,30,Y,216,14,0,0.0,0,0,0.0,0,0
+651740_GGG_2014J,2,GGG,F,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,30,Y,43,4,0,0.0,0,0,0.0,0,0
+651740_GGG_2014J,3,GGG,F,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,30,Y,182,2,1,88.0,0,0,88.0,1,0
+651740_GGG_2014J,4,GGG,F,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,30,Y,12,2,0,0.0,0,0,88.0,1,0
+654916_GGG_2014J,1,GGG,F,Wales,No Formal quals,30-40%,35-55,0,30,N,0,0,0,0.0,0,0,0.0,0,0
+654916_GGG_2014J,2,GGG,F,Wales,No Formal quals,30-40%,35-55,0,30,N,0,0,0,0.0,0,0,0.0,0,0
+654916_GGG_2014J,3,GGG,F,Wales,No Formal quals,30-40%,35-55,0,30,N,0,0,0,0.0,0,1,0.0,0,1
+654916_GGG_2014J,4,GGG,F,Wales,No Formal quals,30-40%,35-55,0,30,N,0,0,0,0.0,0,0,0.0,0,0
+680988_GGG_2014J,1,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,Y,35,4,0,0.0,0,0,0.0,0,0
+680988_GGG_2014J,2,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,Y,8,2,0,0.0,0,0,0.0,0,0
+680988_GGG_2014J,3,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,Y,22,3,1,50.0,0,0,50.0,1,0
+680988_GGG_2014J,4,GGG,F,South East Region,Lower Than A Level,90-100%,35-55,0,30,Y,0,0,0,0.0,0,0,50.0,1,0
+681696_GGG_2014J,1,GGG,F,East Midlands Region,Lower Than A Level,70-80%,35-55,0,30,N,32,2,0,0.0,0,0,0.0,0,0
+681696_GGG_2014J,2,GGG,F,East Midlands Region,Lower Than A Level,70-80%,35-55,0,30,N,38,6,0,0.0,0,0,0.0,0,0
+681696_GGG_2014J,3,GGG,F,East Midlands Region,Lower Than A Level,70-80%,35-55,0,30,N,16,1,1,55.0,0,0,55.0,1,0
+681696_GGG_2014J,4,GGG,F,East Midlands Region,Lower Than A Level,70-80%,35-55,0,30,N,94,6,0,0.0,0,0,55.0,1,0
+1782236_GGG_2014J,1,GGG,F,South Region,A Level or Equivalent,70-80%,35-55,0,30,Y,45,6,0,0.0,0,0,0.0,0,0
+1782236_GGG_2014J,2,GGG,F,South Region,A Level or Equivalent,70-80%,35-55,0,30,Y,0,0,0,0.0,0,0,0.0,0,0
+1782236_GGG_2014J,3,GGG,F,South Region,A Level or Equivalent,70-80%,35-55,0,30,Y,6,1,1,55.0,0,0,55.0,1,0
+1782236_GGG_2014J,4,GGG,F,South Region,A Level or Equivalent,70-80%,35-55,0,30,Y,122,8,0,0.0,0,0,55.0,1,0

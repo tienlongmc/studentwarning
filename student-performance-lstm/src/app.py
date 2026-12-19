@@ -31,7 +31,7 @@ if os.path.exists(models_dir):
     raw = [f for f in os.listdir(models_dir) if not f.startswith('.')]
     available_models = [
         f for f in raw
-        if f.endswith(('.keras', '.h5', '.hdf5', '.joblib')) and f not in exclude_files and not f.startswith('next_')
+        if f.endswith(('.keras', '.h5', '.hdf5', '.joblib')) and f not in exclude_files and not f.startswith(('next_', 'oulad_'))
     ]
 if not available_models:
     st.warning('No models found in models/. Please train or add model files.')

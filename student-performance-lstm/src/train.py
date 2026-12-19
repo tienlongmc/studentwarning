@@ -144,11 +144,15 @@ def train_all(data_path, out_dir='models', outputs='outputs', label_col='Cảnh 
 def train_next_semester(data_path, student_id_col, semester_col, out_dir='models', outputs='outputs',
                         label_col='Cảnh báo học tập (0/1)', seq_cols=None, static_cols=None, max_timesteps=None,
                         test_size=0.2, random_state=42, epochs=30, batch_size=32, hidden_units=32, model_name='next',
-                        train_lstm=True, train_lr=True, train_rf=True):
+                        train_lstm=True, train_lr=True, train_rf=True, test_data_path=None, use_mlflow=True):
     """Train models that predict the warning of the NEXT semester from all semesters seen so far.
 
     Data must be long format (one row per student per semester). Students may have any number
     of semesters; a student with T semesters yields T-1 training samples.
+
+    test_data_path: optional separate test CSV (e.g. a LATER cohort -> time-based split, the honest
+    way to evaluate an early-warning model). Without it, students are split randomly (by student).
+    use_mlflow: log params/metrics/artifacts to MLflow when the package is installed.
     """
     import json
     from sklearn.model_selection import GroupShuffleSplit
@@ -168,12 +172,18 @@ def train_next_semester(data_path, student_id_col, semester_col, out_dir='models
     print('Per-semester features:', seq_cols)
     print('Static features      :', static_cols)
 
-    # Split by STUDENT so no student appears in both train and test
-    ids = df[student_id_col].unique()
-    gss = GroupShuffleSplit(n_splits=1, test_size=test_size, random_state=random_state)
-    tr_idx, te_idx = next(gss.split(ids, groups=ids))
-    train_df = df[df[student_id_col].isin(ids[tr_idx])]
-    test_df = df[df[student_id_col].isin(ids[te_idx])]
+    if test_data_path:
+        # Fixed test set, e.g. a later cohort (time-based split)
+        train_df = df
+        test_df = load_csv(test_data_path, label_col=label_col)
+        test_df = test_df[test_df[student_id_col].notna()]
+    else:
+        # Split by STUDENT so no student appears in both train and test
+        ids = df[student_id_col].unique()
+        gss = GroupShuffleSplit(n_splits=1, test_size=test_size, random_state=random_state)
+        tr_idx, te_idx = next(gss.split(ids, groups=ids))
+        train_df = df[df[student_id_col].isin(ids[tr_idx])]
+        test_df = df[df[student_id_col].isin(ids[te_idx])]
 
     meta = fit_preprocessing(train_df, student_id_col, semester_col, label_col, seq_cols, static_cols)
     tr = build_samples(train_df, meta, for_training=True, max_timesteps=max_timesteps)
@@ -210,9 +220,13 @@ def train_next_semester(data_path, student_id_col, semester_col, out_dir='models
         scores['logistic'] = lr.predict_proba(te['X_flat'])[:, 1]
     if train_rf:
         print('Training Random Forest (next semester)...')
-        rf = RandomForestClassifier(n_estimators=200, random_state=random_state, class_weight='balanced').fit(tr['X_flat'], tr['y'])
+        rf = RandomForestClassifier(n_estimators=150, max_depth=12, min_samples_leaf=30, n_jobs=-1, random_state=random_state,
+                                    class_weight='balanced').fit(tr['X_flat'], tr['y'])
         joblib.dump(rf, os.path.join(out_dir, f'{model_name}_rf.joblib'))
         scores['random_forest'] = rf.predict_proba(te['X_flat'])[:, 1]
+
+    # Naive baseline: "next period = same as this period". A model is only useful if it beats this.
+    scores['persistence'] = te['last_label']
 
     # Overall metrics + metrics by number of semesters already studied (1 = predicting HK2, 2 = HK3, ...)
     metrics = {}
@@ -220,17 +234,55 @@ def train_next_semester(data_path, student_id_col, semester_col, out_dir='models
         m = {'overall': evaluate_binary(te['y'], s), 'by_history_length': {}}
         for L in np.unique(te['lengths']):
             mask = te['lengths'] == L
+            if mask.sum() < 30 or len(np.unique(te['y'][mask])) < 2:
+                continue  # too few samples / single class -> metric is meaningless
             m['by_history_length'][f'{int(L)}_semesters'] = {'n': int(mask.sum()), **evaluate_binary(te['y'][mask], s[mask])}
         metrics[name] = m
         evaluate_and_save(te['y'], s, outputs, model_name=f'{model_name}_{name}')
 
     with open(os.path.join(outputs, f'metrics_{model_name}.json'), 'w', encoding='utf-8') as f:
         json.dump(metrics, f, indent=2, ensure_ascii=False, default=float)
+    meta['metrics'] = {k: v['overall'] for k, v in metrics.items()}
+    meta['train_info'] = {'data': os.path.basename(data_path), 'test_data': os.path.basename(test_data_path or '') or None,
+                          'n_train_samples': int(len(tr['y'])), 'n_test_samples': int(len(te['y'])),
+                          'train_positive_rate': float(tr['y'].mean())}
     joblib.dump(meta, os.path.join(out_dir, f'{model_name}_meta.joblib'))
     print('Done. Overall test metrics:')
     for name, m in metrics.items():
         print(f'  {name:14s}', {k: round(v, 4) for k, v in m['overall'].items()})
+    if use_mlflow:
+        _log_mlflow(model_name, dict(data=data_path, test_data=test_data_path, epochs=epochs, batch_size=batch_size,
+                                     hidden_units=hidden_units, max_timesteps=meta['max_timesteps'],
+                                     n_seq_features=len(meta['seq_features']), n_static=len(static_cols)),
+                    metrics, [os.path.join(outputs, f) for f in os.listdir(outputs) if f'_{model_name}_' in f or f.endswith(f'{model_name}.json')])
     return metrics
+
+
+def _log_mlflow(run_name, params, metrics, artifacts):
+    """Experiment tracking: every training run is recorded (params, metrics, plots) in ./mlruns.
+    View with:  mlflow ui   (then open http://127.0.0.1:5000)."""
+    try:
+        import mlflow
+    except ImportError:
+        print('(mlflow not installed -> skip experiment tracking)')
+        return
+    try:
+        # local folder store is enough for a personal project (a database backend needs extra packages)
+        os.environ.setdefault('MLFLOW_ALLOW_FILE_STORE', 'true')
+        os.environ.setdefault('MLFLOW_DISABLE_AGENT_HINT', '1')
+        mlflow.set_tracking_uri(os.environ.get('MLFLOW_TRACKING_URI', 'file:./mlruns'))
+        mlflow.set_experiment('student-warning-next-period')
+        with mlflow.start_run(run_name=run_name):
+            mlflow.log_params(params)
+            for model, m in metrics.items():
+                for k, v in m['overall'].items():
+                    if v == v:  # skip NaN
+                        mlflow.log_metric(f'{model}.{k}', float(v))
+            for a in artifacts:
+                mlflow.log_artifact(a)
+        print('Logged run to MLflow (mlflow ui to view)')
+    except Exception as e:  # tracking must never break training
+        print('MLflow logging failed:', e)
 
 
 if __name__ == '__main__':
@@ -255,6 +307,9 @@ if __name__ == '__main__':
                         help='Predict the warning of the NEXT semester (long format; needs --student-id and --semester-col)')
     parser.add_argument('--static-cols', dest='static_cols', type=str, default=None,
                         help='Comma-separated per-student columns (next-semester mode). Auto-detected if omitted')
+    parser.add_argument('--test-data', dest='test_data', type=str, default=None,
+                        help='Separate test CSV (next-semester mode), e.g. a later cohort for a time-based split')
+    parser.add_argument('--no-mlflow', dest='no_mlflow', action='store_true', help='Disable MLflow tracking')
     args = parser.parse_args()
 
     feature_cols = args.feature_cols.split(',') if args.feature_cols else None
@@ -266,7 +321,8 @@ if __name__ == '__main__':
             outputs=args.outputs, label_col=args.label, seq_cols=feature_cols,
             static_cols=args.static_cols.split(',') if args.static_cols else None, max_timesteps=args.max_timesteps,
             epochs=args.epochs, batch_size=args.batch_size, hidden_units=args.hidden_units, model_name=args.model_name or 'next',
-            train_lstm=not args.no_lstm, train_lr=not args.no_lr, train_rf=not args.no_rf)
+            train_lstm=not args.no_lstm, train_lr=not args.no_lr, train_rf=not args.no_rf,
+            test_data_path=args.test_data, use_mlflow=not args.no_mlflow)
         raise SystemExit(0)
     train_all(
         data_path=args.data, out_dir=args.out, outputs=args.outputs, label_col=args.label, epochs=args.epochs, batch_size=args.batch_size,

@@ -1,5 +1,6 @@
-"""Streamlit UI for the next-semester warning models (next_*.keras / next_*.joblib / next_meta.joblib)."""
+"""Streamlit UI for the next-period warning models (<name>_lstm.keras / _logistic / _rf / _meta.joblib)."""
 import os
+import re
 import tempfile
 
 import numpy as np
@@ -8,12 +9,14 @@ import streamlit as st
 import matplotlib.pyplot as plt
 
 from data_loader import load_csv
-from predict_next import load_next_models, predict_next_df, backtest_df, required_columns, MODEL_KEYS
+from predict_next import (load_next_models, predict_next_df, backtest_df, required_columns, list_model_sets,
+                          risk_level, MODEL_KEYS, LEVEL_HIGH, LEVEL_WATCH, LEVEL_LOW, WATCH_RATIO)
 from utils import evaluate_binary, plot_roc, plot_confusion
+from explain import explain_students
+from advisor import advise
 
 MODEL_LABELS = {'mean': 'Trung bình 3 mô hình', 'lstm': 'LSTM', 'logistic': 'Logistic Regression', 'rf': 'Random Forest'}
-LEVEL_HIGH, LEVEL_WATCH, LEVEL_LOW = '🔴 Nguy cơ cao', '🟠 Cần theo dõi', '🟢 Thấp'
-WATCH_RATIO = 0.6  # "cần theo dõi" = từ 60% ngưỡng đến dưới ngưỡng
+SET_LABELS = {'oulad': 'OULAD – dữ liệu thật (giai đoạn 4 tuần)', 'next': 'Demo – học kỳ (dữ liệu giả lập)'}
 
 CSS = """
 <style>
@@ -35,13 +38,55 @@ def _load(models_dir, model_name, _mtime):
 
 
 def _level(p, threshold):
-    if p >= threshold:
-        return LEVEL_HIGH
-    return LEVEL_WATCH if p >= threshold * WATCH_RATIO else LEVEL_LOW
+    return risk_level(p, threshold)
+
+
+def _explain_and_advise(df_one, sid, p, lv, meta, models, key):
+    """SHAP factors (why) + advice for the advisor (what to do) for ONE student."""
+    if not any(k in models for k in ('rf', 'logistic')):
+        st.info('Cần mô hình Random Forest hoặc Logistic để giải thích.')
+        return
+    factors = explain_students(df_one, meta, models, ids=[sid])[sid]
+    fd = pd.DataFrame(factors)
+    c1, c2 = st.columns([3, 2])
+    with c1:
+        fig, ax = plt.subplots(figsize=(6, 0.45 * len(fd) + 0.6))
+        d = fd.iloc[::-1]
+        ax.barh(d['feature'], d['impact'], color=['#dc2626' if v > 0 else '#16a34a' for v in d['impact']])
+        ax.axvline(0, color='#9ca3af', lw=1)
+        ax.set_xlabel('Đóng góp vào nguy cơ (SHAP)')
+        ax.spines[['top', 'right']].set_visible(False)
+        st.pyplot(fig, width='stretch')
+        plt.close(fig)
+    with c2:
+        st.dataframe(fd.rename(columns={'feature': 'Yếu tố', 'value': 'Giá trị', 'impact': 'Tác động'}),
+                     hide_index=True, width='stretch',
+                     column_config={'Tác động': st.column_config.NumberColumn(format='%+.3f')})
+        st.caption('Đỏ: làm tăng nguy cơ · Xanh: làm giảm nguy cơ (giải thích bằng Random Forest).')
+    adv_key = f'advice_{key}_{sid}'
+    if st.button('✨ Gợi ý hành động cho cố vấn', key=f'btn_{adv_key}'):
+        hist = df_one.sort_values(meta['sem_col']).tail(3).to_dict(orient='records')
+        with st.spinner('Đang soạn gợi ý...'):
+            st.session_state[adv_key] = advise(sid, p, lv, factors, hist)
+    if adv_key in st.session_state:
+        a = st.session_state[adv_key]
+        with st.container(border=True):
+            st.markdown(a['text'])
+        st.caption('Nguồn: Claude (LLM)' if a['source'] == 'claude'
+                   else 'Nguồn: luật có sẵn (chưa cấu hình ANTHROPIC_API_KEY nên không dùng LLM)')
 
 
 def _pick_scores(res, choice):
     return res['proba_mean'] if choice == 'mean' else res[f'proba_{choice}']
+
+
+def _coded_label(col):
+    """Split 'Name (0-A,1-B,2-C)' into ('Name', {0: 'A', 1: 'B', 2: 'C'}); None if the column isn't coded that way."""
+    m = re.match(r'^(.*?)\s*\(((?:\s*\d+\s*-\s*[^,()]+,?)+)\)\s*$', col)
+    if not m:
+        return None
+    mapping = {int(k): v.strip() for k, v in re.findall(r'(\d+)\s*-\s*([^,]+)', m.group(2))}
+    return (m.group(1), mapping) if len(mapping) >= 2 else None
 
 
 def _template(meta):
@@ -54,11 +99,13 @@ def _template(meta):
     return ex
 
 
-def render(models_dir, model_name='next'):
+def render(models_dir):
     st.markdown(CSS, unsafe_allow_html=True)
-    st.markdown('<div class="sw-hero"><h1>🎓 Cảnh báo học tập kỳ tới</h1>'
-                '<p>Dự báo khả năng sinh viên bị cảnh báo ở học kỳ kế tiếp, dựa trên các học kỳ đã học '
-                '(1 kỳ hay nhiều kỳ đều được).</p></div>', unsafe_allow_html=True)
+    st.markdown('<div class="sw-hero"><h1>🎓 Cảnh báo học tập kỳ tới</h1></div>', unsafe_allow_html=True)
+
+    sets = list_model_sets(models_dir)
+    model_name = (st.sidebar.selectbox('Bộ dữ liệu / mô hình', sets, format_func=lambda n: SET_LABELS.get(n, n))
+                  if sets else 'next')
 
     meta_path = os.path.join(models_dir, f'{model_name}_meta.joblib')
     if not os.path.exists(meta_path):
@@ -72,6 +119,7 @@ def render(models_dir, model_name='next'):
         return
 
     id_col, sem_col, label_col = meta['id_col'], meta['sem_col'], meta['label_col']
+    prefix = 'HK' if 'kỳ' in sem_col.lower() else 'GĐ'
 
     # ---------- Sidebar ----------
     with st.sidebar:
@@ -82,10 +130,18 @@ def render(models_dir, model_name='next'):
                               help='Xác suất từ ngưỡng này trở lên được xếp "Nguy cơ cao". '
                                    'Hạ ngưỡng để bỏ sót ít sinh viên hơn (đổi lại nhiều báo nhầm hơn).')
         st.caption(f'{LEVEL_HIGH}: ≥ {threshold:.0%}  \n{LEVEL_WATCH}: {threshold * WATCH_RATIO:.0%} – {threshold:.0%}  \n{LEVEL_LOW}: < {threshold * WATCH_RATIO:.0%}')
+        if meta.get('metrics'):
+            mm = meta['metrics'].get('lstm' if choice == 'mean' else {'rf': 'random_forest'}.get(choice, choice))
+            if mm:
+                st.caption(f"Trên tập test: ROC-AUC **{mm['roc_auc']:.2f}** · PR-AUC **{mm.get('pr_auc', float('nan')):.2f}** · "
+                           f"Recall **{mm['recall']:.2f}**" + (' (LSTM)' if choice == 'mean' else ''))
         with st.expander('ℹ️ Thông tin mô hình'):
             st.markdown('**Cột theo kỳ**  \n' + ', '.join(meta['seq_cols']))
             st.markdown('**Cột cố định**  \n' + (', '.join(meta['static_cols']) or '—'))
             st.markdown(f'**Số kỳ tối đa xét:** {meta["max_timesteps"]}')
+            if model_name == 'oulad':
+                st.markdown('Dữ liệu: Open University (Anh), ~30 nghìn lượt ghi danh. Một "kỳ" ở đây là **1 giai đoạn 4 tuần**; '
+                            'cảnh báo = rút môn, điểm TB < 40 hoặc bỏ nộp bài trong giai đoạn đó.')
         st.divider()
         st.caption('Kết quả dùng để cố vấn học tập ưu tiên hỗ trợ sinh viên, không dùng để xử lý kỷ luật.')
 
@@ -137,7 +193,7 @@ def render(models_dir, model_name='next'):
 
             cols = [id_col, 'Mức độ', 'Nguy cơ', 'Số kỳ đã học'] + (['Kỳ dự báo'] if 'Kỳ dự báo' in res else [])
             cfg = {'Nguy cơ': st.column_config.ProgressColumn('Nguy cơ', min_value=0.0, max_value=1.0, format='percent', width='medium'),
-                   'Kỳ dự báo': st.column_config.NumberColumn('Kỳ dự báo', format='HK%d')}
+                   'Kỳ dự báo': st.column_config.NumberColumn('Kỳ dự báo', format=f'{prefix}%d')}
             if show_all_models:
                 for k in models:
                     cols.append(f'proba_{k}')
@@ -147,6 +203,16 @@ def render(models_dir, model_name='next'):
             export = res.drop(columns=[c for c in res.columns if c.startswith('proba_') and c != 'proba_mean'])
             st.download_button('⬇️ Tải toàn bộ kết quả (CSV)', export.to_csv(index=False).encode('utf-8-sig'),
                                file_name='du_bao_ky_toi.csv', mime='text/csv', type='primary')
+
+            st.markdown('#### 🔍 Vì sao sinh viên này có nguy cơ?')
+            pick_from = (view if len(view) else res)[id_col].astype(str).head(300).tolist()
+            sid = st.selectbox('Chọn sinh viên (xếp theo nguy cơ giảm dần)', pick_from, key='explain_sid')
+            if sid:
+                row = res[res[id_col].astype(str) == sid].iloc[0]
+                df_one = df[df[id_col].astype(str) == sid].copy()
+                df_one[id_col] = sid
+                st.markdown(f"**{sid}** · nguy cơ **{row['Nguy cơ']:.1%}** · {row['Mức độ']}")
+                _explain_and_advise(df_one, sid, float(row['Nguy cơ']), row['Mức độ'], meta, models, key='batch')
 
             st.markdown('#### 📊 Theo số kỳ đã học')
             by_len = res.groupby('Số kỳ đã học').agg(**{'Số SV': ('Nguy cơ', 'size'),
@@ -196,8 +262,15 @@ def render(models_dir, model_name='next'):
             cols = st.columns(min(4, max(len(meta['static_cols']), 1)))
             for i, c in enumerate(meta['static_cols']):
                 with cols[i % len(cols)]:
+                    coded = _coded_label(c)  # e.g. "Hoàn cảnh gia đình (0-Nghèo,1-Trung lưu,2-Khá giả)"
                     if c in meta['categories']:
                         static_vals[c] = st.selectbox(c, meta['categories'][c], key=f'st_{c}')
+                    elif coded:
+                        name, mapping = coded
+                        codes = list(mapping)
+                        default = int(round(st_means.get(c, codes[0])))
+                        static_vals[c] = st.selectbox(name, codes, index=codes.index(default) if default in codes else 0,
+                                                      format_func=mapping.get, key=f'st_{c}')
                     elif c in int_cols:
                         static_vals[c] = st.number_input(c, value=int(round(st_means.get(c, 0))), step=1, key=f'st_{c}')
                     else:
@@ -205,44 +278,81 @@ def render(models_dir, model_name='next'):
                                                          format='%.2f', key=f'st_{c}')
 
         with st.container(border=True):
-            h1, h2 = st.columns([3, 1])
-            h1.markdown('**2. Kết quả các học kỳ đã học**')
-            n_sem = int(h2.number_input('Số kỳ đã học', min_value=1, max_value=20, value=2, step=1))
+            st.markdown(f'**2. Kết quả các {sem_col.lower()} đã học**')
+            n_sem = int(st.columns(4)[0].number_input('Số kỳ đã học', min_value=1, max_value=20, value=2, step=1))
             seq_template = pd.DataFrame({sem_col: list(range(1, n_sem + 1)),
                                          **{c: pd.Series([np.nan] * n_sem, dtype='float') for c in meta['seq_cols']},
                                          label_col: [False] * n_sem})
-            ed_cfg = {sem_col: st.column_config.NumberColumn(sem_col, disabled=True, format='HK%d'),
+            # GPA scale-4 column is derived from the scale-10 column (linear: x * 0.4)
+            col10 = next((c for c in meta['seq_cols'] if 'hệ 10' in c.lower()), None)
+            col4 = next((c for c in meta['seq_cols'] if 'hệ 4' in c.lower()), None)
+            auto4 = bool(col10 and col4)
+
+            ed_cfg = {sem_col: st.column_config.NumberColumn(sem_col, disabled=True, format=f'{prefix}%d'),
                       label_col: st.column_config.CheckboxColumn('Bị cảnh báo kỳ này?')}
             for c in meta['seq_cols']:
                 if c in meta['categories']:
                     ed_cfg[c] = st.column_config.SelectboxColumn(c, options=meta['categories'][c], required=True)
                 else:
-                    ed_cfg[c] = st.column_config.NumberColumn(c, min_value=0, step=1 if c in int_cols else 0.01,
+                    ed_cfg[c] = st.column_config.NumberColumn(c, min_value=0, max_value=10 if c == col10 else None,
+                                                              step=1 if c in int_cols else 0.01,
                                                               format='%d' if c in int_cols else '%.2f', required=True)
-            st.caption('Bấm vào ô để nhập số liệu từng học kỳ; tick ô cuối nếu sinh viên đã bị cảnh báo ở kỳ đó.')
-            edited = st.data_editor(seq_template, hide_index=True, width='stretch', column_config=ed_cfg,
-                                    key=f'seq_{n_sem}')
+            if auto4:
+                ed_cfg[col4] = st.column_config.NumberColumn(col4, disabled=True, format='%.2f',
+                                                             help=f'Tự tính = {col10} × 0.4')
+
+            # Keep the table in session state so the derived column can be recomputed after each edit
+            df_key, ver_key = f'seq_df_{n_sem}', f'seq_ver_{n_sem}'
+            if df_key not in st.session_state:
+                st.session_state[df_key], st.session_state[ver_key] = seq_template, 0
+            editor_key = f'seq_ed_{n_sem}_{st.session_state[ver_key]}'
+
+            def _sync():
+                table = st.session_state[df_key].copy()
+                for i, changes in st.session_state[editor_key]['edited_rows'].items():
+                    for c, v in changes.items():
+                        table.at[int(i), c] = np.nan if v is None else v
+                if auto4:
+                    table[col4] = (table[col10].astype(float) * 0.4).round(2)
+                st.session_state[df_key] = table
+                st.session_state[ver_key] += 1
+
+            st.caption('Bấm vào ô để nhập số liệu từng học kỳ; tick ô cuối nếu sinh viên đã bị cảnh báo ở kỳ đó.'
+                       + (f' Cột **{col4}** tự tính từ hệ 10.' if auto4 else ''))
+            edited = st.data_editor(st.session_state[df_key], hide_index=True, width='stretch', column_config=ed_cfg,
+                                    key=editor_key, on_change=_sync)
+            edited = st.session_state[df_key]
 
         if st.button('🔮 Dự báo kỳ tới', type='primary', width='stretch'):
             if edited[meta['seq_cols']].isna().any().any():
-                st.error('Vui lòng nhập đủ số liệu cho tất cả học kỳ.')
+                st.error('Vui lòng nhập đủ số liệu cho tất cả các kỳ.')
+                st.session_state.pop('manual_one', None)
             else:
                 one = edited.copy()
                 one[label_col] = one[label_col].astype(int)
                 one[id_col] = 'SV'
                 for c, v in static_vals.items():
                     one[c] = v
-                try:
-                    r = predict_next_df(one, meta, models, threshold).iloc[0]
-                except Exception as e:
-                    st.error(f'Không dự báo được: {e}')
-                else:
-                    p = float(r['proba_mean'] if choice == 'mean' else r[f'proba_{choice}'])
-                    lv = _level(p, threshold)
-                    css = {LEVEL_HIGH: 'sw-high', LEVEL_WATCH: 'sw-watch', LEVEL_LOW: 'sw-low'}[lv]
-                    advice = {LEVEL_HIGH: 'Nên được cố vấn học tập liên hệ và hỗ trợ sớm.',
-                              LEVEL_WATCH: 'Nên theo dõi kết quả giữa kỳ của sinh viên.',
-                              LEVEL_LOW: 'Chưa có dấu hiệu nguy cơ.'}[lv]
-                    st.markdown(f'<div class="sw-result {css}"><div>Xác suất bị cảnh báo ở <b>HK{n_sem + 1}</b></div>'
-                                f'<div class="big">{p:.1%}</div><div><b>{lv}</b>: {advice}</div></div>', unsafe_allow_html=True)
-                    st.caption(' · '.join(f'{MODEL_LABELS[k]}: {r[f"proba_{k}"]:.1%}' for k in models))
+                st.session_state['manual_one'] = (model_name, one)
+                for k in [k for k in st.session_state if str(k).startswith('advice_manual_')]:
+                    del st.session_state[k]  # new input -> old advice is no longer valid
+        # keep the result on screen across reruns (e.g. when the advice button is clicked)
+        if st.session_state.get('manual_one', (None,))[0] == model_name:
+            one = st.session_state['manual_one'][1]
+            n_sem = len(one)
+            try:
+                r = predict_next_df(one, meta, models, threshold).iloc[0]
+            except Exception as e:
+                st.error(f'Không dự báo được: {e}')
+            else:
+                p = float(r['proba_mean'] if choice == 'mean' else r[f'proba_{choice}'])
+                lv = _level(p, threshold)
+                css = {LEVEL_HIGH: 'sw-high', LEVEL_WATCH: 'sw-watch', LEVEL_LOW: 'sw-low'}[lv]
+                advice = {LEVEL_HIGH: 'Nên được cố vấn học tập liên hệ và hỗ trợ sớm.',
+                          LEVEL_WATCH: 'Nên theo dõi kết quả giữa kỳ của sinh viên.',
+                          LEVEL_LOW: 'Chưa có dấu hiệu nguy cơ.'}[lv]
+                st.markdown(f'<div class="sw-result {css}"><div>Xác suất bị cảnh báo ở <b>{prefix}{n_sem + 1}</b></div>'
+                            f'<div class="big">{p:.1%}</div><div><b>{lv}</b>: {advice}</div></div>', unsafe_allow_html=True)
+                st.caption(' · '.join(f'{MODEL_LABELS[k]}: {r[f"proba_{k}"]:.1%}' for k in models))
+                st.markdown('#### 🔍 Vì sao?')
+                _explain_and_advise(one, 'SV', p, lv, meta, models, key='manual')

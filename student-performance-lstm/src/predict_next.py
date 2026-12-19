@@ -19,6 +19,22 @@ except ImportError:  # run from inside src/ (streamlit run src/app.py)
     from next_semester import build_samples
 
 MODEL_KEYS = ('lstm', 'logistic', 'rf')
+LEVEL_HIGH, LEVEL_WATCH, LEVEL_LOW = '🔴 Nguy cơ cao', '🟠 Cần theo dõi', '🟢 Thấp'
+WATCH_RATIO = 0.6  # "cần theo dõi" = từ 60% ngưỡng đến dưới ngưỡng
+
+
+def risk_level(p, threshold=0.5):
+    if p >= threshold:
+        return LEVEL_HIGH
+    return LEVEL_WATCH if p >= threshold * WATCH_RATIO else LEVEL_LOW
+
+
+def list_model_sets(models_dir):
+    """Names of trained next-period model sets, e.g. ['oulad', 'next'] (from <name>_meta.joblib)."""
+    if not os.path.isdir(models_dir):
+        return []
+    names = [f[:-len('_meta.joblib')] for f in os.listdir(models_dir) if f.endswith('_meta.joblib')]
+    return sorted(names, key=lambda n: (n != 'oulad', n))
 
 
 def load_next_models(models_dir, model_name='next'):

@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.metrics import roc_auc_score, precision_recall_fscore_support, accuracy_score, roc_curve, auc
-from sklearn.metrics import precision_recall_curve, confusion_matrix
+from sklearn.metrics import precision_recall_curve, confusion_matrix, average_precision_score
 
 
 def evaluate_binary(y_true, y_scores, threshold=0.5):
@@ -13,12 +13,17 @@ def evaluate_binary(y_true, y_scores, threshold=0.5):
         roc_auc = roc_auc_score(y_true, y_scores)
     except Exception:
         roc_auc = float('nan')
+    try:
+        pr_auc = average_precision_score(y_true, y_scores)  # better than ROC-AUC when positives are rare
+    except Exception:
+        pr_auc = float('nan')
     return {
         'accuracy': acc,
         'precision': precision,
         'recall': recall,
         'f1': f1,
-        'roc_auc': roc_auc
+        'roc_auc': roc_auc,
+        'pr_auc': pr_auc,
     }
 
 
